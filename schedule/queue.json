@@ -1,13 +1,13 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 13,
-  "Seluar": 3
+  "Baju": 1,
+  "Seluar": 5
  },
  "cycle": {
-  "Baju": 4,
+  "Baju": 5,
   "Seluar": 6
  },
  "folders": {
@@ -3263,6 +3263,86 @@
    "note": "24.5 s review-style VO (425 credits). qc.py centre: wide cuts 6/4/1/0/-16/-2 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Baju",
+   "folder": "Bgm men roundneck olive",
+   "cycle": 3,
+   "style": "detail_first",
+   "voiceover": false,
+   "output": "output/daily/baju_bgm-men-roundneck-olive_c3.mp4",
+   "caption": "Tshirt Bgm olive, kolar rib dan logo sulam",
+   "plan": "schedule/plans/baju_bgm-men-roundneck-olive_c3/spec.json",
+   "scenes": "IMG_0699 30.2 ribbed neck (top 700, no beard), 45.2 finger on the logo; IMG_0697 102.8 front (crossed arms, cx 530)/91.4 side (ch 1500, cx 560)/130.2 back/59.4 front (hand on chest)",
+   "labels": "Ribbed round neck / Embroidered logo / Regular fit",
+   "note": "11.0 s, no VO. Windows from c2. qc.py centre reads the front +32 px (crossed arms and the rack behind); the centre line on the frames runs through the torso. Only one side profile in the footage.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Seluar",
+   "folder": "Elgini grey",
+   "cycle": 7,
+   "style": "text_behind",
+   "voiceover": false,
+   "output": "output/daily/seluar_elgini-grey_c7.mp4",
+   "caption": "Seluar Elgini grey, pinggang bertali dan poket tepi",
+   "plan": "schedule/plans/seluar_elgini-grey_c7/spec.json",
+   "scenes": "IMG_0347 261.6 front/253.4 side/246.8 back/290.0 other side; IMG_0350 30.3 stretching the waistband, 23.6 pulling the drawstring; IMG_0352 27.6 hand into pocket",
+   "labels": "Elastic drawstring waist / Side pockets / Stretch fabric; big words ELGINI, RELAX",
+   "note": "12.5 s, no VO. Windows from c6. qc.py centre: 0/10/0/-12 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Baju",
+   "folder": "Kurta atiq teal blue",
+   "cycle": 5,
+   "style": "classic",
+   "voiceover": false,
+   "output": "output/daily/baju_kurta-atiq-teal-blue_c5.mp4",
+   "caption": "Kurta Atiq biru, butang leher dan lengan suku",
+   "plan": "schedule/plans/baju_kurta-atiq-teal-blue_c5/spec.json",
+   "scenes": "IMG_0700 128.6 front (crossed arms)/165.2 side/160.6 back/176.8 other side (hand in pocket); IMG_0701 43.5 neck button, 14.8 hand on fabric",
+   "labels": "Button neck opening / Smooth fabric / Three-quarter sleeves",
+   "note": "11.0 s, no VO. The c3 fabric close-up (20.0, a plain patch) and the sleeve windows (74-88 s, out of focus) dropped. qc.py centre: 8/24/-2/-4 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Seluar",
+   "folder": "Elgini relaxed pants",
+   "cycle": 7,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_elgini-relaxed-pants_c7.mp4",
+   "caption": "Seluar Elgini relaxed, tali laras dan poket tepi",
+   "plan": "schedule/plans/seluar_elgini-relaxed-pants_c7/spec.json",
+   "scenes": "IMG_0397 98.0/105.6 front, 72.6/82.8 back, 57.0 side; IMG_0398 68.2/46.8 side, 112.4 front (crossing arms); IMG_0400 7.0 fabric, 50.0 drawstring, 57.2 hand into pocket, 45.2 E logo",
+   "labels": "Soft tricot fabric / Adjustable drawstring / Side pockets",
+   "note": "26.7 s review-style VO (449 credits), cuts follow the Scribe word times. qc.py centre: wide cuts within 28 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Baju",
+   "folder": "Advo polo green",
+   "cycle": 6,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_advo-polo-green_c6.mp4",
+   "caption": "Polo Advo hijau, quick dry dan kolar kemas",
+   "plan": "schedule/plans/baju_advo-polo-green_c6/spec.json",
+   "scenes": "IMG_0233 280.8/227.6 front, 379.8/365.4 back, 388.6/307.0/252.6 side; IMG_0235 96.5 hand on fabric, 125.0 collar placket (top 1600, no beard), 74.0 hand on chest, 41.0 sleeve",
+   "labels": "Quick dry microfiber / Polo collar / Short sleeves",
+   "note": "22.9 s review-style VO (399 credits). qc.py centre: wide cuts within 19 px except the 227.6 front (+34, raised arm; the centre line runs through the placket).",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3352,7 +3432,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 4,
+  "next": 2,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
