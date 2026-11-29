@@ -185,10 +185,13 @@ biasa" / "cam biasa" means: follow all of these.
 
 ## Voice-over (ElevenLabs) (owner, 2026-11-16)
 
-VO on **every** daily video for one week (runs of 2026-11-17 to 2026-11-23),
-then on a random half of each batch ("try seminggu dulu VO, lepastu kita
-random"); see `schedule/DAILY.md` "Voice-over week". Since 2026-11-18, while
-ElevenLabs credits are low: VO on 2-3 videos per batch only (owner OK).
+**From 2026-11-29: every daily video has a voice-over, 5 VO videos a day,
+and only VO videos are sent** (owner: "cuba up video voice over shaja,
+create 5 sehari"). Still to TikTok drafts, not direct posts (owner chose
+drafts because the API can't add the yellow basket). Check `account_get_usage`
+first; below 4,000 credits make fewer videos rather than silent ones, and tell
+the owner. (History: VO week 2026-11-17..23, then 2-3 per batch while credits
+were low.)
 
 When a video gets a voice-over (owner's request), these replace "No audio" and
 the 15 s limit for that video:

@@ -102,10 +102,13 @@ folders are already in `folders` (Jam is its own category, see CLAUDE.md "Jam").
 
 ## Voice-over week (owner, 2026-11-16: "try seminggu dulu VO, lepastu kita random")
 
-**Credit limit (owner OK, 2026-11-18):** ElevenLabs credits ran low (~7,700
-left until 16 Dec), so each run gives a VO to **2-3 of the 5 videos** (pick the
-ones with the best footage and a listing), the rest stay silent; check
-`account_get_usage` first and stop VO below 4,000 credits.
+**From 2026-11-29 (owner: "cuba up video voice over shaja, create 5 sehari"):
+all 5 videos of every run get a VO, and only VO videos go to TikTok drafts
+(still drafts, not direct posts: the API can't add the yellow basket).**
+Silent videos made before that date and still pending are not sent
+(`delivery: "skipped_no_vo"`). Check `account_get_usage` first (~450 credits
+per video); below 4,000 credits make fewer videos, never silent ones, and tell
+the owner. Earlier (2026-11-18..28): VO on 2-3 of 5 while credits were low.
 Original plan: from the 2026-11-17 run to the 2026-11-23 run (7 daily runs) **every** video
 gets a voice-over in the owner's cloned voice, following CLAUDE.md
 "Voice-over (ElevenLabs)". From the 2026-11-24 run on, pick at random about

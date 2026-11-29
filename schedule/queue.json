@@ -3245,8 +3245,7 @@
    "scenes": "IMG_0203-2 347.4 front (pulling the hem)/387.4 side/474.8 back (pulling the hood)/439.8 other side (phone into pocket); IMG_0205 258.5 Z logo + hand, 120.0 two-tone panel, 192.6 hood",
    "labels": "Z logo / Two-tone panels / Hood",
    "note": "12.5 s, no VO. Windows from c5. qc.py centre: -6/4/2/-8 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "skipped_no_vo"
   },
   {
    "date": "2026-11-25",
@@ -3277,8 +3276,7 @@
    "scenes": "IMG_0699 30.2 ribbed neck (top 700, no beard), 45.2 finger on the logo; IMG_0697 102.8 front (crossed arms, cx 530)/91.4 side (ch 1500, cx 560)/130.2 back/59.4 front (hand on chest)",
    "labels": "Ribbed round neck / Embroidered logo / Regular fit",
    "note": "11.0 s, no VO. Windows from c2. qc.py centre reads the front +32 px (crossed arms and the rack behind); the centre line on the frames runs through the torso. Only one side profile in the footage.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "skipped_no_vo"
   },
   {
    "date": "2026-11-29",
@@ -3293,8 +3291,7 @@
    "scenes": "IMG_0347 261.6 front/253.4 side/246.8 back/290.0 other side; IMG_0350 30.3 stretching the waistband, 23.6 pulling the drawstring; IMG_0352 27.6 hand into pocket",
    "labels": "Elastic drawstring waist / Side pockets / Stretch fabric; big words ELGINI, RELAX",
    "note": "12.5 s, no VO. Windows from c6. qc.py centre: 0/10/0/-12 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "skipped_no_vo"
   },
   {
    "date": "2026-11-29",
@@ -3309,8 +3306,7 @@
    "scenes": "IMG_0700 128.6 front (crossed arms)/165.2 side/160.6 back/176.8 other side (hand in pocket); IMG_0701 43.5 neck button, 14.8 hand on fabric",
    "labels": "Button neck opening / Smooth fabric / Three-quarter sleeves",
    "note": "11.0 s, no VO. The c3 fabric close-up (20.0, a plain patch) and the sleeve windows (74-88 s, out of focus) dropped. qc.py centre: 8/24/-2/-4 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "skipped_no_vo"
   },
   {
    "date": "2026-11-29",
@@ -3475,6 +3471,7 @@
    "Elgini grey": "ELGINI E16495 Seluar Latihan Potongan Santai Lelaki S-XXL / Men's Relaxed Training Pants (ELGINI MALAYSIA, Mall, 5 options). 93% polyester 7% spandex cationic fabric, smooth with slight texture, breathable and stretchable; relaxed fit, elastic waist, side pockets, straight leg; for training, travel or casual wear. (Footage also shows a drawstring.) (owner screenshot 2026-11-21)"
   },
   "credits_note": "2026-11-18: ElevenLabs had ~7,700 of 40,000 credits left (reset 2026-12-16). Owner OK'd: VO on 2-3 videos per batch (~450 credits each) instead of all 5, until 2026-11-23; then a random half as planned, budget permitting. Stop VO when fewer than 4,000 credits are left.",
-  "per_batch": "2-3"
+  "per_batch": "5 (all)",
+  "from_2026_11_29": "Owner: 'cuba up video voice over shaja, create 5 sehari'. Every video gets a VO; only VO videos are sent to drafts (drafts kept: the API can't add the yellow basket)."
  }
 }
