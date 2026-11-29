@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
-  "Baju": 1,
-  "Seluar": 5
+  "Baju": 4,
+  "Seluar": 8
  },
  "cycle": {
   "Baju": 5,
@@ -3339,6 +3339,86 @@
    "note": "22.9 s review-style VO (399 credits). qc.py centre: wide cuts within 19 px except the 227.6 front (+34, raised arm; the centre line runs through the placket).",
    "delivery": "tiktok-draft (sent 2026-11-30 00:14 MYT)",
    "zernio_post_id": "6b0c4f6b142bb701a7572e66"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Seluar",
+   "folder": "Jogger pants black",
+   "cycle": 8,
+   "style": "cinematic",
+   "output": "output/daily/seluar_jogger-pants-black_c8.mp4",
+   "caption": "Jogger hitam straight cut, pinggang bertali dan poket tepi",
+   "plan": "schedule/plans/seluar_jogger-pants-black_c8/spec.json",
+   "scenes": "IMG_0238 213.6/77.4 front, 197.6/135.0 back, 89.6/107.6/98.8 side; IMG_0246 55.3 elastic waistband; IMG_0239 55.5 phone into pocket",
+   "labels": "Straight cut / Elastic drawstring waist / Side pockets",
+   "note": "20.8 s, VO (375 credits). qc.py centre: wide cuts within 16 px.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Baju",
+   "folder": "Boru Japan",
+   "cycle": 6,
+   "style": "fast_beat",
+   "output": "output/daily/baju_boru-japan_c6.mp4",
+   "caption": "Tee Boru Japan 240gsm, print Mount Fuji belakang",
+   "plan": "schedule/plans/baju_boru-japan_c6/spec.json",
+   "scenes": "IMG_0275 43.2/28.0/96.0 front, 45.8/106.6/86.0/59.6 side, 131.6/120.0/148.2 back; IMG_0278 62.5 hand on chest logo, 86.0 back print, 59.4 chest logo",
+   "labels": "240gsm heavyweight cotton / Chest logo print / Mount Fuji back print",
+   "note": "23.1 s, VO (368 credits). Footage stops at the shins. qc.py centre: wide cuts within 30 px.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Seluar",
+   "folder": "OS Red Stripe",
+   "cycle": 7,
+   "style": "detail_first",
+   "output": "output/daily/seluar_os-red-stripe_c7.mp4",
+   "caption": "Seluar wide leg jalur merah, pinggang bertali",
+   "plan": "schedule/plans/seluar_os-red-stripe_c7/spec.json",
+   "scenes": "IMG_0356 46.0/99.8 front, 135.0/130.2 back, 124.2/113.0/92.8 side; IMG_0359 6.9 hem stripe + shoe, 39.8 adjusting hem; IMG_0361 4.6 embroidered logo; IMG_0365 2.2 pocket lining",
+   "labels": "Striped side panel / Embroidered logo / Adjustable hem",
+   "note": "21.9 s, VO (374 credits). qc.py centre: wide cuts within 29 px.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Baju",
+   "folder": "Boru moon",
+   "cycle": 6,
+   "style": "classic",
+   "output": "output/daily/baju_boru-moon_c6.mp4",
+   "caption": "Tee Boru Moon, logo dada dan print bulan belakang",
+   "plan": "schedule/plans/baju_boru-moon_c6/spec.json",
+   "scenes": "IMG_0402 55.2/64.8 front, 27.8/115.4 back, 47.8/77.0 side; IMG_0405 7.0/20.2 chest logo + hand (no beard); IMG_0408 26.0/19.8 back print",
+   "labels": "200gsm combed cotton / Boru chest logo / Moon back print",
+   "note": "22.3 s, VO (361 credits). qc.py centre: wide cuts within 12 px.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Seluar",
+   "folder": "Zeke black slack",
+   "cycle": 7,
+   "style": "text_behind",
+   "output": "output/daily/seluar_zeke-black-slack_c7.mp4",
+   "caption": "Seluar Zeke hitam, pleats depan dan pinggang getah",
+   "plan": "schedule/plans/seluar_zeke-black-slack_c7/spec.json",
+   "scenes": "IMG_0317 209.4/191.2/195.2 front, 166.0/158.2 back, 133.4/131.4 side; IMG_0319 121.0 adjusting the back waist (handheld right side), 101.0 front pleats, 54.0 hand into pocket",
+   "labels": "Elastic back waist / Front pleats / Side pockets; big words OFFICE, ZEKE (opening 6.5 s only)",
+   "note": "21.1 s, VO (371 credits, Sam Wukong line). Right side only as the handheld close-up. qc.py centre: wide cuts within 13 px.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3428,7 +3508,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 2,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
