@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 4,
-  "Seluar": 8
+  "Baju": 7,
+  "Seluar": 10
  },
  "cycle": {
   "Baju": 5,
@@ -3419,6 +3419,81 @@
    "voiceover": true,
    "delivery": "tiktok-draft (sent 2026-12-01 00:18 MYT)",
    "zernio_post_id": "6b0da1be2b9ce2b10189c9f8"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Baju",
+   "folder": "Sweat shirt v neck grey",
+   "cycle": 6,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/baju_sweat-shirt-v-neck-grey_c6.mp4",
+   "caption": "Sweater V-neck kelabu, kait rib bertekstur",
+   "plan": "schedule/plans/baju_sweat-shirt-v-neck-grey_c6/spec.json",
+   "labels": "Split V-neck / Ribbed knit texture / Relaxed long sleeves",
+   "note": "19.9 s VO. Close-up tops lowered to 900 (no beard).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Seluar",
+   "folder": "Zeke white slack",
+   "cycle": 7,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-white-slack_c7.mp4",
+   "caption": "Seluar Zeke putih, pleats depan dan pinggang getah",
+   "plan": "schedule/plans/seluar_zeke-white-slack_c7/spec.json",
+   "labels": "Elastic waist / Front pleats / Side pockets",
+   "note": "20.9 s VO. qc.py centre: wide cuts within 20 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Baju",
+   "folder": "textured",
+   "cycle": 6,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/baju_textured_c6.mp4",
+   "caption": "Kemeja crinkle, tak payah seterika",
+   "plan": "schedule/plans/baju_textured_c6/spec.json",
+   "labels": "Crinkle textured fabric / Button cuffs / Long sleeves",
+   "note": "21.7 s VO. One front cut at ch 3300 to centre (clamped at 3580).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Seluar",
+   "folder": "Ironless premium slack black",
+   "cycle": 5,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/seluar_ironless-premium-slack-black_c5.mp4",
+   "caption": "Slack hitam ironless, butang pinggang dan poket tepi",
+   "plan": "schedule/plans/seluar_ironless-premium-slack-black_c5/spec.json",
+   "labels": "Ironless fabric / Button waist / Side pockets",
+   "note": "21.1 s VO, Sam Wukong line (once this batch). qc.py centre: wide cuts within 16 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Baju",
+   "folder": "VPG",
+   "cycle": 6,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/baju_vpg_c6.mp4",
+   "caption": "Polo knit VPG hitam, kolar V dan corak cable",
+   "plan": "schedule/plans/baju_vpg_c6/spec.json",
+   "labels": "Open V collar / Cable knit texture / Relaxed knit polo",
+   "note": "20.1 s VO. Blurry close-up IMG_0384 66.0 replaced by 30.0. Side/back wide cuts read low Laplacian (black knit, little texture), checked at 100 %.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3508,7 +3583,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 5,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }

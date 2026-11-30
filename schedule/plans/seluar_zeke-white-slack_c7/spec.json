@@ -1,0 +1,4 @@
+{"style":"torn_glitch","garment":"seluar","tops":{"IMG_0262.MOV":300,"IMG_0265.MOV":300},"ch":{"IMG_0262.MOV":3540,"IMG_0265.MOV":3540},
+ "cuts":[["IMG_0262.MOV",58.0,2.6,"front"],["IMG_0262.MOV",126.6,2.67,"side"],["IMG_0265.MOV",63.6,1.73,"back"],
+         ["IMG_0263.MOV",52.0,2.55,"detail",3200,{"top":400}],["IMG_0263.MOV",75.6,1.1,"detail",3200,{"top":640}],["IMG_0263.MOV",41.95,2.3,"detail",3200,{"top":640}],
+         ["IMG_0262.MOV",118.6,1.72,"side"],["IMG_0265.MOV",111.8,1.72,"back"],["IMG_0263.MOV",39.0,2.14,"detail"],["IMG_0262.MOV",59.2,2.27,"front"]]}
