@@ -4,7 +4,7 @@
  "next_type": "Seluar",
  "pointer": {
   "Baju": 8,
-  "Seluar": 11
+  "Seluar": 12
  },
  "cycle": {
   "Baju": 5,
@@ -3528,6 +3528,22 @@
    "note": "21.4 s VO. Tripod footage stops at the thigh (no feet). Collar close-up IMG_0269 12.2 showed the beard, replaced by IMG_0267 124.9. qc.py centre: wide cuts within 27 px except the sleeve roll (+38, arm out; placket on the line) and the second side view (-18 mean, swings -53..+30 with the arm).",
    "delivery": "tiktok-draft (sent 2026-12-02 01:26 MYT)",
    "zernio_post_id": "6b0f0361efef45ce20c79351"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Seluar",
+   "folder": "Zeke loose sweat pants grey",
+   "cycle": 4,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-loose-sweat-pants-grey_c4.mp4",
+   "caption": "Sweat pants Zeke kelabu, loose dan bertali serut",
+   "plan": "schedule/plans/seluar_zeke-loose-sweat-pants-grey_c4/spec.json",
+   "labels": "Loose fit / Drawstring waist / Deep side pockets",
+   "scenes": "IMG_0729 56.2 front, 20.8 seated crossing the leg, 62.4 side (hand into pocket), 125.8 back, 83.2 other side, 75.8 front hands into pockets; IMG_0730 11.2 front; IMG_0731 43.0 pocket with label, 22.0 tying the drawstring, 31.0 hand in pocket; IMG_0733 3.0 walking",
+   "note": "22.9 s VO. qc.py centre: wide cuts within 10 px except the seated cut (+58 from the crossed leg; torso on the line).",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3617,7 +3633,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 1,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
