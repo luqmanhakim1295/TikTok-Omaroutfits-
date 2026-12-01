@@ -1,14 +1,14 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
-  "Baju": 8,
-  "Seluar": 12
+  "Baju": 9,
+  "Seluar": 0
  },
  "cycle": {
   "Baju": 5,
-  "Seluar": 6
+  "Seluar": 7
  },
  "folders": {
   "Baju": [
@@ -3544,6 +3544,38 @@
    "note": "22.9 s VO. qc.py centre: wide cuts within 10 px except the seated cut (+58 from the crossed leg; torso on the line).",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Baju",
+   "folder": "Yooka corduroy blue",
+   "cycle": 6,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-corduroy-blue_c6.mp4",
+   "caption": "Kemeja corduroy biru Yooka, poket dada dan lengan boleh lipat",
+   "plan": "schedule/plans/baju_yooka-corduroy-blue_c6/spec.json",
+   "labels": "Fine corduroy texture / Chest pocket / Roll-up sleeves",
+   "scenes": "IMG_0302 50.0 crossing arms, 65.0 side, 121.0 hands into pockets, 147.0/151.2 back, 29.8 rolling the sleeve; IMG_0301 60.2 other side; IMG_0303 90.0 corduroy texture; IMG_0304 73.0 hand on chest pocket, 124.4 collar and placket, 85.0 hand on chest, 13.5 placket with the phone",
+   "note": "22.6 s VO. Close-up tops lowered to 640 (no beard). IMG_0305 47.6 dropped (out of focus, Laplacian 5). qc.py centre: wide cuts within 14 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Seluar",
+   "folder": "Zeke trouser khaki",
+   "cycle": 4,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-trouser-khaki_c4.mp4",
+   "caption": "Seluar suit Zeke khaki, straight cut dan pinggang belakang getah",
+   "plan": "schedule/plans/seluar_zeke-trouser-khaki_c4/spec.json",
+   "labels": "Straight cut / Elastic back waist / Slant side pockets",
+   "scenes": "IMG_0734 158.2 seated crossing the leg, 54.2 side, 33.2 front, 61.6 other side, 146.4 sitting down, 40.6 front, 96.2 back, 122.0 front hand to pocket; IMG_0736 13.0 front waist, 21.0 elastic back waist, 2.2 hand into slant pocket, 7.9 hand into front pocket",
+   "note": "24.5 s VO, Sam Wukong line (once this batch). Walking POV IMG_0735 dropped (soft, mostly floor). Wide crops ch 1640-1700 of 1920 to centre on 1080p footage. qc.py centre: wide cuts within 14 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3633,7 +3665,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 1,
+  "next": 3,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
