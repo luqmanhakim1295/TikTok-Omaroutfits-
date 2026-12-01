@@ -3433,7 +3433,8 @@
    "labels": "Split V-neck / Ribbed knit texture / Relaxed long sleeves",
    "note": "19.9 s VO. Close-up tops lowered to 900 (no beard).",
    "delivery": "pending",
-   "send_first": true
+   "send_first": true,
+   "hold": "VO wording differs from the listing (owner asked 2026-12-01 whether to regenerate); not sent until he answers"
   },
   {
    "date": "2026-12-01",
@@ -3447,8 +3448,8 @@
    "plan": "schedule/plans/seluar_zeke-white-slack_c7/spec.json",
    "labels": "Elastic waist / Front pleats / Side pockets",
    "note": "20.9 s VO. qc.py centre: wide cuts within 20 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-02 00:20 MYT)",
+   "zernio_post_id": "6b0ef3c0bda0773bf97d451b"
   },
   {
    "date": "2026-12-01",
@@ -3462,8 +3463,8 @@
    "plan": "schedule/plans/baju_textured_c6/spec.json",
    "labels": "Crinkle textured fabric / Button cuffs / Long sleeves",
    "note": "21.7 s VO. One front cut at ch 3300 to centre (clamped at 3580).",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-02 00:21 MYT)",
+   "zernio_post_id": "6b0ef3f247d484779d036c2a"
   },
   {
    "date": "2026-12-01",
@@ -3477,8 +3478,8 @@
    "plan": "schedule/plans/seluar_ironless-premium-slack-black_c5/spec.json",
    "labels": "Ironless fabric / Button waist / Side pockets",
    "note": "21.1 s VO, Sam Wukong line (once this batch). qc.py centre: wide cuts within 16 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-02 00:21 MYT)",
+   "zernio_post_id": "6b0ef42447d484779d036ce0"
   },
   {
    "date": "2026-12-01",
@@ -3493,7 +3494,8 @@
    "labels": "Open V collar / Cable knit texture / Relaxed knit polo",
    "note": "20.1 s VO. Blurry close-up IMG_0384 66.0 replaced by 30.0. Side/back wide cuts read low Laplacian (black knit, little texture), checked at 100 %.",
    "delivery": "pending",
-   "send_first": true
+   "send_first": true,
+   "hold": "VO wording differs from the listing (owner asked 2026-12-01 whether to regenerate); not sent until he answers"
   }
  ],
  "discontinued": [
