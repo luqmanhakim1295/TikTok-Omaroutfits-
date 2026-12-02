@@ -3621,7 +3621,7 @@
    "plan": "schedule/plans/baju_zeke-coffee_c6/spec.json",
    "labels": "Embroidered Z logo / Ribbed crew neck / Soft cool fabric",
    "scenes": "IMG_0316 22.2 front (hand up), 48.0 side, 98.6 back, 66.8 other side, 43.4 front hands into pockets, 140.6/171.8/116.8/33.4 front (crossed hands, phone, hands into pockets), 146.4 back; IMG_0315 77.2/40.0 ribbed neck, 38.2 Z logo, 55.2 fabric",
-   "note": "21.5 s VO. text_behind (ZEKE / COFFEE) on the opening 7.45 s. Close-up tops 740-1000 (no beard). Blurred fabric close-up (IMG_0315 84.4) replaced. qc.py centre: wide cuts within 41 px (-41/-34 on the phone and crossed-hands cuts, the shirt follows his arm).",
+   "note": "21.5 s VO. text_behind (ZEKE / COFFEE) on the opening 7.45 s. Close-up tops 740-1000 (no beard). Blurred fabric close-up (IMG_0315 84.4) replaced. Cuts 9-10 re-centred (x shifted, cut 10 ch 3000); qc.py centre: wide cuts within 28 px.",
    "delivery": "pending",
    "send_first": true
   }
