@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 11,
+  "Baju": 12,
   "Seluar": 2
  },
  "cycle": {
@@ -3640,6 +3640,22 @@
    "note": "22.1 s VO. Static pocket close-ups (IMG_0560 33.0/37.5) replaced by hand-into-pocket ones (rule 2g). qc.py centre: wide cuts within 27 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Baju",
+   "folder": "Zeke windbreaker",
+   "cycle": 7,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/baju_zeke-windbreaker_c7.mp4",
+   "caption": "Windbreaker Zeke dua tona, ada hood dan zip",
+   "plan": "schedule/plans/baju_zeke-windbreaker_c7/spec.json",
+   "labels": "Hooded zip jacket / Two-tone colour / Zip pockets",
+   "scenes": "IMG_0203-2 349.0 front (hands to pockets), 387.8/379.6 side, 439.8 other side (phone into pocket), 330.0 zipping up, 472.8/460.6 back, 366.6 front hands into pockets; IMG_0205 192.0 back panel, 255.0 Z logo with hand, 120.0 hands on two-tone panel, 57.0 phone into zip pocket",
+   "note": "20.9 s VO. Close-up tops 900 (no beard). A second phone-into-pocket wide cut (401.6/414.2) replaced so no scene repeats. qc.py centre: wide cuts within 22 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3729,7 +3745,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 1,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
