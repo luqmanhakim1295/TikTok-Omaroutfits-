@@ -3624,6 +3624,22 @@
    "note": "21.5 s VO. text_behind (ZEKE / COFFEE) on the opening 7.45 s. Close-up tops 740-1000 (no beard). Blurred fabric close-up (IMG_0315 84.4) replaced. Cuts 9-10 re-centred (x shifted, cut 10 ch 3000); qc.py centre: wide cuts within 28 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Seluar",
+   "folder": "Cargo elgini",
+   "cycle": 7,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-elgini_c7.mp4",
+   "caption": "Cargo Elgini softshell, kalis air dan stretch",
+   "plan": "schedule/plans/seluar_cargo-elgini_c7/spec.json",
+   "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
+   "scenes": "IMG_0559 38.8/43.6 front (hands into pockets), 24.4 other side; IMG_0557 216.2 side (hand in pocket), 281.0 back, 152.6/164.0 front; IMG_0560 17.0/28.0 cargo pocket and waist, 13.0 front waist, 42.0 hand into side pocket, 272.3 waistband with hands, 186.0 hand into back pocket",
+   "note": "22.1 s VO. Static pocket close-ups (IMG_0560 33.0/37.5) replaced by hand-into-pocket ones (rule 2g). qc.py centre: wide cuts within 27 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3713,7 +3729,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 6,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
