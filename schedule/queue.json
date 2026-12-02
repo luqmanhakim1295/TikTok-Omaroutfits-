@@ -3,8 +3,8 @@
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Baju",
  "pointer": {
-  "Baju": 9,
-  "Seluar": 0
+  "Baju": 10,
+  "Seluar": 1
  },
  "cycle": {
   "Baju": 5,
@@ -3576,6 +3576,38 @@
    "note": "24.5 s VO, Sam Wukong line (once this batch). Walking POV IMG_0735 dropped (soft, mostly floor). Wide crops ch 1640-1700 of 1920 to centre on 1080p footage. qc.py centre: wide cuts within 14 px.",
    "delivery": "tiktok-draft (sent 2026-12-03 00:25 MYT)",
    "zernio_post_id": "6b10468722f858dc890a78c8"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Baju",
+   "folder": "Yooka open collar black",
+   "cycle": 6,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-open-collar-black_c6.mp4",
+   "caption": "Kemeja open collar Yooka hitam, kain kapas ringan",
+   "plan": "schedule/plans/baju_yooka-open-collar-black_c6/spec.json",
+   "labels": "Open collar / Full button front / Light cotton fabric",
+   "scenes": "IMG_0300 343.6 front hands into pockets, 219.6 side, 323.4 other side (phone; cx 960), 361.4 front, 235.6 front, 294.2 front, 269.2 back, 353.8 front, 171.8 front; IMG_0274 55.8 crossing arms, 82.8 back; IMG_0272 21.0 collar; IMG_0271 99.0/104.5 hand on chest, button",
+   "note": "23.9 s VO, 14 cuts. Close-up tops 1100-1150 (no beard). Soft/blank close-ups (IMG_0271 115.0, IMG_0272 56.0, IMG_0271 34.5 empty rack) replaced. qc.py centre reads +46..+82 on two cuts because the black rack merges with the black shirt; centre-line frames show the placket on the line (trouser rows -20).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Seluar",
+   "folder": "Baggy corduroy pants",
+   "cycle": 8,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/seluar_baggy-corduroy-pants_c8.mp4",
+   "caption": "Seluar corduroy baggy, pinggang getah sampai 5XL",
+   "plan": "schedule/plans/seluar_baggy-corduroy-pants_c8/spec.json",
+   "labels": "Elastic waist / Soft corduroy / 4 pockets",
+   "scenes": "IMG_0279 14.0 hand into pocket, 50.0 waistband, 19.0 corduroy, 64.0 DENIM patch, 27.4 phone into pocket (outside to fully in); IMG_0276 226.0 front, 311.8 back, 111.8 side, 187.8 front, 107.6 walking, 137.8 seated, 253.2 other side, 292.2 front",
+   "note": "22.7 s VO. Back window 307.6 dropped (underwear band showed), 311.8 used. qc.py centre: wide cuts within 26 px except the seated cut (+42 from the crossed leg).",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3665,7 +3697,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 3,
+  "next": 5,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
