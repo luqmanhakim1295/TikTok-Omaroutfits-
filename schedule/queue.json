@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 14,
-  "Seluar": 4
+  "Seluar": 5
  },
  "cycle": {
   "Baju": 5,
@@ -3720,6 +3720,22 @@
    "note": "19.8 s VO. Both profiles found this time (89.2 and 96.0). Side 96.0 re-centred by hand: the black rack fooled the mask. qc.py centre: wide cuts within 28 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Seluar",
+   "folder": "Elgini relaxed pants",
+   "cycle": 8,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/seluar_elgini-relaxed-pants_c8.mp4",
+   "caption": "Seluar Elgini relaxed tricot, selesa untuk travel",
+   "plan": "schedule/plans/seluar_elgini-relaxed-pants_c8/spec.json",
+   "labels": "Soft tricot fabric / Drawstring waist / Side pockets",
+   "scenes": "IMG_0397 51.2 front, 86.2 back, 57.0 side, 105.6 front (drawstring), 94.4 front; IMG_0398 108.6 front hands into pockets, 112.0 crossing arms, 46.8 other side (hand into pocket); IMG_0400 6.0 fabric moving with logo, 52.0 hand into pocket, 44.0 E logo walking",
+   "note": "23.5 s VO, Sam Wukong line (once this batch). text_behind (ELGINI / RELAXED) on the opening 5.95 s. Soft fabric close-up (IMG_0400 18.0, Laplacian 19) and a static logo cut replaced. qc.py centre: wide cuts within 16 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3809,7 +3825,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 5,
+  "next": 6,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
