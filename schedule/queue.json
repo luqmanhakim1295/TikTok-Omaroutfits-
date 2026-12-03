@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 12,
+  "Baju": 13,
   "Seluar": 3
  },
  "cycle": {
@@ -3671,6 +3671,22 @@
    "scenes": "IMG_0370 211.8/209.6 front (hands on hips), 204.4 side (three-quarter rear), 167.6 back, 113.6 front, 126.2 other side, 179.6 back hand into back pocket; IMG_0368 15.0 phone into side pocket, 18.2 hand on pocket; IMG_0369 7.5 phone into cargo pocket, 20.0 snap button",
    "note": "23.5 s VO. A close-up past the end of IMG_0368 (22.3 s) shortened the first render; fixed. qc.py centre: wide cuts within 10 px. The right side is a three-quarter rear view (no clean right profile in the footage).",
    "delivery": "pending"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Baju",
+   "folder": "Advo microfibre tshirt wine",
+   "cycle": 4,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/baju_advo-microfibre-tshirt-wine_c4.mp4",
+   "caption": "Tshirt Advo microfiber wine, cepat kering dan bernafas",
+   "plan": "schedule/plans/baju_advo-microfibre-tshirt-wine_c4/spec.json",
+   "labels": "Quick-dry microfiber / Breathable mesh panel / Crew neck",
+   "scenes": "IMG_0693 33.4 front (pulling the hem), 83.4 side, 100.0 other side (hand into pocket), 68.6 crossing arms, 144.8 back, 44.8 arm out, 114.2 pulling the hem; IMG_0695 17.0 mesh neckline, 117.9 mesh side panel (top 320, no beard), 31.0 fabric",
+   "note": "21.5 s VO. Two front windows where he bends and the face shows (39.4, 52.4) replaced. Side cuts re-centred with cx. qc.py centre: wide cuts within 26 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3760,7 +3776,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 2,
+  "next": 3,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
