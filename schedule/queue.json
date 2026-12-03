@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 12,
-  "Seluar": 2
+  "Seluar": 3
  },
  "cycle": {
   "Baju": 5,
@@ -3656,6 +3656,21 @@
    "note": "20.9 s VO. Close-up tops 900 (no beard). A second phone-into-pocket wide cut (401.6/414.2) replaced so no scene repeats. qc.py centre: wide cuts within 22 px.",
    "delivery": "tiktok-draft (sent 2026-12-04 00:27 MYT)",
    "zernio_post_id": "6b11987b8d34d294275ac7df"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Seluar",
+   "folder": "Cargo grey",
+   "cycle": 8,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-grey_c8.mp4",
+   "caption": "Seluar cargo grey enam poket, kain cotton",
+   "plan": "schedule/plans/seluar_cargo-grey_c8/spec.json",
+   "labels": "6 pockets / 100% cotton / Straight cut",
+   "scenes": "IMG_0370 211.8/209.6 front (hands on hips), 204.4 side (three-quarter rear), 167.6 back, 113.6 front, 126.2 other side, 179.6 back hand into back pocket; IMG_0368 15.0 phone into side pocket, 18.2 hand on pocket; IMG_0369 7.5 phone into cargo pocket, 20.0 snap button",
+   "note": "23.5 s VO. A close-up past the end of IMG_0368 (22.3 s) shortened the first render; fixed. qc.py centre: wide cuts within 10 px. The right side is a three-quarter rear view (no clean right profile in the footage).",
+   "delivery": "pending"
   }
  ],
  "discontinued": [
@@ -3745,7 +3760,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 1,
+  "next": 2,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
