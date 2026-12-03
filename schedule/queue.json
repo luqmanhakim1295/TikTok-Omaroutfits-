@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 13,
+  "Baju": 14,
   "Seluar": 4
  },
  "cycle": {
@@ -3704,6 +3704,22 @@
    "note": "20.7 s VO. qc.py centre: wide cuts within 16 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Baju",
+   "folder": "Bgm men roundneck olive",
+   "cycle": 4,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/baju_bgm-men-roundneck-olive_c4.mp4",
+   "caption": "Tshirt BGM olive, cotton dan logo kecil di dada",
+   "plan": "schedule/plans/baju_bgm-men-roundneck-olive_c4/spec.json",
+   "labels": "Ribbed crew neck / Embroidered logo / 100% cotton",
+   "scenes": "IMG_0699 30.2 ribbed neck (top 700, no beard), 45.2 finger on the logo, 49.0 pinching the fabric at the logo; IMG_0697 75.4 front pulling the hem, 89.2 side, 128.8 back, 96.0 other side (hand in pocket, cx 520), 102.8 crossing arms (cx 530), 60.0 hand on chest",
+   "note": "19.8 s VO. Both profiles found this time (89.2 and 96.0). Side 96.0 re-centred by hand: the black rack fooled the mask. qc.py centre: wide cuts within 28 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3793,7 +3809,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 4,
+  "next": 5,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
