@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 0,
-  "Seluar": 5
+  "Seluar": 6
  },
  "cycle": {
   "Baju": 6,
@@ -3751,6 +3751,22 @@
    "scenes": "IMG_0700 45.6 front pulling the hem then crossing arms, 165.2 side, 160.6 back, 65.2 front, 88.8 arm out and hands to collar, 176.8 other side (hand into pocket), 100.4 hand on chest, 193.4 hands at wrist; IMG_0701 12.9 placket then hand on fabric, 47.0 hand at the neck button (top 120, no beard)",
    "note": "24.7 s VO, Sam Wukong line (once this batch). Plain fabric close-up and a second crossed-arms cut replaced. qc.py centre: wide cuts within 20 px except the first side (+32: the black rack beside him reads as body; centre line through the kurta).",
    "delivery": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Seluar",
+   "folder": "Jogger pants black",
+   "cycle": 9,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_jogger-pants-black_c9.mp4",
+   "caption": "Jogger hitam slim, ambil satu size besar",
+   "plan": "schedule/plans/seluar_jogger-pants-black_c9/spec.json",
+   "labels": "Slim straight cut / Elastic drawstring waist / Two side pockets",
+   "scenes": "IMG_0238 213.6 front, 197.6 back, 89.6 side, 183.8/77.4 front, 140.0 back (hands into back pockets), 107.6 other side, 134.0 back; IMG_0246 56.0 elastic waistband, 27.0 stretching the fabric; IMG_0239 53.6 phone into pocket",
+   "note": "23.1 s VO. Soft close-ups from IMG_0239 (44-50, Laplacian 5-10) and a second phone cut dropped. qc.py centre: wide cuts within 20 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3840,7 +3856,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 1,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
