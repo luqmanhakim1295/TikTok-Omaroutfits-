@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 1,
+  "Baju": 2,
   "Seluar": 7
  },
  "cycle": {
@@ -3800,6 +3800,22 @@
    "note": "22.4 s VO. Windows from c7, re-ordered for the VO. qc.py centre: wide cuts within 25 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Baju",
+   "folder": "Boru Japan",
+   "cycle": 7,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/baju_boru-japan_c7.mp4",
+   "caption": "Tee Boru lengan panjang, print Gunung Fuji belakang",
+   "plan": "schedule/plans/baju_boru-japan_c7/spec.json",
+   "labels": "Mount Fuji back print / 240gsm heavy cotton / Long sleeves",
+   "scenes": "IMG_0278 60.0 chest logo then hand (top 840, no beard), 82.6 back print; IMG_0275 131.6/120.0/148.2 back, 28.0/96.0/43.2 front, 106.6 side (cx 1190, top 330), 45.8/86.0 sides (turning)",
+   "note": "23.0 s VO. Footage stops at the shins. Side cut lowered to top 330 so his face does not show when he bends. qc.py centre: wide cuts within 19 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3889,7 +3905,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 1,
+  "next": 5,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
