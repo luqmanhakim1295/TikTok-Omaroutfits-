@@ -1,13 +1,13 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 14,
+  "Baju": 0,
   "Seluar": 5
  },
  "cycle": {
-  "Baju": 5,
+  "Baju": 6,
   "Seluar": 7
  },
  "folders": {
@@ -3736,6 +3736,21 @@
    "note": "23.5 s VO, Sam Wukong line (once this batch). text_behind (ELGINI / RELAXED) on the opening 5.95 s. Soft fabric close-up (IMG_0400 18.0, Laplacian 19) and a static logo cut replaced. qc.py centre: wide cuts within 16 px.",
    "delivery": "tiktok-draft (sent 2026-12-05 00:31 MYT)",
    "zernio_post_id": "6b12eae23770cc162c2f0727"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Baju",
+   "folder": "Kurta atiq teal blue",
+   "cycle": 6,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_kurta-atiq-teal-blue_c6.mp4",
+   "caption": "Kurta Attiq como crepe, lengan tiga suku",
+   "plan": "schedule/plans/baju_kurta-atiq-teal-blue_c6/spec.json",
+   "labels": "Soft como crepe / 3/4 sleeves / Side pocket",
+   "scenes": "IMG_0700 45.6 front pulling the hem then crossing arms, 165.2 side, 160.6 back, 65.2 front, 88.8 arm out and hands to collar, 176.8 other side (hand into pocket), 100.4 hand on chest, 193.4 hands at wrist; IMG_0701 12.9 placket then hand on fabric, 47.0 hand at the neck button (top 120, no beard)",
+   "note": "24.7 s VO, Sam Wukong line (once this batch). Plain fabric close-up and a second crossed-arms cut replaced. qc.py centre: wide cuts within 20 px except the first side (+32: the black rack beside him reads as body; centre line through the kurta).",
+   "delivery": "pending"
   }
  ],
  "discontinued": [
@@ -3825,7 +3840,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 6,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
