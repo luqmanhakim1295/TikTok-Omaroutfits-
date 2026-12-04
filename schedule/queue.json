@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 1,
-  "Seluar": 6
+  "Seluar": 7
  },
  "cycle": {
   "Baju": 6,
@@ -3782,6 +3782,22 @@
    "labels": "Quick-dry microfiber / Polo collar / Short sleeves",
    "scenes": "IMG_0233 280.8 front pulling the hem, 388.6 side (hand in pocket), 227.6 crossing arms (cx 1100), 379.8/365.4 back, 307.0 other side; IMG_0235 96.5 hand on fabric, 74.0 hand on chest, 125.0 collar placket (top 1600), 41.0 sleeve (top 1240, no beard)",
    "note": "20.4 s VO. Style cinematic instead of torn_glitch so this product does not repeat its last style (c6 was torn_glitch). Windows from c6, re-ordered for the VO. qc.py centre: wide cuts within 29 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Seluar",
+   "folder": "OS Red Stripe",
+   "cycle": 8,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/seluar_os-red-stripe_c8.mp4",
+   "caption": "Seluar wide leg jalur merah, hujung kaki boleh laras",
+   "plan": "schedule/plans/seluar_os-red-stripe_c8/spec.json",
+   "labels": "Side stripe panel / Embroidered logo / Adjustable hem",
+   "scenes": "IMG_0356 46.0/99.8 front, 135.0/130.2 back, 124.2/92.8/113.0 side; IMG_0359 6.9 hem stripe + shoe, 39.8 adjusting the hem; IMG_0361 4.6 embroidered logo; IMG_0365 2.2 pocket lining",
+   "note": "22.4 s VO. Windows from c7, re-ordered for the VO. qc.py centre: wide cuts within 25 px.",
    "delivery": "pending",
    "send_first": true
   }
