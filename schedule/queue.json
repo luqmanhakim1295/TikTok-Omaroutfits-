@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 2,
+  "Baju": 3,
   "Seluar": 8
  },
  "cycle": {
@@ -3830,6 +3830,22 @@
    "labels": "Elastic back waist / Front pleats / Side pockets",
    "scenes": "IMG_0317 209.4/191.2/111.4/176.8 front (hands into pockets), 166.0/158.2 back, 133.4 side; IMG_0319 121.0 adjusting the back waist (handheld, right side), 101.0 front pleats, 54.0 hand into pocket",
    "note": "21.0 s VO. text_behind (OFFICE / ZEKE) on the opening 9.07 s. Right profile only as the handheld close-up (IMG_0319 121.0); the tripod clip has one side profile. qc.py centre: wide cuts within 22 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Baju",
+   "folder": "Boru moon",
+   "cycle": 7,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/baju_boru-moon_c7.mp4",
+   "caption": "Tee Boru Moon, print bulan besar di belakang",
+   "plan": "schedule/plans/baju_boru-moon_c7/spec.json",
+   "labels": "Moon back print / Chest logo / 200gsm combed cotton",
+   "scenes": "IMG_0402 55.2 front (phone), 47.8 side (hand into pocket), 27.8/115.4 back, 77.0 other side, 64.8 front; IMG_0408 26.0/19.8 back print; IMG_0405 7.0/20.2 chest logo + hand (no beard)",
+   "note": "20.1 s VO. Style flash_punch instead of classic (last two Boru moon videos were classic). Side cuts lowered to top 330 so the face does not show when he looks down. Black tee wide cuts read low Laplacian (10-27); checked at 100 %, sharp. qc.py centre: wide cuts within 25 px.",
    "delivery": "pending",
    "send_first": true
   }
