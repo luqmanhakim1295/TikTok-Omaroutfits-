@@ -1,9 +1,9 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 3,
+  "Baju": 4,
   "Seluar": 9
  },
  "cycle": {
@@ -3864,6 +3864,22 @@
    "note": "19.0 s VO. c7 used two cuts of the same profile; this time both profiles (66.6 left, 118.6 right). Soft pleats close-ups (72.0, 78.0) replaced by 76.0. qc.py centre: wide cuts within 26 px.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Baju",
+   "folder": "F1 team",
+   "cycle": 6,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/baju_f1-team_c6.mp4",
+   "caption": "Jersey F1 inspired, ringan dan sejuk",
+   "plan": "schedule/plans/baju_f1-team_c6/spec.json",
+   "labels": "All-over print / Light polyester / Runs small, size up",
+   "scenes": "IMG_0339 117.6/109.6 front (pulling the hem, hands into pockets), 169.0/221.2 back, 133.4 side (ch 2900 cx 1290), 240.8 other side (hand into pocket); IMG_0343 84.4 sponsor logos (top 600), 76.5/98.0/110.0 chest and print with hand (top 800-1000, no beard)",
+   "note": "20.8 s VO. qc.py centre: wide cuts within 14 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3953,7 +3969,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 5,
+  "next": 3,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
