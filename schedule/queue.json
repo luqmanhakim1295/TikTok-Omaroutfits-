@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 2,
-  "Seluar": 7
+  "Seluar": 8
  },
  "cycle": {
   "Baju": 6,
@@ -3816,6 +3816,22 @@
    "note": "23.0 s VO. Footage stops at the shins. Side cut lowered to top 330 so his face does not show when he bends. qc.py centre: wide cuts within 19 px.",
    "delivery": "tiktok-draft (sent 2026-12-06 00:36 MYT)",
    "zernio_post_id": "6b143d98036e81520d5339f8"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Seluar",
+   "folder": "Zeke black slack",
+   "cycle": 8,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-black-slack_c8.mp4",
+   "caption": "Slack Zeke hitam, pinggang getah dan pleats depan",
+   "plan": "schedule/plans/seluar_zeke-black-slack_c8/spec.json",
+   "labels": "Elastic back waist / Front pleats / Side pockets",
+   "scenes": "IMG_0317 209.4/191.2/111.4/176.8 front (hands into pockets), 166.0/158.2 back, 133.4 side; IMG_0319 121.0 adjusting the back waist (handheld, right side), 101.0 front pleats, 54.0 hand into pocket",
+   "note": "21.0 s VO. text_behind (OFFICE / ZEKE) on the opening 9.07 s. Right profile only as the handheld close-up (IMG_0319 121.0); the tripod clip has one side profile. qc.py centre: wide cuts within 22 px.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
