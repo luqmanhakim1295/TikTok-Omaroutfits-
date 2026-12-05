@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
   "Baju": 3,
-  "Seluar": 8
+  "Seluar": 9
  },
  "cycle": {
   "Baju": 6,
@@ -3846,6 +3846,22 @@
    "labels": "Moon back print / Chest logo / 200gsm combed cotton",
    "scenes": "IMG_0402 55.2 front (phone), 47.8 side (hand into pocket), 27.8/115.4 back, 77.0 other side, 64.8 front; IMG_0408 26.0/19.8 back print; IMG_0405 7.0/20.2 chest logo + hand (no beard)",
    "note": "20.1 s VO. Style flash_punch instead of classic (last two Boru moon videos were classic). Side cuts lowered to top 330 so the face does not show when he looks down. Black tee wide cuts read low Laplacian (10-27); checked at 100 %, sharp. qc.py centre: wide cuts within 25 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Seluar",
+   "folder": "Zeke white slack",
+   "cycle": 8,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-white-slack_c8.mp4",
+   "caption": "Seluar Zeke putih, pinggang getah dan pleats",
+   "plan": "schedule/plans/seluar_zeke-white-slack_c8/spec.json",
+   "labels": "Elastic waist / Front pleats / Side pockets",
+   "scenes": "IMG_0262 95.6/112.8/58.0 front (hands into pockets, crossing step), 66.6 left side (turning; ch 3300 top 480), 118.6 right side (hand in pocket); IMG_0265 63.6/111.8 back; IMG_0263 52.0 waist (top 400), 76.0 pleats with hands, 36.0 hand at pocket (top 640, no boxer band)",
+   "note": "19.0 s VO. c7 used two cuts of the same profile; this time both profiles (66.6 left, 118.6 right). Soft pleats close-ups (72.0, 78.0) replaced by 76.0. qc.py centre: wide cuts within 26 px.",
    "delivery": "pending",
    "send_first": true
   }
