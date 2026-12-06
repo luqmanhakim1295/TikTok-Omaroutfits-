@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 4,
-  "Seluar": 10
+  "Baju": 7,
+  "Seluar": 12
  },
  "cycle": {
   "Baju": 6,
@@ -3432,8 +3432,7 @@
    "plan": "schedule/plans/baju_sweat-shirt-v-neck-grey_c6/spec.json",
    "labels": "Split V-neck / Ribbed knit texture / Relaxed long sleeves",
    "note": "19.9 s VO. Close-up tops lowered to 900 (no beard).",
-   "delivery": "pending",
-   "send_first": true,
+   "delivery": "superseded by c7 (VO wording fixed, 2026-12-07)",
    "hold": "VO wording differs from the listing (owner asked 2026-12-01 whether to regenerate); not sent until he answers"
   },
   {
@@ -3493,8 +3492,7 @@
    "plan": "schedule/plans/baju_vpg_c6/spec.json",
    "labels": "Open V collar / Cable knit texture / Relaxed knit polo",
    "note": "20.1 s VO. Blurry close-up IMG_0384 66.0 replaced by 30.0. Side/back wide cuts read low Laplacian (black knit, little texture), checked at 100 %.",
-   "delivery": "pending",
-   "send_first": true,
+   "delivery": "superseded by c7 (VO wording fixed, 2026-12-07)",
    "hold": "VO wording differs from the listing (owner asked 2026-12-01 whether to regenerate); not sent until he answers"
   },
   {
@@ -3896,6 +3894,86 @@
    "note": "21.9 s VO, Sam Wukong line (once this batch). Footage has only one clean side profile: the opposite profile (IMG_0703 ~80 s, ~130 s) is a turning step with the light stand in frame, so both side cuts show the same profile. qc.py centre: wide cuts within 11 px.",
    "delivery": "tiktok-draft (sent 2026-12-07 00:40 MYT)",
    "zernio_post_id": "6b15900eeab5f37cc4cbca4b"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Baju",
+   "folder": "Sweat shirt v neck grey",
+   "cycle": 7,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/baju_sweat-shirt-v-neck-grey_c7.mp4",
+   "caption": "Sweater V-neck herringbone, kemas tapi tak tebal",
+   "plan": "schedule/plans/baju_sweat-shirt-v-neck-grey_c7/spec.json",
+   "labels": "Herringbone pattern / Loose casual fit / Long sleeves",
+   "scenes": "IMG_0386 44.0/60.0 V-neck texture close-ups (top 900, no beard); IMG_0391-2 98.7 front crossed arms, 59.8 turn to side, 22.4 front cuff; IMG_0382 106.6 back hands to hips, 110.3 turn to other side",
+   "note": "20.0 s VO, wording from the listing (herringbone, V-neck, loose, long sleeves). Replaces held c6. Front cut ch 3300 (crop clamped at 3440); qc reads +55 there because of crossed legs, shoulders are on the centre line on the sheet.",
+   "delivery": "tiktok-draft (sent 2026-12-07 01:55 MYT)",
+   "zernio_post_id": "6b15a1322f57637f0358f60e"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Seluar",
+   "folder": "Jeans light blue",
+   "cycle": 5,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/seluar_jeans-light-blue_c5.mp4",
+   "caption": "Jeans light blue straight cut, pinggang getah",
+   "plan": "schedule/plans/seluar_jeans-light-blue_c5/spec.json",
+   "labels": "Elastic drawstring waist / Practical pockets / Straight cut denim",
+   "scenes": "IMG_0723 129.8 front hands into pockets, 76.4 side, 99.0 back hands into back pockets, 121.8 opposite side; IMG_0728 28.9 rising from chair, 35.9 leg cross; IMG_0724 18.6 drawstring stretch, 61.6 back pocket, 36.9 side pocket; IMG_0727 9.2 drawstring",
+   "note": "18.1 s VO. Text behind: JEANS, LIGHT BLUE. 1080p source, low Laplacian on flat denim checked at 100 %.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Baju",
+   "folder": "textured",
+   "cycle": 7,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_textured_c7.mp4",
+   "caption": "Kemeja bubble texture, tak payah gosok",
+   "plan": "schedule/plans/baju_textured_c7/spec.json",
+   "labels": "Bubble texture / Anti-wrinkle / Long sleeves",
+   "scenes": "IMG_0253 162.6 front crossing arms, 194.0 back, 134.0 side, 153.6 turn to front, 150.4 other side, 167.6 uncross arms; IMG_0255 14.5 texture; IMG_0256 66.0 shoulder texture, 160.0 cuff",
+   "note": "20.4 s VO. Placket close-up (IMG_0256 ~136) dropped: out of focus (Laplacian 6).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Seluar",
+   "folder": "Zeke loose sweat pants grey",
+   "cycle": 5,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-loose-sweat-pants-grey_c5.mp4",
+   "caption": "Sweat pants loose, rehat hujung minggu",
+   "plan": "schedule/plans/seluar_zeke-loose-sweat-pants-grey_c5/spec.json",
+   "labels": "Drawstring waist / Loose curved leg / Side pockets",
+   "scenes": "IMG_0729 57.2 front, 19.4 seated leg cross, 126.4 back hand to back pocket, 87.6 knee lift side; IMG_0730 18.8 opposite side, 8.1 front hands into pockets; IMG_0731 22.0 drawstring, 42.4 back pocket, 30.0 side pocket",
+   "note": "19.3 s VO. Back window 103.6 dropped (body too far left in the 1080p frame).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Baju",
+   "folder": "VPG",
+   "cycle": 7,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_vpg_c7.mp4",
+   "caption": "Polo VPG kait bertekstur, kolar V",
+   "plan": "schedule/plans/baju_vpg_c7/spec.json",
+   "labels": "3D textured knit / V collar, no buttons / Short sleeves",
+   "scenes": "IMG_0383 61.2 front hands into pockets, 76.6 side, 104.6 back, 125.2 other side with phone, 117.3 front with phone; IMG_0384 44.6 texture, 25.8 V collar, 63.4 hand on fabric (tops 1100, no beard)",
+   "note": "19.4 s VO with the batch's one Sam Wukong line. Wording from the listing. Replaces held c6.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -3985,7 +4063,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 4,
+  "next": 2,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }

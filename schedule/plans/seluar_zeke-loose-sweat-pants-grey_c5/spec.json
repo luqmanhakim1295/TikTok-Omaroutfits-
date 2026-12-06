@@ -1,0 +1,10 @@
+{"style": "flash_punch", "garment": "seluar", "tops": {"IMG_0729.MOV": 80, "IMG_0730.MOV": 80}, "ch": {"IMG_0729.MOV": 1840, "IMG_0730.MOV": 1840}, "cuts": [
+["IMG_0729.MOV", 57.2, 2.97, "front"],
+["IMG_0729.MOV", 19.4, 2.42, "front", 1700, {"top": 140}],
+["IMG_0730.MOV", 18.8, 1.52, "side"],
+["IMG_0729.MOV", 126.4, 2.07, "back"],
+["IMG_0731.MOV", 22.0, 1.18, "detail", 1920],
+["IMG_0729.MOV", 87.6, 2.86, "side"],
+["IMG_0730.MOV", 8.1, 2.43, "front"],
+["IMG_0731.MOV", 42.4, 1.81, "detail", 1920],
+["IMG_0731.MOV", 30.0, 2.04, "detail", 1920]]}
