@@ -1,14 +1,14 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Seluar",
+ "next_type": "Baju",
  "pointer": {
-  "Baju": 7,
-  "Seluar": 12
+  "Baju": 9,
+  "Seluar": 2
  },
  "cycle": {
   "Baju": 6,
-  "Seluar": 7
+  "Seluar": 8
  },
  "folders": {
   "Baju": [
@@ -3924,8 +3924,8 @@
    "labels": "Elastic drawstring waist / Practical pockets / Straight cut denim",
    "scenes": "IMG_0723 129.8 front hands into pockets, 76.4 side, 99.0 back hands into back pockets, 121.8 opposite side; IMG_0728 28.9 rising from chair, 35.9 leg cross; IMG_0724 18.6 drawstring stretch, 61.6 back pocket, 36.9 side pocket; IMG_0727 9.2 drawstring",
    "note": "18.1 s VO. Text behind: JEANS, LIGHT BLUE. 1080p source, low Laplacian on flat denim checked at 100 %.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-08 00:45 MYT)",
+   "zernio_post_id": "6b16e213a2637df935249f47"
   },
   {
    "date": "2026-12-07",
@@ -3940,8 +3940,8 @@
    "labels": "Bubble texture / Anti-wrinkle / Long sleeves",
    "scenes": "IMG_0253 162.6 front crossing arms, 194.0 back, 134.0 side, 153.6 turn to front, 150.4 other side, 167.6 uncross arms; IMG_0255 14.5 texture; IMG_0256 66.0 shoulder texture, 160.0 cuff",
    "note": "20.4 s VO. Placket close-up (IMG_0256 ~136) dropped: out of focus (Laplacian 6).",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-08 00:45 MYT)",
+   "zernio_post_id": "6b16e24e289b02983b9b8d1e"
   },
   {
    "date": "2026-12-07",
@@ -3956,8 +3956,8 @@
    "labels": "Drawstring waist / Loose curved leg / Side pockets",
    "scenes": "IMG_0729 57.2 front, 19.4 seated leg cross, 126.4 back hand to back pocket, 87.6 knee lift side; IMG_0730 18.8 opposite side, 8.1 front hands into pockets; IMG_0731 22.0 drawstring, 42.4 back pocket, 30.0 side pocket",
    "note": "19.3 s VO. Back window 103.6 dropped (body too far left in the 1080p frame).",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-08 00:45 MYT)",
+   "zernio_post_id": "6b16e28a6501cc2cfbdea02c"
   },
   {
    "date": "2026-12-07",
@@ -3972,6 +3972,86 @@
    "labels": "3D textured knit / V collar, no buttons / Short sleeves",
    "scenes": "IMG_0383 61.2 front hands into pockets, 76.6 side, 104.6 back, 125.2 other side with phone, 117.3 front with phone; IMG_0384 44.6 texture, 25.8 V collar, 63.4 hand on fabric (tops 1100, no beard)",
    "note": "19.4 s VO with the batch's one Sam Wukong line. Wording from the listing. Replaces held c6.",
+   "delivery": "tiktok-draft (sent 2026-12-08 00:45 MYT)",
+   "zernio_post_id": "6b16e2bbe92e66d2f3963cdf"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Seluar",
+   "folder": "Zeke trouser khaki",
+   "cycle": 5,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-trouser-khaki_c5.mp4",
+   "caption": "Seluar suit Zeke khaki, kemas ke office",
+   "plan": "schedule/plans/seluar_zeke-trouser-khaki_c5/spec.json",
+   "labels": "Straight cut / Elastic back waist / Slant side pockets",
+   "scenes": "IMG_0736 7.9 hand into front pocket, 13.0 front waist, 21.0 elastic back waist, 2.2 hand into slant pocket; IMG_0734 54.2 side, 158.2 seated crossing the leg, 33.2 front adjusting the waist, 61.6 other side, 96.2 back, 40.6 front hands at the waist",
+   "note": "20.7 s VO. Front window 122.0 dropped (stands still, rule 2g); opens on the hand-into-pocket close-up. qc.py centre: wide cuts within 14 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Baju",
+   "folder": "Yooka black plain long sleeves",
+   "cycle": 7,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-black-plain-long-sleeves_c7.mp4",
+   "caption": "Kemeja hitam Yooka slim fit untuk dinner",
+   "plan": "schedule/plans/baju_yooka-black-plain-long-sleeves_c7/spec.json",
+   "labels": "Slim fit / Classic collar / Full button front",
+   "scenes": "IMG_0266 79.2 front hands into pockets, 99.6 side, 200.6 crossing arms, 145.6 back, 55.6 hands to the cuff (new), 137.2 other side hand into pocket, 165.2 phone, 265.6 buttoning, 188.0 rolling the sleeve; IMG_0267 124.9 hand on collar, 208.0 placket, 120.0 hand on chest",
+   "note": "23.1 s VO with the batch's one Sam Wukong line. Tripod footage stops at the thigh (no feet). qc.py centre: wide cuts within 30 px except the sleeve roll (+45, arm out; placket on the line). Watermark pinned per cut (auto spots landed on the black shirt).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Seluar",
+   "folder": "Baggy corduroy pants",
+   "cycle": 9,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/seluar_baggy-corduroy-pants_c9.mp4",
+   "caption": "Seluar corduroy baggy, selesa untuk lepak hujung minggu",
+   "plan": "schedule/plans/seluar_baggy-corduroy-pants_c9/spec.json",
+   "labels": "Soft corduroy / Elastic waist / 4 pockets",
+   "scenes": "IMG_0279 14.0 hand into pocket, 54.4 hand into back pocket with the DENIM patch (new), 19.0 corduroy, 50.0 waistband, 27.4 phone into pocket (outside to fully in); IMG_0276 107.6 walking, 226.0 front, 111.8 side, 311.8 back, 253.2 other side, 292.2 front hands into pockets, 137.8 sitting down",
+   "note": "21.8 s VO. Static DENIM patch close-up (IMG_0279 64.0) replaced by the hand-into-back-pocket one (rule 2g). qc.py centre: wide cuts within 26 px except the sitting-down cut (+40, crossed leg). Watermark pinned per cut (beige trousers read as skin).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Baju",
+   "folder": "Yooka corduroy blue",
+   "cycle": 7,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-corduroy-blue_c7.mp4",
+   "caption": "Kemeja corduroy biru Yooka, gaya Korean santai",
+   "plan": "schedule/plans/baju_yooka-corduroy-blue_c7/spec.json",
+   "labels": "Fine corduroy texture / Roll-up sleeves / Chest pocket",
+   "scenes": "IMG_0302 50.0 crossing arms, 65.0 side, 121.0 hands into pockets, 29.8 rolling the sleeve, 151.2 turn to back; IMG_0301 60.2 other side; IMG_0303 90.0 corduroy texture; IMG_0304 73.0 hand on chest pocket, 124.4 collar and placket, 85.0 placket, 130.0 rolled sleeve (tops 640-800, no beard)",
+   "note": "21.2 s VO. Text behind: CORDUROY, KOREAN STYLE. Closing placket-with-phone close-up (IMG_0304 13.5) dropped (soft, Laplacian 28); the rolled-sleeve close-up first showed the beard, top lowered to 800. qc.py centre: wide cuts within 14 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Seluar",
+   "folder": "Cargo elgini",
+   "cycle": 8,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-elgini_c8.mp4",
+   "caption": "Cargo Elgini softshell, kalis air untuk hiking",
+   "plan": "schedule/plans/seluar_cargo-elgini_c8/spec.json",
+   "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
+   "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 other side, 43.6 turn to front; IMG_0557 216.2 side hand in pocket, 152.6 front, 164.0 front, 281.0 back; IMG_0560 186.0 hand into back pocket, 17.0 cargo pocket and waist, 272.3 waistband with hands, 42.0 hand into side pocket",
+   "note": "22.1 s VO. qc.py centre: wide cuts within 28 px. Watermark off on close-ups and one front cut where it touched the garment.",
    "delivery": "pending",
    "send_first": true
   }
@@ -4063,7 +4143,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 2,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
