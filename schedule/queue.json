@@ -1,10 +1,10 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 9,
-  "Seluar": 2
+  "Baju": 12,
+  "Seluar": 4
  },
  "cycle": {
   "Baju": 6,
@@ -3988,9 +3988,9 @@
    "labels": "Straight cut / Elastic back waist / Slant side pockets",
    "scenes": "IMG_0736 7.9 hand into front pocket, 13.0 front waist, 21.0 elastic back waist, 2.2 hand into slant pocket; IMG_0734 54.2 side, 158.2 seated crossing the leg, 33.2 front adjusting the waist, 61.6 other side, 95.75 back stretching the back waistband (shirt stays down), 41.4 front hands into pockets (after the shirt is down)",
    "note": "20.7 s VO. Front window 122.0 dropped (stands still, rule 2g); opens on the hand-into-pocket close-up. qc.py centre: wide cuts within 14 px. FIX 2026-12-08: the first version (draft sent 01:56 MYT) ended on IMG_0734 40.6 where he lifts the shirt and the belly shows (rule 6a); owner rejected it. Last cut moved to 41.4 (shirt fully down, hands into pockets), back cut 95.75 len 2.75. Waist strip of every frame checked: no skin. Owner to delete the old draft.",
-   "delivery": "pending (fixed; old draft to be deleted by the owner)",
+   "delivery": "tiktok-draft (fixed version sent 2026-12-09 01:58 MYT; old draft 6b16f3380c5866d8eb199db6 to be deleted by the owner)",
    "old_zernio_post_id": "6b16f3380c5866d8eb199db6",
-   "send_first": true
+   "zernio_post_id": "6b184531829427a71f02653d"
   },
   {
    "date": "2026-12-08",
@@ -4005,8 +4005,8 @@
    "labels": "Slim fit / Classic collar / Full button front",
    "scenes": "IMG_0266 79.2 front hands into pockets, 99.6 side, 200.6 crossing arms, 145.6 back, 55.6 hands to the cuff (new), 137.2 other side hand into pocket, 165.2 phone, 265.6 buttoning, 188.0 rolling the sleeve; IMG_0267 124.9 hand on collar, 208.0 placket, 120.0 hand on chest",
    "note": "23.1 s VO with the batch's one Sam Wukong line. Tripod footage stops at the thigh (no feet). qc.py centre: wide cuts within 30 px except the sleeve roll (+45, arm out; placket on the line). Watermark pinned per cut (auto spots landed on the black shirt).",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-09 00:50 MYT)",
+   "zernio_post_id": "6b1835433d56f7c33534346b"
   },
   {
    "date": "2026-12-08",
@@ -4021,8 +4021,8 @@
    "labels": "Soft corduroy / Elastic waist / 4 pockets",
    "scenes": "IMG_0279 14.0 hand into pocket, 54.4 hand into back pocket with the DENIM patch (new), 19.0 corduroy, 50.0 waistband, 27.4 phone into pocket (outside to fully in); IMG_0276 107.6 walking, 226.0 front, 111.8 side, 311.8 back, 253.2 other side, 292.2 front hands into pockets, 137.8 sitting down",
    "note": "21.8 s VO. Static DENIM patch close-up (IMG_0279 64.0) replaced by the hand-into-back-pocket one (rule 2g). qc.py centre: wide cuts within 26 px except the sitting-down cut (+40, crossed leg). Watermark pinned per cut (beige trousers read as skin).",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-09 00:50 MYT)",
+   "zernio_post_id": "6b1835720e0f80dcd95ec22a"
   },
   {
    "date": "2026-12-08",
@@ -4037,8 +4037,8 @@
    "labels": "Fine corduroy texture / Roll-up sleeves / Chest pocket",
    "scenes": "IMG_0302 50.0 crossing arms, 65.0 side, 121.0 hands into pockets, 29.8 rolling the sleeve, 151.2 turn to back; IMG_0301 60.2 other side; IMG_0303 90.0 corduroy texture; IMG_0304 73.0 hand on chest pocket, 124.4 collar and placket, 85.0 placket, 130.0 rolled sleeve (tops 640-800, no beard)",
    "note": "21.2 s VO. Text behind: CORDUROY, KOREAN STYLE. Closing placket-with-phone close-up (IMG_0304 13.5) dropped (soft, Laplacian 28); the rolled-sleeve close-up first showed the beard, top lowered to 800. qc.py centre: wide cuts within 14 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-09 00:50 MYT)",
+   "zernio_post_id": "6b1835a4a7a55703339f18ba"
   },
   {
    "date": "2026-12-08",
@@ -4053,6 +4053,86 @@
    "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
    "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 other side, 43.6 turn to front; IMG_0557 216.2 side hand in pocket, 152.6 front, 164.0 front, 281.0 back; IMG_0560 186.0 hand into back pocket, 17.0 cargo pocket and waist, 103.35 hands pressing the knee fabric, 42.0 hand into side pocket",
    "note": "22.1 s VO. qc.py centre: wide cuts within 28 px. Watermark off on close-ups and one front cut where it touched the garment. FIX 2026-12-08 (before sending): the Four-way stretch close-up IMG_0560 272.3 showed the grey boxer band while stretching the waistband (rule 6a); replaced by 103.35, hands flexing the articulated knee. Waist strip of every frame checked: no skin or boxer.",
+   "delivery": "tiktok-draft (sent 2026-12-09 00:50 MYT)",
+   "zernio_post_id": "6b1835d34dd009ea10b0b760"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Baju",
+   "folder": "Yooka open collar black",
+   "cycle": 7,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-open-collar-black_c7.mp4",
+   "caption": "Kemeja Yooka open collar hitam, santai ke kenduri",
+   "plan": "schedule/plans/baju_yooka-open-collar-black_c7/spec.json",
+   "labels": "Open collar / Full button front / Light cotton fabric",
+   "scenes": "IMG_0300 343.6 front, 219.6 side, 323.4 side, 264.0 back, 426.0 front crossed arms, 339.0 front, 171.8 front; IMG_0272 21.0 collar; IMG_0271 99.0 placket with hand, 104.5 fabric; IMG_0274 45.2 front straightening the hem, 54.8 side, 82.8 back",
+   "note": "26.0 s VO (music_start 10). qc.py centre: wide cuts within 20 px; tops strip mouth level, no nose/eyes. Watermark pinned (vase/plant), off on the three all-garment close-ups. Waist strip of the whole video checked: shirt down in every frame, no skin or underwear. Footage stops above the feet on the tripod clip (full body = mouth to the bottom of the frame).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Seluar",
+   "folder": "Cargo grey",
+   "cycle": 9,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-grey_c9.mp4",
+   "caption": "Cargo grey enam poket, phone masuk terus",
+   "plan": "schedule/plans/seluar_cargo-grey_c9/spec.json",
+   "labels": "6 pockets / Snap cargo pocket / 100% cotton",
+   "scenes": "IMG_0370 211.8 front, 204.4 side, 174.4 back, 89.6 front, 140.8 back, 126.2 side, 99.6 front, 179.6 front; IMG_0368 15.45 phone into side pocket (outside to fully in), 17.8 hand on the pocket; IMG_0369 27.0 snap cargo pocket",
+   "note": "23.8 s VO (music_start 36). qc.py centre: wide cuts within 18 px. Laplacian 76-2039. Watermark pinned on two cuts where the auto spot touched the hem. Waist strip checked: no skin or underwear.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Baju",
+   "folder": "Zeke coffee",
+   "cycle": 7,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_zeke-coffee_c7.mp4",
+   "caption": "Tshirt Zeke coffee, lembut dan sejuk",
+   "plan": "schedule/plans/baju_zeke-coffee_c7/spec.json",
+   "labels": "Soft cool fabric / Ribbed crew neck / Embroidered Z logo",
+   "scenes": "IMG_0316 22.2 front adjusting the collar, 52.4 side, 26.6 front hands out of pockets, 144.0 back, 140.0 side, 43.4 front, 96.2 back hands at the back, 33.4 front; IMG_0315 55.2 fabric, 67.0 collar, 38.2 Z logo, 77.5 collar",
+   "note": "21.7 s VO (music_start 62). Replaced a static clasped-hands front (171.8) with 26.6; collar close-ups cropped lower (top 900) so less neck shows, no beard in any close-up. qc.py centre: wide cuts within 28 px. Watermark pinned (hangers / plant), off on close-ups. Tripod footage stops above the feet.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Seluar",
+   "folder": "Elgini grey",
+   "cycle": 9,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/seluar_elgini-grey_c9.mp4",
+   "caption": "Seluar Elgini grey, selesa untuk flight jauh",
+   "plan": "schedule/plans/seluar_elgini-grey_c9/spec.json",
+   "labels": "Drawstring waist / Side pockets / Elastic waist",
+   "scenes": "IMG_0350 70.0 pulling the drawstring; IMG_0352 26.7 hand into the side pocket; IMG_0347 262.4 front hand into pocket, 253.4 side, 246.8 back, 290.0 side, 232.2 front, 284.2 front, 241.6 back, 279.0 front hands into pockets",
+   "note": "23.7 s VO (music_start 88). Opens on two close-ups (the folder has no third distinct close-up without a waistband stretch or a hand near the groin, both avoided). Rejected 261.6 start (hand on the front of the trousers) and the waistband-stretch windows (boxer risk). qc.py centre: within 20 px (241.6 back with ch 3500 + dx 64). Waist strip checked: no skin or underwear.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Baju",
+   "folder": "Zeke windbreaker",
+   "cycle": 8,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_zeke-windbreaker_c8.mp4",
+   "caption": "Windbreaker Zeke, siap sedia musim hujan",
+   "plan": "schedule/plans/baju_zeke-windbreaker_c8/spec.json",
+   "labels": "Full zip front / Zip pockets / Two-tone colour",
+   "scenes": "IMG_0203-2 349.0 front, 387.4 side, 474.8 back, 439.8 side, 366.6 front, 330.0 front, 460.2 back, 379.6 side, 472.8 back; IMG_0739 55.6 opening the full zip, 35.9 hand into zip pocket, 42.4 pulling the hem",
+   "note": "22.5 s VO (music_start 114). IMG_0205 (usual close-ups) could not be downloaded (Drive download limit), so the close-ups come from IMG_0739 (same jacket, hand-held). Open-jacket close-up cropped below the chin. Tripod footage stops above the feet.",
    "delivery": "pending",
    "send_first": true
   }
@@ -4144,7 +4224,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 5,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
