@@ -131,6 +131,10 @@ Per video (Jam included, calm and premium):
    otherwise, never over 30 s (CLAUDE.md "Review style"). Build with `tools/build_focus.py`, labels, watermark, then
    `tools/vo_mix.py` (one segment, music bed from an instrumental
    `eleven_music_v2_5` track; reuse a bed across a batch to save credits).
+   The bed (`d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
+   `music_start` + video length must stay under 150 s, so vary it between
+   about 4 and 120 (it kept growing by 6 per video until it passed 150, and
+   the 2026-12-08 batch came out with no music; remixed 2026-12-09).
 4. Captions in the report and the draft stay as before (under 10 words, no
    hashtags); remind the owner the video already has audio, so any TikTok
    sound must stay very quiet.
