@@ -3986,10 +3986,11 @@
    "caption": "Seluar suit Zeke khaki, kemas ke office",
    "plan": "schedule/plans/seluar_zeke-trouser-khaki_c5/spec.json",
    "labels": "Straight cut / Elastic back waist / Slant side pockets",
-   "scenes": "IMG_0736 7.9 hand into front pocket, 13.0 front waist, 21.0 elastic back waist, 2.2 hand into slant pocket; IMG_0734 54.2 side, 158.2 seated crossing the leg, 33.2 front adjusting the waist, 61.6 other side, 96.2 back, 40.6 front hands at the waist",
-   "note": "20.7 s VO. Front window 122.0 dropped (stands still, rule 2g); opens on the hand-into-pocket close-up. qc.py centre: wide cuts within 14 px.",
-   "delivery": "tiktok-draft (sent 2026-12-08 01:56 MYT)",
-   "zernio_post_id": "6b16f3380c5866d8eb199db6"
+   "scenes": "IMG_0736 7.9 hand into front pocket, 13.0 front waist, 21.0 elastic back waist, 2.2 hand into slant pocket; IMG_0734 54.2 side, 158.2 seated crossing the leg, 33.2 front adjusting the waist, 61.6 other side, 95.75 back stretching the back waistband (shirt stays down), 41.4 front hands into pockets (after the shirt is down)",
+   "note": "20.7 s VO. Front window 122.0 dropped (stands still, rule 2g); opens on the hand-into-pocket close-up. qc.py centre: wide cuts within 14 px. FIX 2026-12-08: the first version (draft sent 01:56 MYT) ended on IMG_0734 40.6 where he lifts the shirt and the belly shows (rule 6a); owner rejected it. Last cut moved to 41.4 (shirt fully down, hands into pockets), back cut 95.75 len 2.75. Waist strip of every frame checked: no skin. Owner to delete the old draft.",
+   "delivery": "pending (fixed; old draft to be deleted by the owner)",
+   "old_zernio_post_id": "6b16f3380c5866d8eb199db6",
+   "send_first": true
   },
   {
    "date": "2026-12-08",
@@ -4050,8 +4051,8 @@
    "caption": "Cargo Elgini softshell, kalis air untuk hiking",
    "plan": "schedule/plans/seluar_cargo-elgini_c8/spec.json",
    "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
-   "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 other side, 43.6 turn to front; IMG_0557 216.2 side hand in pocket, 152.6 front, 164.0 front, 281.0 back; IMG_0560 186.0 hand into back pocket, 17.0 cargo pocket and waist, 272.3 waistband with hands, 42.0 hand into side pocket",
-   "note": "22.1 s VO. qc.py centre: wide cuts within 28 px. Watermark off on close-ups and one front cut where it touched the garment.",
+   "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 other side, 43.6 turn to front; IMG_0557 216.2 side hand in pocket, 152.6 front, 164.0 front, 281.0 back; IMG_0560 186.0 hand into back pocket, 17.0 cargo pocket and waist, 103.35 hands pressing the knee fabric, 42.0 hand into side pocket",
+   "note": "22.1 s VO. qc.py centre: wide cuts within 28 px. Watermark off on close-ups and one front cut where it touched the garment. FIX 2026-12-08 (before sending): the Four-way stretch close-up IMG_0560 272.3 showed the grey boxer band while stretching the waistband (rule 6a); replaced by 103.35, hands flexing the articulated knee. Waist strip of every frame checked: no skin or boxer.",
    "delivery": "pending",
    "send_first": true
   }

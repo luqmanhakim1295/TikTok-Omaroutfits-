@@ -119,6 +119,16 @@ biasa" / "cam biasa" means: follow all of these.
    close-ups where the shirt is lifted (tucking, adjusting the waistband)
    often show the boxer band or belly: check every frame of every cut and
    drop those parts. Never use shirtless or changing footage.
+   **Owner caught it again (2026-12-08, "Ko kena pilih scene yang tak nampak
+   perut, pinggang atau boxer aku"):** Zeke khaki c5 ended on a cut where he
+   lifts the shirt (belly), Cargo Elgini c8 had a waistband stretch showing the
+   grey boxer band. Not a single frame of belly, waist skin or underwear band,
+   in wide cuts too. Any window where his hands touch the shirt hem or the
+   waistband (tucking, lifting, stretching the waist): make a waist-area strip
+   at 5 fps of the whole window plus 0.3 s either side and look at it at 100 %
+   before picking it; start the cut only after the shirt is fully down. For a
+   stretch shot prefer pulling the fabric at the thigh/knee over the waistband.
+   Check the waist strip of every cut again on the rendered output.
 6c. **No beard or chin in close-ups** (owner, 2026-11-21: "jangan fokus part
    nampak janggut ... kalau part close up sahaja"). Detail cuts (collar,
    placket, logo, fabric) must not show the beard, chin or lips in any frame:
