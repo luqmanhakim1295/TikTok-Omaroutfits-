@@ -1,0 +1,16 @@
+{"style": "text_behind", "garment": "seluar", "tops": {"IMG_0238.MOV": 380}, "ch": {"IMG_0238.MOV": 3460},
+ "note": "Built in parts: sides (cuts 1, 3, 6) rendered with ch 3240 top 600 (crop clamped at the frame edge at 3460) and spliced into the base, then text_behind on 0-6.6 s.",
+ "text": {"texts":[{"start":0.0,"end":2.2,"lines":["JOGGER"],"y":0.05},{"start":4.4,"end":6.6,"lines":["BLACK"],"y":0.05}],"tears":[],"glitches":[]},
+ "cuts": [
+ ["IMG_0238.MOV", 78.4, 2.2, "front"],
+ ["IMG_0238.MOV", 84.0, 2.2, "side", 3240, {"top": 600}],
+ ["IMG_0238.MOV", 132.4, 2.2, "back"],
+ ["IMG_0238.MOV", 98.6, 2.0, "side", 3240, {"top": 600}],
+ ["IMG_0246.MOV", 55.2, 1.8, "detail"],
+ ["IMG_0238.MOV", 182.0, 1.8, "front"],
+ ["IMG_0238.MOV", 107.6, 1.8, "side", 3240, {"top": 600, "dx": 90}],
+ ["IMG_0246.MOV", 28.0, 1.8, "detail"],
+ ["IMG_0239.MOV", 55.4, 2.4, "detail"],
+ ["IMG_0238.MOV", 200.5, 2.0, "back"],
+ ["IMG_0238.MOV", 121.8, 1.6, "front"],
+ ["IMG_0238.MOV", 213.6, 2.2, "front"]]}
