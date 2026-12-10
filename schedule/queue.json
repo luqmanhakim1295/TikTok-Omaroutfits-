@@ -1,13 +1,13 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 14,
-  "Seluar": 7
+  "Baju": 2,
+  "Seluar": 9
  },
  "cycle": {
-  "Baju": 6,
+  "Baju": 7,
   "Seluar": 8
  },
  "folders": {
@@ -4149,8 +4149,8 @@
    "labels": "Soft tricot fabric / Drawstring waist / Side pockets",
    "scenes": "IMG_0397 26.8 front, 42.4 side, 88.8 side, 33.2 front (hand at the waist, drawstring), 57.0 side, 114.8 front; IMG_0398 120.2 back, 68.0 side, 112.0 front, 88.8 front (phone); IMG_0400 5.0 fabric, 41.6 hand into pocket",
    "note": "24.0 s VO (music_start 4). 0398 8.4-10.6 shows the belly: not used. qc.py centre: wide cuts within 30 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-11 01:43 MYT)",
+   "zernio_post": "6b1ae4c4462b8f7681e0420f"
   },
   {
    "date": "2026-12-10",
@@ -4165,8 +4165,8 @@
    "labels": "Quick-dry microfiber / Crew neck / Short sleeves",
    "scenes": "IMG_0693 76.6 front (uncrossing arms), 100.2 side, 138.4 back (hands to hips), 81.8 side, 62.8 front (arm out), 67.0 front (crossing arms), 147.4 back; IMG_0695 20.4 hand on fabric, 32.0 neckline, 127.6 sleeve, 186.0 fabric",
    "note": "22.8 s VO (music_start 30). Tripod footage stops at the thighs (no feet). Sleeve close-up cropped below the beard. qc.py centre: wide cuts within 18 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-11 01:45 MYT)",
+   "zernio_post": "6b1ae51eb7977005713ebff3"
   },
   {
    "date": "2026-12-10",
@@ -4181,8 +4181,8 @@
    "labels": "Elastic drawstring waist / Slim straight cut / Two side pockets",
    "scenes": "IMG_0238 78.4 front (hand into pocket), 84.0 side, 132.4 back, 98.6 other side (bending), 182.0 front (step), 107.6 side, 200.5 back (knee lift), 121.8 front (knee lift), 213.6 front (hand out of pocket); IMG_0246 55.2 elastic waist, 28.0 stretching the fabric; IMG_0239 55.4 phone into pocket",
    "note": "24.0 s VO (music_start 56). Side cuts use a slightly smaller crop (84 % of the height) because the crop was clamped at the frame edge. IMG_0239 16.4 (hand into pocket) dropped: belly showed above the waistband. qc.py centre: wide cuts within 12 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-11 01:46 MYT)",
+   "zernio_post": "6b1ae55016c2587a3b2a9672"
   },
   {
    "date": "2026-12-10",
@@ -4197,8 +4197,8 @@
    "labels": "100% cotton / Crew neck / Small chest logo",
    "scenes": "IMG_0697 58.4 front, 89.2 side, 141.8 back, 95.0 side, 80.8 front, 100.2 front, 126.8 back, 31.0 front; IMG_0699 48.4, 34.6, 45.0 close-ups (fabric, neckline, logo)",
    "note": "21.4 s VO (music_start 82). Tripod footage stops above the feet. Wide cuts are smooth olive fabric on 1080p (Laplacian 19-34, checked at 100 %, sharp). qc.py centre: wide cuts within 26 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-11 01:47 MYT)",
+   "zernio_post": "6b1ae58316c2587a3b2a976d"
   },
   {
    "date": "2026-12-10",
@@ -4213,6 +4213,86 @@
    "labels": "Wide leg cut / Side stripe panel / Embroidered logo",
    "scenes": "IMG_0356 43.6 front (weight shift), 124.2 side, 135.0 back, 113.0 side, 92.8 side, 99.8 front, 130.2 back, 294.6 front; IMG_0365 2.2 pocket lining; IMG_0359 39.8 adjusting the hem, 6.9 hem stripe; IMG_0361 4.6 embroidery",
    "note": "23.2 s VO (music_start 108). Front 46.0 (stands still, used in c5-c8) replaced by 43.6 (one weight shift). qc.py centre: wide cuts within 28 px.",
+   "delivery": "tiktok-draft (sent 2026-12-11 02:26 MYT)",
+   "zernio_post": "6b1aeebbf55eccb5f08b88ee"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Baju",
+   "folder": "Kurta atiq teal blue",
+   "cycle": 7,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_kurta-atiq-teal-blue_c7.mp4",
+   "caption": "Kurta Attiq teal, kemas pergi masjid Jumaat",
+   "plan": "schedule/plans/baju_kurta-atiq-teal-blue_c7/spec.json",
+   "labels": "Soft como crepe / 3/4 sleeves / Side pocket",
+   "scenes": "IMG_0700 45.6 front, 165.2 side, 160.6 back, 65.2 front, 128.6 front, 193.4 front, 176.8 other side, 88.8 front, 100.4 front; IMG_0701 12.9, 47.0, 43.5 close-ups (fabric, sleeve, side pocket)",
+   "note": "24.3 s VO (music_start 20). The 1080p tripod footage stops at the thighs (no feet). qc.py centre: wide cuts within 22 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Seluar",
+   "folder": "Zeke black slack",
+   "cycle": 9,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-black-slack_c9.mp4",
+   "caption": "Slack Zeke hitam, pergi office pun selesa",
+   "plan": "schedule/plans/seluar_zeke-black-slack_c9/spec.json",
+   "labels": "Front pleats / Side pockets / Elastic back waist",
+   "scenes": "IMG_0319 101.0 pleats, 54.0 pockets, 121.0 right side (handheld); IMG_0317 195.0 front (crossed arms, step), 166.0 back, 191.2 front, 131.4 side, 111.4 front, 158.2 back, 128.0 front turning to the side",
+   "note": "22.2 s VO (music_start 44). Right profile only as the handheld close-up (IMG_0319 121.0); the tripod clip has one side profile. Two static cuts (hands in pockets) replaced by 195.0 and 128.0. qc.py centre: wide cuts within 22 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Baju",
+   "folder": "Advo polo green",
+   "cycle": 8,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/baju_advo-polo-green_c8.mp4",
+   "caption": "Polo Advo hijau, ringan masa cuaca panas",
+   "plan": "schedule/plans/baju_advo-polo-green_c8/spec.json",
+   "labels": "Microfiber fabric / Polo collar / Short sleeves",
+   "scenes": "IMG_0233 403.4 front (phone), 388.6 side, 227.6 front (crossed arms), 379.8 back, 277.8 front (hand to chest), 307.0 other side, 365.4 back; IMG_0235 96.5 fabric, 125.0 collar, 41.0 sleeve, 74.0 hand on chest",
+   "note": "20.1 s VO (music_start 68). Text behind (POLO / QUICK DRY) on the opening 7.0 s. IMG_0233 315.6 dropped (three-quarter pose, could not be centred). Tripod footage stops at the knees. qc.py centre: wide cuts within 26 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Seluar",
+   "folder": "Zeke white slack",
+   "cycle": 9,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-white-slack_c9.mp4",
+   "caption": "Seluar Zeke putih, steady pergi kenduri",
+   "plan": "schedule/plans/seluar_zeke-white-slack_c9/spec.json",
+   "labels": "Full length / Regular cut / Side pockets",
+   "scenes": "IMG_0262 258.2 front (uncrossing legs), 66.6 side, 113.2 front (hand into pocket), 118.6 other side, 49.4 front (phone), 171.0 back (hand to thigh); IMG_0265 72.6 back (turn), 80.4 back (hands to the waist); IMG_0263 36.0 hand into side pocket",
+   "note": "19.1 s VO (music_start 92). Style flash_punch instead of classic (its last video was classic). Waist close-up IMG_0263 52.0 and phone-into-pocket 41-44 dropped: the boxer band shows when the shirt rides up. IMG_0262 60.0 dropped (shirt lifted at the waist). qc.py centre: wide cuts within 28 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Baju",
+   "folder": "Boru Japan",
+   "cycle": 8,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_boru-japan_c8.mp4",
+   "caption": "Boru Japan, cotton tebal print Gunung Fuji",
+   "plan": "schedule/plans/baju_boru-japan_c8/spec.json",
+   "labels": "240gsm heavy cotton / Mount Fuji back print / Round neck",
+   "scenes": "IMG_0275 28.8 front, 106.6 side, 65.4 back (turn), 82.6 back (arm stretch), 97.8 front (rolling sleeve), 121.4 back, 86.0 other side, 125.6 back (hands behind); IMG_0278 63.4 hand on fabric, 50.0 chest logo, 82.6 back print",
+   "note": "24.0 s VO (music_start 116). Tripod footage stops at the shins. IMG_0275 39.2 dropped (looking down, nose showed); 43.2 and 142.6 dropped (standing still). qc.py centre: wide cuts within 24 px.",
    "delivery": "pending",
    "send_first": true
   }
@@ -4304,7 +4384,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 3,
+  "next": 1,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }

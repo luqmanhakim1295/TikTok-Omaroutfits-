@@ -42,8 +42,15 @@ if "post" not in resp:
     sys.exit(1)
 post = resp["post"]
 pid = post["_id"]
+p = {}
 for _ in range(30):
-    p = call("GET", f"/posts/{pid}").get("post", {})
+    try:
+        p = call("GET", f"/posts/{pid}").get("post", {})
+    except (json.JSONDecodeError, subprocess.CalledProcessError):
+        # A status poll can come back empty or as an HTML error page; the
+        # post already exists, so never POST again: just poll once more.
+        time.sleep(10)
+        continue
     plats = [(x.get("status"), x.get("errorMessage") or x.get("error")) for x in p.get("platforms", [])]
     if p.get("status") not in ("publishing", "uploading", "scheduled", "pending"):
         break
