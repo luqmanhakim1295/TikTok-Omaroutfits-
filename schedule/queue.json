@@ -1,14 +1,14 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
  "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
- "next_type": "Baju",
+ "next_type": "Seluar",
  "pointer": {
-  "Baju": 4,
-  "Seluar": 12
+  "Baju": 7,
+  "Seluar": 1
  },
  "cycle": {
   "Baju": 7,
-  "Seluar": 8
+  "Seluar": 9
  },
  "folders": {
   "Baju": [
@@ -4309,8 +4309,8 @@
    "labels": "Thick 250gsm fabric / Straight cut / 4 pockets",
    "scenes": "IMG_0703 49.6 front (hand to pocket), 89.4 back (hand to back pocket, ch 1780), 59.2 side (leg lift stretch, ch 1700), 74.5 side (hand into pocket), 44.2 front (hands out of pockets), 109.6 back; IMG_0704 57.6 hand at front pocket, 51.5 smoothing the shirt at the waist button, 82.7 hand into side pocket; IMG_0705 0.9 fabric pinch",
    "note": "25.6 s VO (music_start 10), carries the batch's one 'Sam Wukong' line. Only one side profile is clean (the opposite profile has the light stand in frame); both side cuts are the same profile. IMG_0703 54.9 dropped (side at 421 px in the 1080p frame, could not be centred); IMG_0704 98.9 dropped (camera blur, Laplacian 11). qc.py centre: wide cuts within 24 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-13 02:53 MYT)",
+   "zernio_post": "6b1d97e566a1a57a9ff559f3"
   },
   {
    "date": "2026-12-11",
@@ -4325,8 +4325,8 @@
    "labels": "Moon back print / Chest logo / 200gsm combed cotton",
    "scenes": "IMG_0402 55.2 front (phone), 47.8 side, 19.8 back (hand to pocket), 77.0 other side, 64.8 front, 42.4 back (arms), 113.4 back; IMG_0408 21.0 back print push-in, 26.0 back print; IMG_0405 7.0 chest logo with hand, 33.0 hand sliding over the logo",
    "note": "24.7 s VO (music_start 36). Few action windows in this folder: 64.8 front and 113.4 back are calm poses. Side IMG_0402 77.0 reads soft on the black tee (Laplacian 11, checked at 100 %). qc.py centre: wide cuts within 29 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-13 02:54 MYT)",
+   "zernio_post": "6b1d9822909bce67e194264a"
   },
   {
    "date": "2026-12-11",
@@ -4341,8 +4341,8 @@
    "labels": "Elastic drawstring waist / Straight cut denim / Practical pockets",
    "scenes": "IMG_0723 129.8 front hands into pockets, 76.4 side, 70.4 front knee lift, 99.0 back hands into back pockets, 121.8 opposite side; IMG_0728 28.6 sitting down, 35.9 leg cross; IMG_0724 18.6 drawstring stretch, 36.9 side pocket, 61.6 back pocket; IMG_0727 8.14 drawstring",
    "note": "21.6 s VO (music_start 62). IMG_0727 9.2 moved to 8.14 so the cut ends before the hand pulls the waistband out. Waist strips checked at 100 %: no skin or underwear band. qc.py centre: wide cuts within 22 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-13 02:55 MYT)",
+   "zernio_post": "6b1d985d01ce2319e3a2c682"
   },
   {
    "date": "2026-12-11",
@@ -4357,8 +4357,8 @@
    "labels": "All-over print / Light polyester / Runs small, size up",
    "scenes": "IMG_0343 84.4 sponsor prints (opener), 76.5 print, 28.3 Petronas logo, 110.0 collar, 73.0 sleeve to chest pan, 6.0 chest; IMG_0339 117.6 front (hands out of pockets, hem pull), 169.0 back, 133.4 side (ch 2900), 240.8 other side, 79.2 front (hand to collar), 221.2 back, 67.6 front (hem pull)",
    "note": "23.9 s VO (music_start 88). IMG_0343 98.0 and 24.0 dropped (beard in the top of the close-up). Hem pulls checked at 100 %: the shirt never lifts above the waistband. qc.py centre: wide cuts within 10 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-13 02:55 MYT)",
+   "zernio_post": "6b1d988ea9c233304b96d064"
   },
   {
    "date": "2026-12-11",
@@ -4373,6 +4373,86 @@
    "labels": "Loose curved leg / Drawstring waist / Side pockets",
    "scenes": "IMG_0729 57.2 front, 19.4 seated leg cross (ch 1700), 126.4 back, 62.4 side hand into pocket; IMG_0730 18.8 opposite side, 8.1 front hands into pockets; IMG_0731 22.0 tying the drawstring, 31.0 side pocket, 42.4 back pocket",
    "note": "20.8 s VO (music_start 114). Text behind (ZEKE / SWEAT PANTS) on the opening 7.4 s. Back-pocket and front hem windows checked at 100 %: only the sweatpants waistband shows. qc.py centre: wide cuts within 30 px (seated cut +30, torso on the line).",
+   "delivery": "tiktok-draft (sent 2026-12-13 02:56 MYT)",
+   "zernio_post": "6b1d98bfa2be7eb4838b0ef1"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Baju",
+   "folder": "Sweat shirt v neck grey",
+   "cycle": 8,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_sweat-shirt-v-neck-grey_c8.mp4",
+   "caption": "Sweater V-neck herringbone, smart tapi tak over",
+   "plan": "schedule/plans/baju_sweat-shirt-v-neck-grey_c8/spec.json",
+   "labels": "Herringbone pattern / V-neck / Long sleeves",
+   "scenes": "IMG_0391-2.mov 98.7 front, IMG_0382 106.6 back, IMG_0386 44.0 detail, IMG_0391-2.mov 59.8 side, IMG_0386 60.0 detail, IMG_0391-2.mov 20.2 front, IMG_0386 66.0 detail, IMG_0382 110.3 side, IMG_0391-2.mov 33.2 front",
+   "note": "23.1 s VO (music_start 10). Back view from IMG_0382 (IMG_0391-2 has no back view). qc.py centre: cut 0 reads +56 because it counts the black jacket on the rack; the V-neck sits on the line by eye. Other wide cuts within 24 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Seluar",
+   "folder": "Zeke trouser khaki",
+   "cycle": 6,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-trouser-khaki_c6.mp4",
+   "caption": "Seluar suit Zeke khaki, kemas pergi majlis",
+   "plan": "schedule/plans/seluar_zeke-trouser-khaki_c6/spec.json",
+   "labels": "Straight cut / Slant side pockets / Belt loops",
+   "scenes": "IMG_0734 50.0 front, IMG_0734 54.2 side, IMG_0734 95.75 back, IMG_0736 13.0 detail, IMG_0734 158.2 front, IMG_0736 2.2 detail, IMG_0734 61.6 side, IMG_0734 33.2 front, IMG_0736 7.9 detail, IMG_0736 21.0 detail",
+   "note": "21.4 s VO (music_start 36, Sam Wukong line used in this batch). Front opener moved from IMG_0734 41.4 to 50.0 (he walks out of frame at 43.5; 37.5 shows the belly). Waist strips of every cut checked: no belly or boxer band. qc.py centre: wide cuts within 17 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Baju",
+   "folder": "textured",
+   "cycle": 8,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_textured_c8.mp4",
+   "caption": "Kemeja Yooka bubble texture, tak payah gosok",
+   "plan": "schedule/plans/baju_textured_c8/spec.json",
+   "labels": "Bubble texture / Anti-wrinkle / Long sleeves",
+   "scenes": "IMG_0253 162.6 front, IMG_0256 64.5 detail, IMG_0253 194.0 back, IMG_0255 14.6 detail, IMG_0253 134.0 side, IMG_0255 30.0 detail, IMG_0253 149.2 side, IMG_0256 160.0 detail, IMG_0253 110.0 front, IMG_0256 51.6 detail",
+   "note": "23.4 s VO (music_start 62). Soft close-ups (IMG_0256 22.0 / 62.0, IMG_0255 11.0, Laplacian 4-14) replaced by sharp windows. Both side profiles (134.0 and 149.2). qc.py centre: wide cuts within 27 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Seluar",
+   "folder": "Baggy corduroy pants",
+   "cycle": 10,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/seluar_baggy-corduroy-pants_c10.mp4",
+   "caption": "Seluar corduroy baggy, kaki lebar dan selesa",
+   "plan": "schedule/plans/seluar_baggy-corduroy-pants_c10/spec.json",
+   "labels": "Wide leg / Soft corduroy / 4 pockets",
+   "scenes": "IMG_0276 291.2 front, IMG_0279 14.2 detail, IMG_0276 111.2 side, IMG_0276 220.9 front, IMG_0279 32.8 detail, IMG_0279 27.15 detail, IMG_0276 310.6 back, IMG_0279 54.5 detail, IMG_0276 252.5 side",
+   "note": "21.0 s VO (music_start 88). Stool step (IMG_0276 145.3) dropped: could not be centred. Right profile 111.2, left profile 252.5. Phone-into-pocket IMG_0279 27.15 starts with the phone in the hand and ends inside. qc.py centre: cut 3 (220.9, a step) reads -80 but the legs sit on the line by eye; other wide cuts within 30 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Baju",
+   "folder": "VPG",
+   "cycle": 8,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_vpg_c8.mp4",
+   "caption": "Polo VPG tekstur 3D, jalan tengah santai formal",
+   "plan": "schedule/plans/baju_vpg_c8/spec.json",
+   "labels": "3D textured knit / V collar, no buttons / Short sleeves",
+   "scenes": "IMG_0383 116.4 front, IMG_0383 68.8 side, IMG_0384 73.0 detail, IMG_0383 104.6 back, IMG_0384 28.0 detail, IMG_0383 125.2 side, IMG_0384 59.7 detail, IMG_0383 57.8 front, IMG_0383 93.4 back, IMG_0383 64.8 front",
+   "note": "21.3 s VO (music_start 114). He stands right of centre in the side views, so the right profile IMG_0383 68.8 uses a smaller crop (ch 2680, ends above the knees); front 57.8 and back 93.4 use ch 3000. IMG_0384 sleeve/back close-ups are soft (only 73.0 used). qc.py centre: wide cuts within 28 px.",
    "delivery": "pending",
    "send_first": true
   }
@@ -4464,7 +4544,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 6,
+  "next": 4,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
