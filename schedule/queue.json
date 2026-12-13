@@ -4389,8 +4389,8 @@
    "labels": "Herringbone pattern / V-neck / Long sleeves",
    "scenes": "IMG_0391-2.mov 98.7 front, IMG_0382 106.6 back, IMG_0386 44.0 detail, IMG_0391-2.mov 59.8 side, IMG_0386 60.0 detail, IMG_0391-2.mov 20.2 front, IMG_0386 66.0 detail, IMG_0382 110.3 side, IMG_0391-2.mov 33.2 front",
    "note": "23.1 s VO (music_start 10). Back view from IMG_0382 (IMG_0391-2 has no back view). qc.py centre: cut 0 reads +56 because it counts the black jacket on the rack; the V-neck sits on the line by eye. Other wide cuts within 24 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-14 03:01 MYT)",
+   "zernio_post": "6b1eeb5bedefeb513658fb9c"
   },
   {
    "date": "2026-12-12",
@@ -4405,8 +4405,8 @@
    "labels": "Straight cut / Slant side pockets / Belt loops",
    "scenes": "IMG_0734 50.0 front, IMG_0734 54.2 side, IMG_0734 95.75 back, IMG_0736 13.0 detail, IMG_0734 158.2 front, IMG_0736 2.2 detail, IMG_0734 61.6 side, IMG_0734 33.2 front, IMG_0736 7.9 detail, IMG_0736 21.0 detail",
    "note": "21.4 s VO (music_start 36, Sam Wukong line used in this batch). Front opener moved from IMG_0734 41.4 to 50.0 (he walks out of frame at 43.5; 37.5 shows the belly). Waist strips of every cut checked: no belly or boxer band. qc.py centre: wide cuts within 17 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-14 03:02 MYT)",
+   "zernio_post": "6b1eeb99f375364dd78740f4"
   },
   {
    "date": "2026-12-12",
@@ -4421,8 +4421,8 @@
    "labels": "Bubble texture / Anti-wrinkle / Long sleeves",
    "scenes": "IMG_0253 162.6 front, IMG_0256 64.5 detail, IMG_0253 194.0 back, IMG_0255 14.6 detail, IMG_0253 134.0 side, IMG_0255 30.0 detail, IMG_0253 149.2 side, IMG_0256 160.0 detail, IMG_0253 110.0 front, IMG_0256 51.6 detail",
    "note": "23.4 s VO (music_start 62). Soft close-ups (IMG_0256 22.0 / 62.0, IMG_0255 11.0, Laplacian 4-14) replaced by sharp windows. Both side profiles (134.0 and 149.2). qc.py centre: wide cuts within 27 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-14 03:03 MYT)",
+   "zernio_post": "6b1eebca42f2aef99ea5acf0"
   },
   {
    "date": "2026-12-12",
@@ -4437,8 +4437,8 @@
    "labels": "Wide leg / Soft corduroy / 4 pockets",
    "scenes": "IMG_0276 291.2 front, IMG_0279 14.2 detail, IMG_0276 111.2 side, IMG_0276 220.9 front, IMG_0279 32.8 detail, IMG_0279 27.15 detail, IMG_0276 310.6 back, IMG_0279 54.5 detail, IMG_0276 252.5 side",
    "note": "21.0 s VO (music_start 88). Stool step (IMG_0276 145.3) dropped: could not be centred. Right profile 111.2, left profile 252.5. Phone-into-pocket IMG_0279 27.15 starts with the phone in the hand and ends inside. qc.py centre: cut 3 (220.9, a step) reads -80 but the legs sit on the line by eye; other wide cuts within 30 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-14 03:04 MYT)",
+   "zernio_post": "6b1eec1300716ff07f305183"
   },
   {
    "date": "2026-12-12",
@@ -4453,8 +4453,8 @@
    "labels": "3D textured knit / V collar, no buttons / Short sleeves",
    "scenes": "IMG_0383 116.4 front, IMG_0383 68.8 side, IMG_0384 73.0 detail, IMG_0383 104.6 back, IMG_0384 28.0 detail, IMG_0383 125.2 side, IMG_0384 59.7 detail, IMG_0383 57.8 front, IMG_0383 93.4 back, IMG_0383 64.8 front",
    "note": "21.3 s VO (music_start 114). He stands right of centre in the side views, so the right profile IMG_0383 68.8 uses a smaller crop (ch 2680, ends above the knees); front 57.8 and back 93.4 use ch 3000. IMG_0384 sleeve/back close-ups are soft (only 73.0 used). qc.py centre: wide cuts within 28 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-14 03:05 MYT)",
+   "zernio_post": "6b1eec5a26ba70e590460e13"
   },
   {
    "date": "2026-12-13",
