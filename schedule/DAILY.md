@@ -2,7 +2,11 @@
 
 The owner's standing order: make TikTok videos from the raw-material library
 one product at a time, alternating **Baju** and **Seluar**, each video from a
-different product folder, **5 videos per day**. Each video goes to the
+different product folder, **5 videos per day: 4 clothing + 1 Jam** (owner,
+2026-12-16: "Masukkan 1 jam setiap batch"). The first 4 follow the Baju/Seluar
+rotation below; the 5th is a Jam (watch) video from `folders.Jam`, made per
+CLAUDE.md "Jam" (calm, 2-4 slow scenes or one clip, VO, no style from
+`styles`), named `jam_c<jam.cycle>_<jam.next_n>.mp4`; then `jam.next_n += 1`. Each video goes to the
 owner's TikTok drafts (Creator Inbox) through Zernio; he opens the draft in
 the TikTok app, adds the trending sound and caption, and posts. Videos are
 also sent in the chat. No Metricool. When a
@@ -20,6 +24,7 @@ Library: https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJ
 - `next_type`: category of the next video ("Baju" or "Seluar").
 - `pointer.<type>`: index of the next folder in that category.
 - `cycle.<type>`: current pass through that category (1 = first pass).
+- `jam`: `cycle` and `next_n` of the next Jam video (one per batch).
 - `history`: one entry per finished video (date, type, folder, cycle, output
   path, scene windows used, suggested caption, Zernio post id).
 
@@ -146,7 +151,7 @@ white slack" on 2026-11-18); check the folder name before writing the script.
 Credits: about 650 per short video, ~600-700 per 30 s review with 1 take (40,000 a month, reset 16 Dec); stop VO and say
 so in the report if fewer than 4,000 are left.
 
-## Steps for each of the 5 videos
+## Steps for each of the 4 clothing videos (the Jam video: CLAUDE.md "Jam")
 
 1. `type = next_type`, `folder = folders[type][pointer[type]]`.
 2. Download the folder's files into a new, empty scratchpad directory:

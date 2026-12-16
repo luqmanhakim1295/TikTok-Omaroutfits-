@@ -1,6 +1,6 @@
 {
  "library_url": "https://drive.google.com/drive/folders/1bj6BKxjf1ypsHf_-tn7F9VR-YIJ78VJm",
- "rules": "Alternate Baju and Seluar, one product folder per video, 3 videos per day. When a category runs out, restart it from its first folder (next cycle) with different scenes.",
+ "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
   "Baju": 0,
@@ -4839,5 +4839,11 @@
   "credits_note": "2026-11-18: ElevenLabs had ~7,700 of 40,000 credits left (reset 2026-12-16). Owner OK'd: VO on 2-3 videos per batch (~450 credits each) instead of all 5, until 2026-11-23; then a random half as planned, budget permitting. Stop VO when fewer than 4,000 credits are left.",
   "per_batch": "5 (all)",
   "from_2026_11_29": "Owner: 'cuba up video voice over shaja, create 5 sehari'. Every video gets a VO; only VO videos are sent to drafts (drafts kept: the API can't add the yellow basket)."
+ },
+ "jam": {
+  "cycle": 1,
+  "next_n": 4,
+  "since": "2026-12-16",
+  "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3."
  }
 }

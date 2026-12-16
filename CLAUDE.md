@@ -269,12 +269,20 @@ premium dari segi motion dia". So a watch video uses **few scenes (2-4) or one
 continuous clip** with the smoothest, most premium motion (slow turn of the
 wrist, light sweeping across the dial, slow push-in), not quick cuts. Pick the
 steadiest, sharpest stretch; no shaky hand-held moments, no fast pans. Full
-frame 1080x1920 60 fps, gentle `push_soft`/`drift` only, no colour filter, no
-audio, 15 s or less. The clothing rules for framing (mouth line, four angles,
+frame 1080x1920 60 fps, gentle `push_soft`/`drift` only, no colour filter.
+Since 2026-12-16 one Jam video is the 5th video of every daily batch and,
+like every video, gets a voice-over: calm and premium (still relaxed and
+friendly, slang light), about 12-20 s so the few slow scenes carry it; length
+follows the VO. Jam does not take a style from `styles` (it keeps this calm
+look) and does not move `styles.next`. Until the owner sends the Jam listing,
+the script uses only what the footage shows (no brand, specs or materials)
+and the report asks for the yellow-basket screenshot. Use clip stretches not
+used by earlier Jam videos (see their `history` scenes); when every good
+stretch is used, start a new cycle with different windows. The clothing rules for framing (mouth line, four angles,
 trouser crops) don't apply; the watch must be sharp, centred and fill the frame.
 Labels only for what is visible (e.g. "Steel bracelet", "Date window"), never
 invented specs or brands. Watermark off the watch. Name outputs
-`output/daily/jam_c<cycle>_<n>.mp4`.
+`output/daily/jam_c<cycle>_<n>.mp4` (state: `queue.json` `jam`).
 
 ## Workflow
 
@@ -288,8 +296,10 @@ invented specs or brands. Watermark off the watch. Name outputs
 
 ## Daily production
 
-The owner's standing order is 5 videos a day from the raw-material library,
-alternating Baju and Seluar, every product in turn (focus mode on Yooka
+The owner's standing order is 5 videos a day from the raw-material library:
+**4 clothing videos alternating Baju and Seluar plus 1 Jam video in every
+batch** (owner, 2026-12-16: "Masukkan 1 jam setiap batch"; the Jam video is
+the 5th, see "Jam" below), every product in turn (focus mode on Yooka
 open collar + Boru Japan ran 2026-10-31..11-04 and has ended: owner, "rotate
 semula mcm biasa semua item"). **Vary the editing style** (owner,
 2026-11-05, "pelbagaikan editing style"): every video takes the next style
