@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 2,
-  "Seluar": 10
+  "Baju": 4,
+  "Seluar": 12
  },
  "cycle": {
   "Baju": 8,
@@ -4775,6 +4775,86 @@
    "note": "15.8 s VO (music_start 150), the batch's one Sam Wukong line. 4 slow cuts, drift/push_soft, no colour grade. New stretches only (not used by jam_c1_1..3). Median Laplacian 181/128/41/63 (dark dial close-ups, sharp at 100 %).",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Seluar",
+   "folder": "Jeans light blue",
+   "cycle": 7,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/seluar_jeans-light-blue_c7.mp4",
+   "caption": "Jeans light blue, selesa dari kenduri sampai mamak",
+   "plan": "schedule/plans/seluar_jeans-light-blue_c7/spec.json",
+   "labels": "Straight cut denim / Elastic drawstring waist / Practical pockets",
+   "scenes": "IMG_0723 129.8 front (dx -33), 76.4 side, 99.0 back (hands into back pockets), 121.8 side, 70.4 turning step, 113.6 side (hand in pocket); IMG_0728 28.6 seated (leg move), 35.9 seated (crossing leg); IMG_0727 8.14 drawstring tie; IMG_0724 18.6 pulling the drawstring, 36.9 hand into side pocket, 61.6 back waistband",
+   "note": "26.1 s VO (music_start 40). Vetted windows from c6 reordered and lengthened to the VO (within lengths used in c2/c4). Wide cuts within 22 px. Pocket cut lifts the shirt slightly: checked at 100 %, no skin or boxer.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Baju",
+   "folder": "Boru moon",
+   "cycle": 9,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/baju_boru-moon_c9.mp4",
+   "caption": "Tee Boru moon, print bulan besar kat belakang",
+   "plan": "schedule/plans/baju_boru-moon_c9/spec.json",
+   "labels": "200gsm combed cotton / Moon back print / Unisex regular fit",
+   "scenes": "IMG_0402 55.2 front (phone), 47.8 side (hand in pocket), 19.8 back (arm move), 64.8 front, 113.4 back, 60.4 front (hands move, new), 42.4 back, 70.4 side; IMG_0408 26.0 and 21.0 back print; IMG_0405 33.0 and 20.2 hand on chest logo (top below the beard)",
+   "note": "27.5 s VO (music_start 12). First build had three similar chest-logo close-ups; one replaced by the new front window 60.4 (top at the mouth line, checked). Side 77.0 left out (soft). Wide cuts within 24 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Seluar",
+   "folder": "Zeke loose sweat pants grey",
+   "cycle": 7,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/seluar_zeke-loose-sweat-pants-grey_c7.mp4",
+   "caption": "Seluar Zeke kelabu, selesa layan budak-budak cuti sekolah",
+   "plan": "schedule/plans/seluar_zeke-loose-sweat-pants-grey_c7/spec.json",
+   "labels": "Loose curved leg / Drawstring waist / Light polyester",
+   "scenes": "IMG_0731 42.4 hand into back pocket (opens the video), 22.0 drawstring, 31.0 hand into side pocket; IMG_0729 57.2 front, 126.4 back, 19.4 seated (crossing leg), 62.4 side, 87.6 side step, 74.4 front (hands in pockets); IMG_0730 18.8 side, 8.1 front",
+   "note": "24.9 s VO (music_start 150). Wide cuts within 30 px. Watermark pinned per cut (automatic spot landed on the grey trousers in 4 cuts); close-ups unmarked.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Baju",
+   "folder": "F1 team",
+   "cycle": 8,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/baju_f1-team_c8.mp4",
+   "caption": "Jersi F1 team, futsal pagi tengok F1 malam",
+   "plan": "schedule/plans/baju_f1-team_c8/spec.json",
+   "labels": "Light polyester / All-over print / Runs small, size up",
+   "scenes": "IMG_0339 117.6 front (pulls hem), 169.0 back, 133.4 side (cx 1290), 79.2 front, 240.8 side, 221.2 back, 67.6 front (pulls hem); IMG_0343 84.4, 28.3, 76.5, 110.0, 73.0, 6.0 close-ups (top below the beard)",
+   "note": "24.9 s VO (music_start 70). Built as classic, text_behind (F1 TEAM, JERSEY) on the first 5.3 s (split at frame 318). Hem pulls checked at 100 %: no skin. Wide cuts within 9 px.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 1,
+   "style": null,
+   "voiceover": true,
+   "output": "output/daily/jam_c1_5.mp4",
+   "caption": "Jam dial hitam, simple tapi nampak padu",
+   "plan": "schedule/plans/jam_c1_5/plan.json",
+   "labels": "Black dial / Date window / Steel bracelet",
+   "scenes": "IMG_0713 7.0-11.9 watch in the palm, slow push towards the lens; IMG_0710 11.6-14.6 on the wrist, light sweeping the dial; IMG_0702 6.0-8.35 on the wrist with the blue shirt sleeve; IMG_0714 0.9-6.65 watch in the palm (steady)",
+   "note": "16.0 s VO (music_start 110). 4 slow cuts, drift/push_soft, no colour grade. New stretches only (not used by jam_c1_1..4). Median Laplacian 131/62/299/264.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -4864,7 +4944,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 2,
+  "next": 6,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -4922,7 +5002,7 @@
  },
  "jam": {
   "cycle": 1,
-  "next_n": 5,
+  "next_n": 6,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3."
  }
