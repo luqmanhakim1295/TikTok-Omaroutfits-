@@ -4869,8 +4869,8 @@
    "labels": "Straight cut / Elastic side waist / Slant side pockets",
    "scenes": "IMG_0734 50.0 front (hand into pocket), 95.75 back, 158.2 sitting (crossing leg), 54.2 side, 61.6 other side, 41.4 front, 33.2 front (pulls shirt hem straight); IMG_0736 7.9 fly and button, 27.2 elastic side waist pulled open (new), 2.2 hand into slant pocket, 13.0 hand into front pocket, 21.0 hand along the thigh",
    "note": "23.0 s VO (music_start 95). New close-up IMG_0736 27.2 (elastic side waist): no shirt lift, trouser waistband only, checked at 100 %. Wide cuts within 16 px. Waist strip of every cut checked: no belly or boxer band.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-20 03:56 MYT)",
+   "zernio_post": "6b26e139ae5f55cc829eff38"
   },
   {
    "date": "2026-12-19",
@@ -4885,8 +4885,8 @@
    "labels": "V-neck / Long sleeves / Herringbone pattern",
    "scenes": "IMG_0391-2.mov 33.2 front (crosses arms), 59.8 side, 20.2 front (arm move), 98.7 front (crossed arms); IMG_0382 106.6 back, 110.3 other side; IMG_0386 60.0 V-neck (hand), 44.0 herringbone at the V-neck, 66.0 hand on chest",
    "note": "22.5 s VO (music_start 25). Side cuts now start at the mouth line (top 150, was 300 at the shoulders in c7/c8). V-neck close-ups kept apart by wide cuts (first order had two back to back). qc.py centre: 98.7 front +52 and 110.3 side +72 come from the black jackets on the rack; body on the line by eye (sheet checked). Other wide cuts within 21 px.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-20 03:57 MYT)",
+   "zernio_post": "6b26e16cb8da8de0de00f7f2"
   },
   {
    "date": "2026-12-19",
@@ -4901,8 +4901,8 @@
    "labels": "Wide leg / Soft corduroy / 4 pockets",
    "scenes": "IMG_0276 226.0 front (hands at the drawstring, top 100 so the shirt hem shows), 310.6 back, 111.2 side, 252.5 other side, 107.6 walking step, 137.8 sitting down (ch 3500 to centre), 291.2 front hands into pockets; IMG_0279 14.2 hand into pocket, 32.8 corduroy, 27.15 phone into pocket (outside to fully in), 54.5 hand into back pocket",
    "note": "23.5 s VO (music_start 60). Waistband stretch (IMG_0279 50.0) left out (rule 6a). Opening cut top lowered to 100 (the push-in cropped to the waistband). Sitting cut rebuilt with ch 3500: +40 -> +20. Wide cuts within 23 px. Waist strip checked: no skin or boxer band.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-20 03:58 MYT)",
+   "zernio_post": "6b26e1a8ae5f55cc829f0044"
   },
   {
    "date": "2026-12-19",
@@ -4917,8 +4917,8 @@
    "labels": "Bubble texture / Polyester cotton blend / Long sleeves",
    "scenes": "IMG_0253 162.6 front crossing arms, 194.0 back, 134.0 side, 149.2 other side, 110.0 front (hands at the cuff); IMG_0255 14.6 texture and placket; IMG_0256 64.5 shoulder texture, 51.6 collar and placket (new), 160.0 cuff",
    "note": "20.7 s VO (music_start 112). Side cuts start at the beard/mouth line (collar visible). Close-ups below the beard. Wide cuts within 22 px. Waist strip checked: no skin.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-20 03:59 MYT)",
+   "zernio_post": "6b26e1e4e4104a80c74d8d2e"
   },
   {
    "date": "2026-12-19",
@@ -4933,8 +4933,8 @@
    "labels": "Black dial / Date window / Steel bracelet",
    "scenes": "IMG_0709 0.0-3.9 on the wrist, slow push; IMG_0711 16.6-20.0 watch in the palm, slow tilt; IMG_0712 20.4-24.2 in the palm, light across the dial; IMG_0714 6.7-9.5 in the palm against the dark wall",
    "note": "13.9 s VO (music_start 55). 4 slow cuts, push_soft/drift, no colour grade. New stretches only (not used by jam_c1_1..5). Median Laplacian 161/135/138/254.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-20 04:00 MYT)",
+   "zernio_post": "6b26e220d5b7635dbf02fcd3"
   },
   {
    "date": "2026-12-20",
