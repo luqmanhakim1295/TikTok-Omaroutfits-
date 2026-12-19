@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 6,
-  "Seluar": 1
+  "Baju": 8,
+  "Seluar": 3
  },
  "cycle": {
   "Baju": 8,
@@ -4935,6 +4935,86 @@
    "note": "13.9 s VO (music_start 55). 4 slow cuts, push_soft/drift, no colour grade. New stretches only (not used by jam_c1_1..5). Median Laplacian 161/135/138/254.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Seluar",
+   "folder": "Cargo elgini",
+   "cycle": 10,
+   "style": "fast_beat",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-elgini_c10.mp4",
+   "caption": "Cargo Elgini kalis air, ngam untuk cuti tanah tinggi",
+   "plan": "schedule/plans/seluar_cargo-elgini_c10/spec.json",
+   "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
+   "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 side, 43.6 front; IMG_0557 216.2 other side, 152.6 front, 281.0 back, 164.0 front; IMG_0560 186.0 hand into back pocket, 103.35 hands on the knee fabric, 42.0 hand into side pocket, 61.0 cargo flap to zip pocket, 30.4 phone into side pocket",
+   "note": "22.5 s VO (music_start 40), video 23.1 s. Same vetted windows as c9 in a new order (wide/detail alternating). Wide cuts within 8 px. Waist strip checked: no skin or boxer band. Watermark cut times nudged (12.8, 16.7) so no spot lands on the previous close-up.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Baju",
+   "folder": "VPG",
+   "cycle": 9,
+   "style": "detail_first",
+   "voiceover": true,
+   "output": "output/daily/baju_vpg_c9.mp4",
+   "caption": "Polo VPG tekstur 3D, smart untuk makan malam",
+   "plan": "schedule/plans/baju_vpg_c9/spec.json",
+   "labels": "3D textured knit / V collar, no buttons / Regular fit",
+   "scenes": "IMG_0384 73.0 sleeve texture (opener), 28.0 collar texture, 59.7 V collar; IMG_0383 116.4 front (phone), 125.2 turn to side, 93.4 back, 68.8 other side, 104.6 back, 57.8 front, 64.8 turn to front",
+   "note": "21.2 s VO (music_start 120), this batch carries the Sam Wukong line. 68.8 side was off centre (segmentation pulled right by the rack jackets, crop clamped): rebuilt with cx 1220, now +0. Back 104.6 moved before front 57.8 so it no longer touches the back-facing start of 64.8. No watermark on the sleeve and V-collar close-ups (all garment). Waist strip checked.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Seluar",
+   "folder": "Cargo grey",
+   "cycle": 11,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-grey_c11.mp4",
+   "caption": "Cargo grey enam poket, semua barang muat",
+   "plan": "schedule/plans/seluar_cargo-grey_c11/spec.json",
+   "labels": "6 pockets / Snap cargo pocket / 100% cotton",
+   "scenes": "IMG_0370 99.6 front (opener, CARGO text), 204.4 side, 174.4 back, 89.6 front, 140.8 back, 211.8 front, 126.2 other side, 179.6 front; IMG_0368 17.8 side pocket, 15.45 phone into pocket; IMG_0369 27.0 snap cargo pocket",
+   "note": "22.3 s VO (music_start 75). text_behind: built as classic, big word CARGO over the opening cut (fx_style), labels after. Wide cuts within 18 px. Waist strip checked: shirt lifted only to the belt, no skin.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Baju",
+   "folder": "Yooka black plain long sleeves",
+   "cycle": 9,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_yooka-black-plain-long-sleeves_c9.mp4",
+   "caption": "Kemeja Yooka hitam, kemas untuk kenduri dan office",
+   "plan": "schedule/plans/baju_yooka-black-plain-long-sleeves_c9/spec.json",
+   "labels": "Slim fit / Classic collar / Full button front",
+   "scenes": "IMG_0266 200.6 front crossed arms, 99.6 side, 145.6 back, 165.2 front (phone), 188.0 front rolling the sleeve, 79.2 front, 137.2 other side, 55.6 front; IMG_0267 124.9 collar, 208.0 buttons, 120.0 hand on the fabric",
+   "note": "21.5 s VO (music_start 15). 188.0 front read +38: rebuilt with cx 1290 (as in c8), now +4. Wide cuts within 26 px. No watermark on the button and fabric close-ups. Waist strip checked.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 1,
+   "style": null,
+   "voiceover": true,
+   "output": "output/daily/jam_c1_7.mp4",
+   "caption": "Jam tenang, dial hitam dan bracelet besi",
+   "plan": "schedule/plans/jam_c1_7/plan.json",
+   "labels": "Black dial / Steel bracelet",
+   "scenes": "IMG_0711 0.2-3.6 watch in the palm, slow push; IMG_0710 4.65-7.6 on the wrist; IMG_0713 4.0-7.0 in the palm, slow turn; IMG_0711 4.1-8.0 light across the dial, push-in to the dial",
+   "note": "13.0 s VO (music_start 100), video 13.3 s. New stretches only. The _b files in the Jam folder are re-exports of IMG_0712-0715 (same length and content), not new footage. Median Laplacian 133/116/172/120.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5024,7 +5104,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 3,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5082,7 +5162,7 @@
  },
  "jam": {
   "cycle": 1,
-  "next_n": 7,
+  "next_n": 8,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3."
  }
