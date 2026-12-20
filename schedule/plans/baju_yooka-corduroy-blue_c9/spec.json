@@ -1,0 +1,15 @@
+{"style": "torn_glitch", "tops": {"IMG_0302.MOV": 158, "IMG_0301.MOV": 158}, "ch": {"IMG_0302.MOV": 3400, "IMG_0301.MOV": 3400}, "cuts": [
+["IMG_0302.MOV", 50.0, 2.66, "front"],
+["IMG_0302.MOV", 65.0, 2.16, "side"],
+["IMG_0302.MOV", 121.0, 2.56, "front"],
+["IMG_0303.MOV", 90.0, 1.52, "detail", 3200, {"top": 640}],
+["IMG_0301.MOV", 60.2, 2.00, "side"],
+["IMG_0304.MOV", 124.4, 1.04, "detail", 3200, {"top": 640}],
+["IMG_0304.MOV", 73.0, 1.24, "detail"],
+["IMG_0302.MOV", 29.8, 2.16, "front"],
+["IMG_0302.MOV", 151.2, 2.36, "back"],
+["IMG_0302.MOV", 171.8, 2.08, "front"],
+["IMG_0304.MOV", 85.0, 1.36, "detail"],
+["IMG_0302.MOV", 135.2, 1.36, "back"],
+["IMG_0304.MOV", 130.0, 1.32, "detail", 3040, {"top": 800}],
+["IMG_0302.MOV", 17.8, 1.48, "front"]]}
