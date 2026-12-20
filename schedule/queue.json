@@ -4948,7 +4948,7 @@
    "plan": "schedule/plans/seluar_cargo-elgini_c10/spec.json",
    "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
    "scenes": "IMG_0559 38.8 front hands into pockets, 24.4 side, 43.6 front; IMG_0557 216.2 other side, 152.6 front, 281.0 back, 164.0 front; IMG_0560 186.0 hand into back pocket, 103.35 hands on the knee fabric, 42.0 hand into side pocket, 61.0 cargo flap to zip pocket, 30.4 phone into side pocket",
-   "note": "22.5 s VO (music_start 40), video 23.1 s. Same vetted windows as c9 in a new order (wide/detail alternating). Wide cuts within 8 px. Waist strip checked: no skin or boxer band. Watermark cut times nudged (12.8, 16.7) so no spot lands on the previous close-up.",
+   "note": "26.1 s VO played whole (music_start 40), video 26.7 s. Same vetted windows as c9 in a new order (wide/detail alternating). Wide cuts within 8 px. Waist strip checked: no skin or boxer band. Watermark cut times nudged (14.9, 19.1) so no spot lands on the previous close-up. Redone the same day after the owner's feedback (\"voice putus-putus\"): the VO take is no longer cut into phrases; cuts retimed to the raw word times.",
    "delivery": "pending",
    "send_first": true
   },
@@ -4964,7 +4964,7 @@
    "plan": "schedule/plans/baju_vpg_c9/spec.json",
    "labels": "3D textured knit / V collar, no buttons / Regular fit",
    "scenes": "IMG_0384 73.0 sleeve texture (opener), 28.0 collar texture, 59.7 V collar; IMG_0383 116.4 front (phone), 125.2 turn to side, 93.4 back, 68.8 other side, 104.6 back, 57.8 front, 64.8 turn to front",
-   "note": "21.2 s VO (music_start 120), this batch carries the Sam Wukong line. 68.8 side was off centre (segmentation pulled right by the rack jackets, crop clamped): rebuilt with cx 1220, now +0. Back 104.6 moved before front 57.8 so it no longer touches the back-facing start of 64.8. No watermark on the sleeve and V-collar close-ups (all garment). Waist strip checked.",
+   "note": "24.0 s VO played whole (music_start 120), video 24.7 s, this batch carries the Sam Wukong line. 68.8 side was off centre (segmentation pulled right by the rack jackets, crop clamped): rebuilt with cx 1220, now +0. Back 104.6 moved before front 57.8 so it no longer touches the back-facing start of 64.8. No watermark on the sleeve and V-collar close-ups (all garment). Waist strip checked. Redone the same day after the owner's feedback (\"voice putus-putus\"): the VO take is no longer cut into phrases; cuts retimed to the raw word times.",
    "delivery": "pending",
    "send_first": true
   },
@@ -4980,7 +4980,7 @@
    "plan": "schedule/plans/seluar_cargo-grey_c11/spec.json",
    "labels": "6 pockets / Snap cargo pocket / 100% cotton",
    "scenes": "IMG_0370 99.6 front (opener, CARGO text), 204.4 side, 174.4 back, 89.6 front, 140.8 back, 211.8 front, 126.2 other side, 179.6 front; IMG_0368 17.8 side pocket, 15.45 phone into pocket; IMG_0369 27.0 snap cargo pocket",
-   "note": "22.3 s VO (music_start 75). text_behind: built as classic, big word CARGO over the opening cut (fx_style), labels after. Wide cuts within 18 px. Waist strip checked: shirt lifted only to the belt, no skin.",
+   "note": "24.8 s VO played whole (music_start 75), video 25.5 s. text_behind: built as classic, big word CARGO over the opening cut (fx_style), labels after. Wide cuts within 18 px. Waist strip checked: shirt lifted only to the belt, no skin. Redone the same day after the owner's feedback (\"voice putus-putus\"): the VO take is no longer cut into phrases; cuts retimed to the raw word times.",
    "delivery": "pending",
    "send_first": true
   },
@@ -4996,7 +4996,7 @@
    "plan": "schedule/plans/baju_yooka-black-plain-long-sleeves_c9/spec.json",
    "labels": "Slim fit / Classic collar / Full button front",
    "scenes": "IMG_0266 200.6 front crossed arms, 99.6 side, 145.6 back, 165.2 front (phone), 188.0 front rolling the sleeve, 79.2 front, 137.2 other side, 55.6 front; IMG_0267 124.9 collar, 208.0 buttons, 120.0 hand on the fabric",
-   "note": "21.5 s VO (music_start 15). 188.0 front read +38: rebuilt with cx 1290 (as in c8), now +4. Wide cuts within 26 px. No watermark on the button and fabric close-ups. Waist strip checked.",
+   "note": "23.5 s VO played whole (music_start 15), video 24.1 s. 188.0 front read +38: rebuilt with cx 1290 (as in c8), now +4. Wide cuts within 26 px. No watermark on the button and fabric close-ups. Waist strip checked. Redone the same day after the owner's feedback (\"voice putus-putus\"): the VO take is no longer cut into phrases; cuts retimed to the raw word times.",
    "delivery": "pending",
    "send_first": true
   },
@@ -5011,8 +5011,8 @@
    "caption": "Jam tenang, dial hitam dan bracelet besi",
    "plan": "schedule/plans/jam_c1_7/plan.json",
    "labels": "Black dial / Steel bracelet",
-   "scenes": "IMG_0711 0.2-3.6 watch in the palm, slow push; IMG_0710 4.65-7.6 on the wrist; IMG_0713 4.0-7.0 in the palm, slow turn; IMG_0711 4.1-8.0 light across the dial, push-in to the dial",
-   "note": "13.0 s VO (music_start 100), video 13.3 s. New stretches only. The _b files in the Jam folder are re-exports of IMG_0712-0715 (same length and content), not new footage. Median Laplacian 133/116/172/120.",
+   "scenes": "IMG_0711 0.0-3.96 watch in the palm, slow push; IMG_0710 4.65-7.65 on the wrist; IMG_0713 3.55-7.3 in the palm, slow turn; IMG_0711 4.0-8.4 light across the dial, push-in to the dial",
+   "note": "14.8 s VO played whole (music_start 100), video 15.1 s. Mostly new stretches (small overlaps: IMG_0711 8.0-8.4, IMG_0713 7.0-7.3). The _b files in the Jam folder are re-exports of IMG_0712-0715 (same length and content), not new footage. Median Laplacian 134/169/170/173. Redone the same day after the owner's feedback (\"voice putus-putus\"): the VO take is no longer cut into phrases; cuts retimed to the raw word times.",
    "delivery": "pending",
    "send_first": true
   }

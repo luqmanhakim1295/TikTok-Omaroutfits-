@@ -240,6 +240,13 @@ the 15 s limit for that video:
   CTA at the end to the yellow basket ("tekan beg kuning"). No price numbers
   (flash-sale prices change; owner chose no number). Facts only from the
   listing and the footage.
+- **Play the VO take whole, never cut pauses out of it** (owner, 2026-12-20:
+  "kenapa voice putus2? ... dia macam sebut tak habis"). Mix it as one
+  segment `[[0, vo_length, 0.1, 1.0]]` and cut the video to the raw word
+  times (+0.1 s). Cutting the take into phrases at the aligner's word
+  start/end times clipped the ends and starts of words in every join (the
+  word times are not exact and the gaps are not real silence); videos from
+  2026-11-17 to 2026-12-19 (106 drafts) have this fault.
 - **Review style, up to about 30 s** (owner, 2026-11-16: "buat style review
   lama pun ok, dalam 30 saat ke, ikut mana yg sesuai"): when the footage has
   enough clean scenes, make it a short honest review: hook (relatable problem,

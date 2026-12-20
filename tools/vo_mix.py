@@ -4,10 +4,10 @@ usage: python3 tools/vo_mix.py video.mp4 vo.mp3 out.mp4 plan.json [--music music
 
 plan.json:
 {
-  "segments": [[src_start, src_end, place_at, tempo], ...],  # VO phrases cut from vo.mp3
-                                                            # (word times from Scribe) and
-                                                            # placed on the cut they describe;
-                                                            # tempo 1.0 = unchanged (keep <= 1.08)
+  "segments": [[0, vo_length, 0.1, 1.0]],  # the whole take as ONE segment. Do not cut
+                                            # pauses out: word times are not exact and
+                                            # splitting at them clips words (owner,
+                                            # 2026-12-20). Cut the video to the VO instead.
   "music_start": 3.0,        # where in music.mp3 the bed starts
   "music_db": -10,           # music gain before ducking (bed ends ~10 dB under the VO)
   "fade_in": 0.3, "fade_out": 0.8,
