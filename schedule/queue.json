@@ -5029,8 +5029,8 @@
    "labels": "Stretch fabric / Drawstring waist / Side pockets",
    "scenes": "IMG_0347 272.6 front, 253.4 side, 246.8 back, 232.2 front, 290.0 other side, 241.6 back (dx 64), 262.4 front, 284.2 front, 307.6 turn from side to back, 279.0 front; IMG_0350 43.0 fabric stretch, 70.0 drawstring waist; IMG_0352 26.7 side pocket",
    "note": "26.8 s VO played whole (music_start 88), video 27.5 s. 311.0 back could not be centred (crop clamped at the frame edge, +35): replaced by 307.6 (turn to back, +1). Wide cuts within 30 px. Waist strip checked: shirt over the waistband, no skin. No watermark on the three close-ups.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-22 04:11 MYT)",
+   "zernio_post": "6b2987c808aa6dd107fe7189"
   },
   {
    "date": "2026-12-21",
@@ -5045,8 +5045,8 @@
    "labels": "Fine corduroy texture / Chest pocket / Roll-up sleeves",
    "scenes": "IMG_0302 50.0 front, 65.0 side, 121.0 front, 29.8 front, 151.2 back, 171.8 front hand to chin, 135.2 back hands on hips, 17.8 front buttoning the cuff; IMG_0301 60.2 other side; IMG_0303 90.0 corduroy texture; IMG_0304 124.4 chest pocket, 73.0 rolling the sleeve, 85.0 placket, 130.0 sleeve",
    "note": "24.8 s VO played whole (music_start 104), video 25.5 s; this batch carries the Sam Wukong line. Wide cuts within 14 px, tops at the mouth. Waist strip checked. No watermark on the corduroy, pocket, sleeve and placket close-ups.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-22 04:12 MYT)",
+   "zernio_post": "6b2987f908aa6dd107fe71e9"
   },
   {
    "date": "2026-12-21",
@@ -5061,8 +5061,8 @@
    "labels": "Soft tricot fabric / Drawstring waist / Side pockets",
    "scenes": "IMG_0397 26.8 front, 42.4 side, 86.2 back, 57.0 side, 33.2 front, 88.8 side, 114.8 front; IMG_0398 112.0 front, 120.2 back, 108.6 front, 68.0 other side, 88.8 front; IMG_0400 5.0 fabric, 41.6 waist/pocket",
    "note": "24.6 s VO played whole (music_start 55), video 25.1 s. Wide cuts within 26 px. Waist strip checked. No watermark on the two close-ups.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-22 04:13 MYT)",
+   "zernio_post": "6b29883605c577500099051a"
   },
   {
    "date": "2026-12-21",
@@ -5077,8 +5077,8 @@
    "labels": "Open collar / Full button front / Light cotton fabric",
    "scenes": "IMG_0300 343.6 front, 323.4 side, 269.2 back, 353.8 front, 426.0 front, 219.6 side, 407.0 front, 361.4 front, 201.8 front hands out of pockets, 264.0 back, 171.8 front, 281.0 side; IMG_0272 21.0 collar; IMG_0271 99.0 buttons, 104.5 fabric; IMG_0274 82.8 back, 54.8 side",
    "note": "26.6 s VO played whole (music_start 30), video 27.3 s. First build had 0274 54.8 and 55.8 (same shot twice) and 235.6 (body at the clip edge, crop clamped, -87): replaced by 0274 82.8 back and 0300 201.8 (top 190, mouth line), now +1. qc.py flags on 353.8/407.0/281.0 are the black rack merging with the black shirt; centre-line frames show the placket on the line. Waist strip checked. No watermark on the three close-ups.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-22 04:14 MYT)",
+   "zernio_post": "6b298867b145e7583b61a7d7"
   },
   {
    "date": "2026-12-21",
@@ -5093,8 +5093,8 @@
    "labels": "Black dial / Steel bracelet",
    "scenes": "IMG_0711 30.0-38.0 slow push; IMG_0710 7.6-11.6 drift; IMG_0711 40.9-43.9 push; IMG_0712 18.5-21.3 drift",
    "note": "17.2 s VO played whole (music_start 60), video 17.8 s. New stretches except IMG_0712 20.4-21.3 (about 0.9 s overlap with jam_c1_6). Watermark off the watch on every cut.",
-   "delivery": "pending",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-22 04:14 MYT)",
+   "zernio_post": "6b29889a34944d2a0907ed18"
   },
   {
    "date": "2026-12-22",
