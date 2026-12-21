@@ -1,0 +1,14 @@
+{"style": "classic", "garment": "seluar", "tops": {"IMG_0356.MOV": 240}, "ch": {"IMG_0356.MOV": 3600}, "cuts": [
+["IMG_0356.MOV", 43.6, 2.40, "front"],
+["IMG_0356.MOV", 124.2, 1.60, "side"],
+["IMG_0356.MOV", 135.0, 1.94, "back", 3340, {"top": 400}],
+["IMG_0356.MOV", 99.8, 2.00, "front"],
+["IMG_0356.MOV", 92.8, 2.00, "side"],
+["IMG_0359.MOV", 6.9, 1.60, "detail"],
+["IMG_0361.MOV", 4.6, 1.60, "detail"],
+["IMG_0356.MOV", 130.2, 2.00, "back", 3340, {"top": 400}],
+["IMG_0365.MOV", 2.2, 1.80, "detail"],
+["IMG_0356.MOV", 242.0, 1.60, "side"],
+["IMG_0356.MOV", 294.6, 1.80, "front", 3540, {"top": 300}],
+["IMG_0359.MOV", 39.8, 1.66, "detail"],
+["IMG_0356.MOV", 299.8, 3.30, "front"]]}

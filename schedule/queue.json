@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 10,
-  "Seluar": 5
+  "Baju": 12,
+  "Seluar": 7
  },
  "cycle": {
   "Baju": 8,
@@ -5095,6 +5095,86 @@
    "note": "17.2 s VO played whole (music_start 60), video 17.8 s. New stretches except IMG_0712 20.4-21.3 (about 0.9 s overlap with jam_c1_6). Watermark off the watch on every cut.",
    "delivery": "pending",
    "send_first": true
+  },
+  {
+   "date": "2026-12-22",
+   "type": "Seluar",
+   "folder": "Jogger pants black",
+   "cycle": 12,
+   "style": "detail_first",
+   "output": "output/daily/seluar_jogger-pants-black_c12.mp4",
+   "caption": "Jogger hitam, main futsal terus lepak",
+   "plan": "schedule/plans/seluar_jogger-pants-black_c12/spec.json",
+   "labels": "Elastic drawstring waist / Slim straight cut / Two side pockets",
+   "scenes": "IMG_0246 28.0 detail, 55.2 detail; IMG_0238 78.4 front, 84.0 side, 213.6 front, 132.4 back, 182.0 front, 98.6 side, 200.5 back, 89.6 side, 121.8 front, 140.0 back; IMG_0239 55.4 phone into pocket",
+   "note": "25.9 s VO played whole (music_start 15), video 26.4 s. Wide cuts all within 30 px. Waist strip checked. No watermark on the 0246 55.2 close-up.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-22",
+   "type": "Baju",
+   "folder": "Zeke coffee",
+   "cycle": 9,
+   "style": "text_behind",
+   "output": "output/daily/baju_zeke-coffee_c9.mp4",
+   "caption": "T-shirt Zeke coffee, sejuk untuk cuaca panas",
+   "plan": "schedule/plans/baju_zeke-coffee_c9/spec.json",
+   "labels": "Ribbed crew neck / Embroidered Z logo / Soft cool fabric",
+   "scenes": "IMG_0316 22.2 front, 96.2 back, 52.4 side, 43.4 front, 140.0 side, 144.0 back, 26.6 front, 66.8 side, 119.0 front, 33.4 front; IMG_0315 67.0 collar, 38.2 logo, 55.2 fabric, 82.75 collar stretch",
+   "note": "24.5 s VO played whole (music_start 70), video 25.1 s. Built as classic, text_behind (ZEKE / COFFEE) on the opening 0-5.93 s only. First build had 0315 77.5 (second plain collar close-up): replaced by the collar stretch 82.75. Footage stops above the feet. No watermark on the four close-ups.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-22",
+   "type": "Seluar",
+   "folder": "OS Red Stripe",
+   "cycle": 11,
+   "style": "classic",
+   "output": "output/daily/seluar_os-red-stripe_c11.mp4",
+   "caption": "Seluar wide leg jalur tepi, santai jalan-jalan",
+   "plan": "schedule/plans/seluar_os-red-stripe_c11/spec.json",
+   "labels": "Wide leg cut / Side stripe panel / Embroidered logo",
+   "scenes": "IMG_0356 43.6 front, 124.2 side, 135.0 back, 99.8 front, 92.8 side, 130.2 back, 242.0 side, 294.6 front, 299.8 front; IMG_0359 6.9 stripe, 39.8 cuff; IMG_0361 4.6 embroidery; IMG_0365 2.2 hem",
+   "note": "24.8 s VO played whole (music_start 110), video 25.3 s. Wide cuts within 26 px. Watermark none on the embroidery and hem close-ups, pinned on the side cut 242.0.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-22",
+   "type": "Baju",
+   "folder": "Zeke windbreaker",
+   "cycle": 10,
+   "style": "flash_punch",
+   "output": "output/daily/baju_zeke-windbreaker_c10.mp4",
+   "caption": "Jaket Zeke kalis air, steady naik motor",
+   "plan": "schedule/plans/baju_zeke-windbreaker_c10/spec.json",
+   "labels": "Full zip front / Two-tone colour / Zip pockets",
+   "scenes": "IMG_0203-2 349.0 front, 387.8 side, 474.8 back, 439.8 side, 330.0 front, 460.6 back, 334.5 front hands to pockets, 379.6 side, 357.0 front, 472.8 back; IMG_0205 120.0 detail, 255.0 detail; IMG_0739 42.4 detail, 35.9 zip pocket",
+   "note": "23.6 s VO played whole (music_start 40), video 24.1 s. First build had 366.6 front (he looks down, nose at the top): replaced by 334.5. Wide cuts within 22 px. Footage stops above the feet. Watermark none on 0739 35.9 and 0205 255.0.",
+   "voiceover": true,
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-22",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 2,
+   "style": null,
+   "voiceover": true,
+   "output": "output/daily/jam_c2_1.mp4",
+   "caption": "Jam dial hitam, simple paling kemas",
+   "plan": "schedule/plans/jam_c2_1/plan.json",
+   "labels": "Black dial / Steel bracelet",
+   "scenes": "IMG_0702 3.1-7.4 push; IMG_0711 20.0-22.6 drift, 23.1-26.9 push; IMG_0709 6.6-9.8 drift; IMG_0702 17.5-19.2 push; IMG_0712 15.3-17.3 drift",
+   "note": "First video of Jam cycle 2 (cycle-1 stretches used up). 17.2 s VO played whole (music_start 90), video 17.6 s. 6 slow scenes. IMG_0702 6.0-7.4 overlaps jam_c1_5 by about 1.4 s. Watermark off the watch on every cut.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5184,7 +5264,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 4,
+  "next": 1,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5241,9 +5321,9 @@
   "from_2026_11_29": "Owner: 'cuba up video voice over shaja, create 5 sehari'. Every video gets a VO; only VO videos are sent to drafts (drafts kept: the API can't add the yellow basket)."
  },
  "jam": {
-  "cycle": 1,
-  "next_n": 9,
+  "cycle": 2,
+  "next_n": 2,
   "since": "2026-12-16",
-  "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3."
+  "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8)."
  }
 }
