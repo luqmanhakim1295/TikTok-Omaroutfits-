@@ -74,6 +74,16 @@ for k, (clip, start, length, view, *over) in enumerate(spec["cuts"]):
         if "cx" in o:
             cmd += ["--cx", str(o["cx"])]
         r = json.loads(subprocess.run(cmd, capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
+        if "dx" in o:
+            # shift the tracked shirt crop sideways (source px) when qc centre
+            # still reads off (e.g. crossed arms pull the shoulder estimate)
+            sys.path.insert(0, os.path.join(here, ".."))
+            import edit_video
+            W = edit_video.probe(os.path.join(raw, clip))[0]
+            cw = int(r["ch"] * 9 / 16) // 2 * 2
+            ex = open(xe).read().strip()
+            open(xe, "w").write(f"max(0,min({W - cw},({ex})+{int(o['dx'])}))\n")
+            r["dx"] = int(o["dx"])
         print(k, clip, start, view, r)
         top = r["top"]
         if style == "cinematic" and k == 0:
