@@ -3,11 +3,11 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 14,
-  "Seluar": 9
+  "Baju": 1,
+  "Seluar": 11
  },
  "cycle": {
-  "Baju": 8,
+  "Baju": 9,
   "Seluar": 10
  },
  "folders": {
@@ -5255,6 +5255,86 @@
    "note": "16.9 s VO played whole, video 17.5 s. 4 slow scenes; first pick 0714 0.9 / 0713 14.3 had the watch too small (floor dominating): replaced by 0712 2.6 and the wrist shot 0710 1.6. Watermark auto, off the watch.",
    "delivery": "tiktok-draft (sent 2026-12-24 04:30 MYT)",
    "zernio_post": "6b2c2f2cbe23d5ec89781252"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Seluar",
+   "folder": "Ironless premium slack black",
+   "cycle": 9,
+   "style": "text_behind",
+   "voiceover": true,
+   "output": "output/daily/seluar_ironless-premium-slack-black_c9.mp4",
+   "caption": "Slack Ironless hitam, steady masuk office cuti Krismas",
+   "plan": "schedule/plans/seluar_ironless-premium-slack-black_c9/spec.json",
+   "labels": "Straight cut / Mid waist / 4 pockets",
+   "scenes": "IMG_0703 49.6 front, 84.2 back, 74.5 side, 59.2 side, 89.4 back, 52.2 front, 42.0 front; IMG_0705 0.9 detail; IMG_0707 36.8 front; IMG_0704 51.5 detail, 82.7 detail, 57.6 detail",
+   "note": "28.0 s VO played whole (one segment), video 28.58 s, the batch's one Sam Wukong line. text_behind applied to the first two cuts only (fx_style memory on long renders), IRONLESS / PREMIUM SLACK. New: seated leg-cross IMG_0707 36.8 for \"duduk lama\" (torso centre +18) and the front-to-side turn 0703 52.2. Back 84.2 needed ch 1700 (crop at the frame edge, -44 -> -16). Detail cuts on these 1080p clips need ch 1920. Only one clean side profile (the other side has the light stand). Watermark none on the three 0704 close-ups (beige shirt read as skin).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Baju",
+   "folder": "Kurta atiq teal blue",
+   "cycle": 9,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/baju_kurta-atiq-teal-blue_c9.mp4",
+   "caption": "Kurta Atiq teal, selesa solat Jumaat sampai kenduri",
+   "plan": "schedule/plans/baju_kurta-atiq-teal-blue_c9/spec.json",
+   "labels": "Como crepe fabric / 3/4 sleeves / Side pocket",
+   "scenes": "IMG_0700 123.8 front, 165.2 side, 160.6 back, 45.6 front, 100.4 front, 22.6 side, 88.8 front, 176.8 side, 152.0 back, 193.4 front, 65.2 front; IMG_0701 19.6 detail, 43.2 detail",
+   "note": "25.8 s VO played whole, video 26.33 s. First order put the neck-button close-up under \"Ada poket\" and two button close-ups back to back: reordered so the side cut 176.8 (hand into the pocket) plays under \"poket\" and the right profile 22.6 (arm out) under \"lengan tiga suku\". Back 152.0 needed dx -32. Wide cuts within 24 px (22.6 reads +152 only because the arm is stretched out; torso centred). Footage stops above the feet. Watermark pinned (none on fabric and button close-ups).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Seluar",
+   "folder": "Jeans light blue",
+   "cycle": 8,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/seluar_jeans-light-blue_c8.mp4",
+   "caption": "Jeans light blue, steady jalan mall cuti sekolah",
+   "plan": "schedule/plans/seluar_jeans-light-blue_c8/spec.json",
+   "labels": "Straight cut denim / Elastic waist / Drawstring",
+   "scenes": "IMG_0723 129.8 front, 99.0 back, 76.4 side, 70.4 front, 113.6 side, 121.8 side; IMG_0724 61.6 detail, 18.6 detail, 36.9 detail; IMG_0727 8.14 detail; IMG_0728 28.6 front",
+   "note": "24.0 s VO played whole, video 24.65 s. Same vetted windows as c7, reordered to the VO. Wide cuts within 28 px. Pocket cut 0724 36.9 checked at 100 %: shirt stays over the waistband, no skin or underwear band. Watermark none on the back-waistband and drawstring-tie close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Baju",
+   "folder": "Advo polo green",
+   "cycle": 10,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/baju_advo-polo-green_c10.mp4",
+   "caption": "Polo Advo hijau, ringan untuk badminton tahun baru",
+   "plan": "schedule/plans/baju_advo-polo-green_c10/spec.json",
+   "labels": "Microfiber fabric / Quick dry / Polo collar",
+   "scenes": "IMG_0233 403.4 front, 388.6 side, 379.8 back, 227.6 front, 277.8 front, 307.0 side, 365.4 back, 293.8 front; IMG_0235 96.5 detail, 125.0 detail, 41.0 detail, 74.0 detail",
+   "note": "24.7 s VO played whole, video 25.32 s. Baju rotation wrapped to the first folder. Wide cuts within 28 px; collar close-up top 1600 (no beard). Watermark none on the collar, sleeve and hand-on-chest close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-25",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 2,
+   "style": null,
+   "voiceover": true,
+   "output": "output/daily/jam_c2_3.mp4",
+   "caption": "Jam dial hitam, simple tapi kemas",
+   "plan": "schedule/plans/jam_c2_3/plan.json",
+   "labels": "Black dial / Steel bracelet",
+   "scenes": "IMG_0702 9.0-14.52 drift; IMG_0715 8.8-12.3 push_soft; IMG_0711 13.0-16.6 drift; IMG_0715 14.0-17.0 drift",
+   "note": "15.1 s VO played whole, video 15.65 s. 4 slow scenes from unused stretches. First ending picks 0710 11.6 (watch too small on the wrist) and 0712 11.8 (quick flip of the watch) replaced by 0715 14.0 (slow turn showing the case side). Watermark auto, off the watch.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5344,7 +5424,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 5,
+  "next": 2,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5402,7 +5482,7 @@
  },
  "jam": {
   "cycle": 2,
-  "next_n": 3,
+  "next_n": 4,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8)."
  }
