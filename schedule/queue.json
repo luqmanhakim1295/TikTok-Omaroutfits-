@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 3,
-  "Seluar": 0
+  "Baju": 5,
+  "Seluar": 2
  },
  "cycle": {
   "Baju": 9,
@@ -5415,6 +5415,86 @@
    "note": "17.1 s VO played whole, video 17.67 s. 4 slow scenes from stretches no earlier Jam video used: 0712 19.0-24.78 drift, 0712 6.04-10.52 push_soft, 0713 0.0-2.2 drift, 0702 13.6-18.8 drift (wrist). The _b files in the Jam folder are the same takes as the originals (same lengths), so they add no new footage; Jam stretches are now nearly all used. First opener 0711 29.9 showed the light stand and was replaced. Watermark auto, off the watch.",
    "delivery": "tiktok-draft (sent 2026-12-26 04:46 MYT)",
    "zernio_post": "6b2ed61ec119d3fa21beeca1"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Seluar",
+   "folder": "Baggy corduroy pants",
+   "cycle": 12,
+   "style": "classic",
+   "voiceover": true,
+   "output": "output/daily/seluar_baggy-corduroy-pants_c12.mp4",
+   "caption": "Seluar corduroy baggy, selesa lepak musim hujan",
+   "plan": "schedule/plans/seluar_baggy-corduroy-pants_c12/spec.json",
+   "labels": "Soft corduroy / Wide leg / 4 pockets",
+   "scenes": "IMG_0276 231.8 front, 116.4 back, 111.2 side, 291.2 front, 252.5 side, 310.6 back, 226.0 front, 137.8 front; IMG_0279 32.8 detail, 62.4 detail, 50.0 detail, 27.15 detail, 54.5 detail, 14.0 detail",
+   "note": "27.7 s VO played whole, video 28.43 s, classic style. First take (30.8 s) was over the 30 s limit, so it was regenerated without the size line. Wide cuts within 26 px. All four angles: fronts 231.8/291.2/226.0, back 116.4/310.6, sides 111.2/252.5, plus a seated cross-leg close. Close-ups: fabric 32.8 and 62.4, elastic waist 50.0, phone into pocket 27.15 (phone outside to fully in), back pocket 54.5, hand in pocket 14.0. Waist strip clean (shirt hangs over the waistband). Watermark set to none on the close-ups where only shirt or trousers fill the frame.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Baju",
+   "folder": "F1 team",
+   "cycle": 9,
+   "style": "flash_punch",
+   "voiceover": true,
+   "output": "output/daily/baju_f1-team_c9.mp4",
+   "caption": "Jersi F1 team, ringan untuk tengok race",
+   "plan": "schedule/plans/baju_f1-team_c9/spec.json",
+   "labels": "All-over print / Light polyester / Runs small, size up",
+   "scenes": "IMG_0339 117.6 front, 169.0 back, 133.4 side, 79.2 front, 221.2 back, 240.8 side, 67.6 front, 109.6 front; IMG_0343 76.5 detail, 110.0 detail, 28.3 detail, 73.0 detail, 84.4 detail, 6.0 detail",
+   "note": "27.3 s VO played whole, video 28.02 s, flash_punch style. First take (30.1 s) was over the limit and was regenerated shorter. Wide cuts within 10 px. Close-up crops lowered so the beard is out of frame (76.5/110.0/6.0 top 1000, 73.0 top 1100, 84.4 top 900); top strip checked. Low Laplacian on the white close-ups (23-38) is smooth white fabric; the print text is sharp. Watermark set to none on the close-ups and on the back cut (hand on hem).",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Seluar",
+   "folder": "Cargo elgini",
+   "cycle": 11,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "output": "output/daily/seluar_cargo-elgini_c11.mp4",
+   "caption": "Cargo Elgini kalis air, sedia hiking",
+   "plan": "schedule/plans/seluar_cargo-elgini_c11/spec.json",
+   "labels": "Water-resistant softshell / Four-way stretch / Zipped cargo pockets",
+   "scenes": "IMG_0559 38.8 front, 24.4 side, 43.6 front; IMG_0557 216.2 side, 281.0 back, 164.0 front, 152.6 front, 299.6 back, 233.8 side; IMG_0560 186.0 detail, 103.35 detail, 61.0 detail, 30.4 detail",
+   "note": "28.2 s VO played whole, video 28.85 s, torn_glitch style. Wide cuts within 30 px after side 233.8 was re-centred (dx -34). Angles: fronts 38.8/164.0/152.6/43.6, sides 216.2 (his left), 24.4 and 233.8 (his right), backs 281.0/299.6. Close-ups: softshell at the waistband with the shirt fully down (186.0), stretch pull at the thigh (103.35), zipped cargo pocket (61.0), phone into the side pocket from outside to fully in (30.4). Waistband/shirt-lift windows 17.0, 42.0, 259.5 and 271.8 were avoided (boxer-band risk). Waist strip clean, no skin or boxer band. Watermark set to none on 186.0.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Baju",
+   "folder": "Sweat shirt v neck grey",
+   "cycle": 10,
+   "style": "cinematic",
+   "voiceover": true,
+   "output": "output/daily/baju_sweat-shirt-v-neck-grey_c10.mp4",
+   "caption": "Sweater V-neck herringbone, kemas pagi sejuk",
+   "plan": "schedule/plans/baju_sweat-shirt-v-neck-grey_c10/spec.json",
+   "labels": "V-neck / Long sleeves / Herringbone pattern",
+   "scenes": "IMG_0391-2 33.2 front, 59.8 side, 98.7 front, 20.2 front, 77.5 back; IMG_0382 106.6 back, 110.3 side, 45.5 front; IMG_0386 44.0 detail, 60.0 detail, 66.0 detail, 70.0 detail",
+   "note": "28.9 s VO played whole, video 29.58 s, cinematic style (tilt/drift only, no grade). First take (29.9 s) would have made the video over 30 s and was regenerated shorter. Wide cuts within 24 px after front 98.7 (dx 86) and side 110.3 (dx 76) were re-centred. Angles: fronts 33.2/98.7 crossed arms/20.2/45.5, back 106.6/77.5, sides 59.8 and 110.3. Close-ups with the top below the beard: V-neck 44.0, sleeve 60.0, hand on chest 66.0 and 70.0 (not adjacent). Watermark set to none on the close-ups where it would touch the knit.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 2,
+   "style": null,
+   "voiceover": true,
+   "output": "output/daily/jam_c2_5.mp4",
+   "caption": "Jam dial hitam untuk malam tahun baru",
+   "plan": "schedule/plans/jam_c2_5/plan.json",
+   "labels": "Black dial / Date window / Steel bracelet",
+   "scenes": "IMG_0714 0.8-8.5 push_soft; IMG_0709 0.0-4.2 drift; IMG_0713 16.8-20.2 drift; IMG_0710 11.0-15.2 push_soft",
+   "note": "18.9 s VO played whole (calm, Sam Wukong line used here, once in the batch), video 19.5 s, 4 slow scenes from stretches not used in Jam cycle 2: 0714 0.8-8.5 (hand-held dial, push_soft), 0709 0-4.2 (wrist, date window), 0713 16.8-20.2 (hand-held, bracelet), 0710 11.0-15.2 (wrist turn). 0713 later part dropped (watch moved in and out). Labels Black dial / Date window / Steel bracelet. Watermark on background, off the watch. Jam footage now mostly used; new footage would help.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5504,7 +5584,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 6,
+  "next": 3,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5562,7 +5642,7 @@
  },
  "jam": {
   "cycle": 2,
-  "next_n": 5,
+  "next_n": 6,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8)."
  }
