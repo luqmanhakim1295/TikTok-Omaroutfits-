@@ -133,7 +133,7 @@ Per video (Jam included, calm and premium):
 3. Plan the cuts on the Scribe word times so each line plays over the shot it
    describes (four angles still required); length follows the VO: review
    style about 20-30 s when the footage has enough clean scenes, shorter
-   otherwise, never over 30 s (CLAUDE.md "Review style"). Build with `tools/build_focus.py`, labels, watermark, then
+   otherwise, never over 30 s (CLAUDE.md "Review style"). Build with `tools/build_focus.py`, labels, `tools/raya_fx.py` (moon/raya element), watermark, then
    `tools/vo_mix.py` (one segment, music bed from an instrumental
    `eleven_music_v2_5` track; reuse a bed across a batch to save credits).
    The bed (`d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
@@ -189,8 +189,17 @@ so in the report if fewer than 4,000 are left.
    - Feature labels (CLAUDE.md): 2-3 short English labels with
      `python3 tools/feature_text.py in.mp4 out.mp4 labels.json`; save
      labels.json with the plan.
-   - Watermark last: `python3 tools/watermark.py render.mp4 final.mp4`
-     (small "omaroutfits", 50 % opacity, off the garment; CLAUDE.md).
+   - Moon / Raya element (owner, 2026-12-27, every video): after the labels,
+     `python3 tools/raya_fx.py lab.mp4 rf.mp4 --theme bulan|raya|both
+     --garment baju|seluar|jam --cuts <cut starts> --spec spec.json
+     --labels labels.json > rf.out` (keep the JSON line as rf.json and in the
+     plan folder). Rotate the theme across the batch (bulan, raya, both).
+     Check a frame of every cut: ornaments only in the top corners and on
+     background, never on the product's detail (waistband, collar, print,
+     watch). Record `raya` (theme) in the history entry.
+   - Watermark last: `python3 tools/watermark.py rf.mp4 final.mp4 --avoid rf.json`
+     (small "omaroutfits", 50 % opacity, off the garment and off the
+     ornaments; CLAUDE.md).
 4. Save as `output/daily/<type>_<folder-slug>_c<cycle>.mp4`, add a README
    line, commit, push. Delete the raw files to free disk.
 5. Send to TikTok drafts: confirm the raw GitHub URL

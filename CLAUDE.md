@@ -176,9 +176,26 @@ biasa" / "cam biasa" means: follow all of these.
   (owner, 2026-11-13: "lepasni edit jangan letak filter"), cinematic included:
   cinematic keeps only its slow tilt and drift.
 - **No audio**; the owner adds a trending sound in TikTok.
+- **Moon or Raya element on every video** (owner, 2026-12-27: "Start harini
+  semua content perlu ada elemen bulan atau raya, pilih salah satu atau
+  gabungkan kedua2nya"). After the labels, before the watermark:
+  `python3 tools/raya_fx.py lab.mp4 rf.mp4 --theme bulan|raya|both --garment
+  baju|seluar|jam --cuts <cut starts> --spec spec.json --labels labels.json`.
+  It draws (no outside artwork, no text, no colour grade) two small swags
+  hung from the top corners with swaying ketupat / crescent moons / stars,
+  leaving the middle of the frame clear, plus a glowing crescent moon in a
+  free background corner on cuts that have room (bulan, both). Close-ups get
+  the swags only where the top corners are background. Rotate the theme
+  across a batch; Jam videos suit `bulan`. Never let an ornament cover the
+  product's key detail (waistband, collar, print, pocket action, the watch):
+  check a frame of every cut and turn it off per cut with `--garland` /
+  `--moon` when it does. Then `tools/watermark.py ... --avoid rf.json`. Where
+  it fits naturally, the VO script or caption can carry the theme too (e.g.
+  getting a raya outfit early, a night out under the moon), never at the cost
+  of the product facts, and never inventing raya promotions or prices.
 - **Watermark on every video** (owner, 2026-11-04): a very small
   "omaroutfits" at 50 % opacity, outside the shirt/trousers, so it only shows
-  if you look for it. Last step after the render (and after any style effect):
+  if you look for it. Last step after the render (and after any style effect and the moon/raya element):
   `python3 tools/watermark.py in.mp4 out.mp4` (places it per cut on background
   or skin, never on the garment or its print, away from TikTok's buttons and
   caption). Check a zoomed frame of each cut that it isn't on the garment.

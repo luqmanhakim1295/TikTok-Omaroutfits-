@@ -17,6 +17,9 @@ Prints the spot per cut.
 --cuts: cut times (s) to use instead of detecting them, e.g. the inner times
 of build_focus's "cuts" line.
 
+--avoid: the JSON line tools/raya_fx.py printed; the automatic spot keeps off
+its ornaments (manual --spots are used as given).
+
 --spots: manual spot per cut (orientation "h"/"v", x, y in output px; null =
 automatic, "none" = no watermark on that cut, for a close-up that is all
 garment). Use it when the segmenter misreads the garment: beige/neutral
@@ -36,6 +39,7 @@ ap.add_argument("--text", default="omaroutfits")
 ap.add_argument("--size", type=int, default=24)
 ap.add_argument("--opacity", type=float, default=0.5)
 ap.add_argument("--spots", help="JSON list, one [o, x, y] or null per cut")
+ap.add_argument("--avoid", help="tools/raya_fx.py JSON result: keep the watermark off its ornaments")
 ap.add_argument("--cuts", type=float, nargs="+", help="cut times in s (build_focus prints them); "
                 "use for fast_beat and effect-heavy styles where frame differences miss cuts")
 a = ap.parse_args()
@@ -132,6 +136,13 @@ for col, rgb in (("white", (255, 255, 255)), ("black", (0, 0, 0))):
     for o, im in (("h", img), ("v", img.rotate(90, expand=True))):
         p = os.path.join(tmp, f"{o}_{col}.png"); im.save(p); pngs[(o, col)] = (p, im.size)
 
+orn = []                                    # (t0, t1, x, y, w, h) of raya_fx ornaments
+if a.avoid:
+    for it in json.load(open(a.avoid)):
+        if it.get("garland"):
+            orn += [(it["t"][0], it["t"][1], 0, 0, 280, 245), (it["t"][0], it["t"][1], W - 280, 0, 280, 245)]
+        if it.get("moon"):
+            orn.append((it["t"][0], it["t"][1], it["moon"][0], it["moon"][1], 250, 270))
 placed = []
 for k in range(len(bounds) - 1):
     f0, f1 = bounds[k], bounds[k + 1]
@@ -141,7 +152,10 @@ for k in range(len(bounds) - 1):
         x0, y0 = max(x0, 0), max(y0, 0)
         p = float(person[f0:f1, y0:y1, x0:x1].mean())
         c = float(clothes[f0:f1, y0:y1, x0:x1].mean())
-        score = 3 * p + 8 * c + (0.01 if o == "v" else 0) + (0.02 if 300 <= x <= 600 else 0)   # any body part (the garment segment can miss a dark jacket) and the garment both count
+        score = 3 * p + 8 * c + (0.01 if o == "v" else 0) + (0.02 if 300 <= x <= 600 else 0)
+        ct0, ct1 = f0 / fps, f1 / fps
+        score += sum(10 for ot0, ot1, ox, oy, ow, oh in orn if ot0 < ct1 and ot1 > ct0
+                     and x < ox + ow and ox < x + bw and y < oy + oh and oy < y + bh)   # any body part (the garment segment can miss a dark jacket) and the garment both count
         if best is None or score < best[0]:
             best = (score, o, x, y, p, c, float(F[f0:f1, y0:y1, x0:x1].mean()))
     _, o, x, y, p, c, lum = best
