@@ -127,7 +127,9 @@ Per video (Jam included, calm and premium):
    next products' yellow-basket pages.
 2. Write the script first, chatting not selling (address the viewer as
    korang / guys / abang-abang, like a friend sharing a tip; casual Malaysian speech, relaxed with feeling,
-   daily-life situation, no pauses, CTA "tekan beg kuning", no price numbers),
+   daily-life situation, no pauses, CTA "tekan beg kuning", no price numbers,
+   one short line that this is a real review he wears himself, not an AI
+   video, so buy after watching real reviews; owner 2026-12-27, CLAUDE.md),
    generate it on ElevenLabs (voice "omaroutfits ZA", eleven_v4, 2 takes),
    pick the take with no gap > 0.35 s and a Scribe transcript that matches.
 3. Plan the cuts on the Scribe word times so each line plays over the shot it

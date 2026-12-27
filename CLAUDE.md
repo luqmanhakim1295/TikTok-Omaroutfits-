@@ -257,6 +257,18 @@ the 15 s limit for that video:
   CTA at the end to the yellow basket ("tekan beg kuning"). No price numbers
   (flash-sale prices change; owner chose no number). Facts only from the
   listing and the footage.
+- **"Real review, not AI" line in every script** (owner, 2026-12-27:
+  "Selitkan tentang beli baju tengok review video real, jangan video ai").
+  Slip one short, natural line into every VO, usually just before the CTA or
+  right after the hook: when you buy clothes, watch a real review video like
+  this one (he is really wearing it, real footage), not an AI video. Keep it
+  chatty, not preachy, and vary the wording across the batch, e.g. "Jujur
+  cakap, nak beli baju ni tengok la review real macam ni, aku pakai sendiri,
+  bukan video AI.", "Tips sikit guys, sebelum beli tengok video orang pakai
+  betul-betul, jangan percaya video AI je.", "Ni aku pakai sendiri tau, bukan
+  AI, so korang nampak fitting dia macam mana." For Jam: the watch is held and
+  worn on camera ("aku pegang sendiri, video real, bukan AI"). It adds
+  about 3 s, so trim elsewhere to stay under 30 s.
 - **Play the VO take whole, never cut pauses out of it** (owner, 2026-12-20:
   "kenapa voice putus2? ... dia macam sebut tak habis"). Mix it as one
   segment `[[0, vo_length, 0.1, 1.0]]` and cut the video to the raw word
