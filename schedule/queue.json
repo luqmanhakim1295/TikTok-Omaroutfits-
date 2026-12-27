@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 5,
-  "Seluar": 2
+  "Baju": 7,
+  "Seluar": 4
  },
  "cycle": {
   "Baju": 9,
@@ -5525,6 +5525,96 @@
     "made": "2026-12-27",
     "note": "Same cut and VO with the moon/raya element added (owner 2026-12-27). Not sent as a draft: the plain version above is the draft; the owner decides whether to replace it."
    }
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Seluar",
+   "folder": "Cargo grey",
+   "cycle": 12,
+   "style": "fast_beat",
+   "voiceover": true,
+   "raya": "raya",
+   "real_review_line": "Tips sikit guys, sebelum beli tengok video orang pakai betul-betul, jangan percaya video AI.",
+   "output": "output/daily/seluar_cargo-grey_c12.mp4",
+   "caption": "Cargo grey enam poket, jalan-jalan cuti sekolah",
+   "plan": "schedule/plans/seluar_cargo-grey_c12/spec.json",
+   "labels": "6 pockets / Snap cargo pocket / 100% cotton",
+   "scenes": "IMG_0370 99.6 front, 204.4 side, 174.4 back, 89.6 front, 140.8 back, 211.8 front, 125.0 side, 179.6 front; IMG_0368 15.45 detail, 17.8 detail; IMG_0369 27.0 detail",
+   "note": "25.4 s VO played whole (music_start 14), video 26.0 s, fast_beat (snap push). Raya theme: ketupat garland on wide cuts, off on the three close-ups. Side 126.2 replaced by 125.0 (turn to profile): 126.2 ended with him lifting the shirt at the back (bare skin above the belt at 128.5 s). Wide cuts within 14 px. Waist strip checked at 5 fps: no skin. Angles: fronts 99.6/89.6/211.8/179.6, sides 204.4 and 125.0, backs 174.4/140.8.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Baju",
+   "folder": "textured",
+   "cycle": 10,
+   "style": "detail_first",
+   "voiceover": true,
+   "raya": "both",
+   "real_review_line": "Ni aku pakai sendiri tau, bukan AI, so korang nampak fitting dia.",
+   "output": "output/daily/baju_textured_c10.mp4",
+   "caption": "Kemeja bubble Yooka, baju raya awal tanpa gosok",
+   "plan": "schedule/plans/baju_textured_c10/spec.json",
+   "labels": "Bubble texture / Collar and button front / Long sleeves",
+   "scenes": "IMG_0255 14.6 detail, 30.0 detail; IMG_0253 162.6 front, 194.0 back, 134.0 side, 153.6 front, 149.2 side, 110.0 front, 167.6 front; IMG_0256 64.5 detail, 51.6 detail, 160.0 detail",
+   "note": "25.2 s VO played whole (music_start 40), video 26.1 s, detail_first (texture opener). Both theme: garland with ketupat and crescents on wide cuts, glowing moon on side 134.0; garland and moon off the texture close-ups. Sam Wukong line used here (once in the batch). Wide cuts within 28 px. Close-ups below the beard. Watermark none on the four all-fabric close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Seluar",
+   "folder": "Elgini grey",
+   "cycle": 12,
+   "style": "text_behind",
+   "voiceover": true,
+   "raya": "bulan",
+   "real_review_line": "Jujur cakap, nak beli seluar tengok la review real macam ni, aku pakai sendiri, bukan video AI.",
+   "output": "output/daily/seluar_elgini-grey_c12.mp4",
+   "caption": "Seluar Elgini grey, azam jogging tahun baru",
+   "plan": "schedule/plans/seluar_elgini-grey_c12/spec.json",
+   "labels": "Relaxed fit / Drawstring waist / Side pockets",
+   "scenes": "IMG_0347 284.2 front, 253.4 side, 246.8 back, 232.2 front, 290.0 side, 262.4 front, 241.6 back, 272.6 front, 307.6 back, 279.0 front; IMG_0350 70.0 detail; IMG_0352 26.7 detail",
+   "note": "24.8 s VO played whole (music_start 66), video 25.6 s. text_behind: built as classic, big word RELAXED over the opening cut (fx_style), garland off on that cut. Bulan theme: crescent garland, glowing moon on side 253.4. 43.0 close-up dropped (he only stands still, and it looked like the drawstring close-up after it); side 290.0 and front 262.4 (hand into pocket) instead. Wide cuts within 30 px. Waist strip checked: no skin. Watermark none on the two close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Baju",
+   "folder": "VPG",
+   "cycle": 10,
+   "style": "classic",
+   "voiceover": true,
+   "raya": "raya",
+   "real_review_line": "Satu je pesan aku, beli baju tengok video real orang pakai, jangan tertipu dengan video AI.",
+   "output": "output/daily/baju_vpg_c10.mp4",
+   "caption": "Polo VPG tekstur bunga, kemas untuk dinner family",
+   "plan": "schedule/plans/baju_vpg_c10/spec.json",
+   "labels": "3D textured knit / V collar, no buttons / Regular fit",
+   "scenes": "IMG_0383 116.4 front, 93.4 back, 125.2 side, 68.8 side, 104.6 back, 57.8 front, 64.8 front; IMG_0384 73.0 detail, 59.7 detail, 28.0 detail, 44.6 detail",
+   "note": "25.8 s VO played whole (music_start 92), video 26.55 s. Raya theme: ketupat garland on wide cuts, off on the knit close-ups. 57.8 front lengthened to 2.8 s and re-centred (dx 50, +22). 44.6 close-up cut to 1.7 s (a hand blurs across the end). Backs 93.4/104.6 checked at 5 fps: he only pulls the hem down, no skin. Watermark none on the four knit close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 2,
+   "style": null,
+   "voiceover": true,
+   "raya": "bulan",
+   "real_review_line": "Aku pegang sendiri ni, video real, bukan AI.",
+   "output": "output/daily/jam_c2_6.mp4",
+   "caption": "Jam dial hitam, azam tahun baru on time",
+   "plan": "schedule/plans/jam_c2_6/plan.json",
+   "labels": "Black dial / Date window / Steel bracelet",
+   "scenes": "IMG_0711 0.0-6.8 push_soft; IMG_0709 4.2-6.6 drift; IMG_0711 16.45-20.0 push_soft; IMG_0713 3.55-12.4 drift",
+   "note": "21.0 s VO played whole (music_start 118), video 21.6 s, 4 slow scenes from stretches not used in Jam cycle 2: 0711 0.0-6.8 (light sweeping over the dial in his palm, push_soft), 0709 4.2-6.6 (wrist, date window), 0711 16.45-20.0 (palm, push_soft), 0713 3.55-12.4 (palm, light over the dial). First pick 0710 7.6 (bracelet on the wrist) was soft (Laplacian 20) and the watch small: replaced. 0711 30-38 avoided (light stand in frame). Bulan theme: crescent garland and glowing moon in the free corner, off the watch. Jam footage nearly all used now; new footage would help.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5614,7 +5704,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 3,
+  "next": 0,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5672,7 +5762,7 @@
  },
  "jam": {
   "cycle": 2,
-  "next_n": 6,
+  "next_n": 7,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8)."
  }
