@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 7,
-  "Seluar": 4
+  "Baju": 9,
+  "Seluar": 6
  },
  "cycle": {
   "Baju": 9,
@@ -5615,6 +5615,96 @@
    "note": "21.0 s VO played whole (music_start 118), video 21.6 s, 4 slow scenes from stretches not used in Jam cycle 2: 0711 0.0-6.8 (light sweeping over the dial in his palm, push_soft), 0709 4.2-6.6 (wrist, date window), 0711 16.45-20.0 (palm, push_soft), 0713 3.55-12.4 (palm, light over the dial). First pick 0710 7.6 (bracelet on the wrist) was soft (Laplacian 20) and the watch small: replaced. 0711 30-38 avoided (light stand in frame). Bulan theme: crescent garland and glowing moon in the free corner, off the watch. Jam footage nearly all used now; new footage would help.",
    "delivery": "tiktok-draft (sent 2026-12-28 05:04 MYT)",
    "zernio_post": "6b317d4bbb1a5cdc9dcfe6c0"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "Seluar",
+   "folder": "Elgini relaxed pants",
+   "cycle": 12,
+   "style": "flash_punch",
+   "voiceover": true,
+   "raya": "raya",
+   "real_review_line": "Serius, aku pakai sendiri ni, bukan video AI, so korang nampak jatuh kain dia macam mana.",
+   "output": "output/daily/seluar_elgini-relaxed-pants_c12.mp4",
+   "caption": "Elgini relaxed, lepak bunga api malam tahun baru",
+   "plan": "schedule/plans/seluar_elgini-relaxed-pants_c12/spec.json",
+   "labels": "Soft tricot fabric / Drawstring waist / Side pockets",
+   "scenes": "IMG_0397 26.8 front, 42.4 side, 57.0 side, 33.2 front, 86.2 back, 88.8 side, 114.8 front; IMG_0398 120.2 back, 112.0 front, 108.6 front, 68.0 side, 88.8 front; IMG_0400 5.0 detail, 41.6 detail",
+   "note": "28.3 s VO played whole, video 29.0 s, flash_punch. Raya theme: ketupat garland on wide cuts, off on the two close-ups (0400 5.0 fabric, 0400 41.6 hand into side pocket). Wide cuts within 30 px. Waist strip checked: no skin or boxer band. Watermark none on the two close-ups. Angles: fronts 0397 26.8/33.2/114.8, 0398 112.0/108.6/88.8; sides 0397 42.4/57.0/88.8, 0398 68.0; backs 0398 120.2, 0397 86.2.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-29",
+   "type": "Baju",
+   "folder": "Yooka black plain long sleeves",
+   "cycle": 10,
+   "style": "torn_glitch",
+   "voiceover": true,
+   "raya": "bulan",
+   "real_review_line": "Ni review real tau, aku pakai sendiri, bukan AI.",
+   "output": "output/daily/baju_yooka-black-plain-long-sleeves_c10.mp4",
+   "caption": "Kemeja hitam Yooka, dinner syarikat bawah bulan",
+   "plan": "schedule/plans/baju_yooka-black-plain-long-sleeves_c10/spec.json",
+   "labels": "Slim fit / Classic collar / Full button front",
+   "scenes": "IMG_0266 200.6 front, 99.6 side, 145.6 back, 79.2 front, 188.0 front, 165.2 front, 137.2 side, 265.6 front, 55.6 front; IMG_0267 124.9 detail, 208.0 detail, 120.0 detail, 185.8 detail",
+   "note": "26.9 s VO played whole, video 27.55 s, torn_glitch. Sam Wukong line used here (once in the batch). Bulan theme: crescent garland on wide cuts, off on the close-ups. Wide cuts within 30 px (several fronts clamped on 1080 px width but measured ok). Tops at the mouth line, close-ups below the beard. Waist strip checked: shirt stays down. Watermark none on the placket, hand-on-chest and sleeve close-ups.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-29",
+   "type": "Seluar",
+   "folder": "Jogger pants black",
+   "cycle": 13,
+   "style": "cinematic",
+   "voiceover": true,
+   "raya": "both",
+   "real_review_line": "Tips aku, tengok review real macam ni dulu, jangan percaya video AI.",
+   "output": "output/daily/seluar_jogger-pants-black_c13.mp4",
+   "caption": "Jogger hitam, main bola petang cuti sekolah",
+   "plan": "schedule/plans/seluar_jogger-pants-black_c13/spec.json",
+   "labels": "Elastic drawstring waist / Slim straight cut / Two side pockets",
+   "scenes": "IMG_0238 78.4 front, 84.0 side, 132.4 back, 213.6 front, 182.0 front, 98.6 side, 200.5 back, 89.6 side, 121.8 front, 140.0 back; IMG_0246 28.0 detail, 55.2 detail; IMG_0239 55.4 detail",
+   "note": "27.0 s VO played whole, video 27.67 s, cinematic (tilt and drift only, no grade). Both theme: garland with ketupat and crescents, glowing moon on cuts 1, 4 and 10; garland off the phone-into-pocket close-up. Wide cuts within 11 px. Phone into pocket shows the whole move; waist strip checked: no skin. Size-up advice from the listing in the script.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-29",
+   "type": "Baju",
+   "folder": "Yooka corduroy blue",
+   "cycle": 10,
+   "style": "fast_beat",
+   "voiceover": true,
+   "raya": "raya",
+   "real_review_line": "Sebelum beli, tengok la video orang pakai betul-betul macam ni, bukan video AI.",
+   "output": "output/daily/baju_yooka-corduroy-blue_c10.mp4",
+   "caption": "Corduroy biru Yooka, siap awal untuk raya",
+   "plan": "schedule/plans/baju_yooka-corduroy-blue_c10/spec.json",
+   "labels": "Fine corduroy texture / Chest pocket / Roll-up sleeves",
+   "scenes": "IMG_0302 50.0 front, 65.0 side, 151.2 back, 121.0 front, 29.8 front, 135.2 back, 17.8 front, 140.5 side, 171.8 front; IMG_0303 90.0 detail, 86.5 detail; IMG_0301 60.2 side; IMG_0304 73.0 detail, 87.0 detail",
+   "note": "25.9 s VO played whole, video 26.6 s, fast_beat. First build dropped: 0304 124.4 and 130.0 close-ups were static and soft (Laplacian 56/27), replaced by 0303 86.5 pocket and 0304 87.0 placket; 0302 140.5 side added. Raya theme: ketupat garland on wide cuts, off on the close-ups. Wide cuts within 18 px. Watermark none on the three all-corduroy close-ups, cuts 10 and 13 pinned lower on background.",
+   "delivery": "pending",
+   "send_first": true
+  },
+  {
+   "date": "2026-12-29",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 3,
+   "style": null,
+   "voiceover": true,
+   "raya": "bulan",
+   "real_review_line": "Ni aku pegang sendiri, video real tau, bukan AI.",
+   "output": "output/daily/jam_c3_1.mp4",
+   "caption": "Jam dial hitam, lepak malam bulan terang",
+   "plan": "schedule/plans/jam_c3_1/plan.json",
+   "labels": "Black dial / Date window / Steel bracelet",
+   "scenes": "IMG_0702 9.0-12.7 drift; IMG_0715 4.5-9.4 drift; IMG_0712 10.6-15.3 drift; IMG_0713 13.0-17.0 push_soft; IMG_0711 13.0-16.7 push_soft",
+   "note": "20.4 s VO played whole, video 21.0 s, 5 slow scenes. Jam cycle 3 started (cycle 2 stretches all used): 0702 9.0-12.7 wrist (drift), 0715 4.5-9.4 dial close (drift), 0712 10.6-15.3 bracelet turn (drift), 0713 13.0-17.0 palm (push_soft), 0711 13.0-16.7 palm (push_soft). Bulan theme: crescent garland and glowing moon in the free corner, off the watch. Brand name on the dial not used in labels or script. Watermark off the watch (none on the dial close-up). New Jam footage would help.",
+   "delivery": "pending",
+   "send_first": true
   }
  ],
  "discontinued": [
@@ -5704,7 +5794,7 @@
    "text_behind",
    "classic"
   ],
-  "next": 0,
+  "next": 4,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   }
@@ -5761,9 +5851,9 @@
   "from_2026_11_29": "Owner: 'cuba up video voice over shaja, create 5 sehari'. Every video gets a VO; only VO videos are sent to drafts (drafts kept: the API can't add the yellow basket)."
  },
  "jam": {
-  "cycle": 2,
-  "next_n": 7,
+  "cycle": 3,
+  "next_n": 2,
   "since": "2026-12-16",
-  "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8)."
+  "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8). Cycle 3 from 2026-12-29 (cycle 2 ran jam_c2_1..6; all good stretches used, new windows from 0702/0711/0712/0713/0715)."
  }
 }
