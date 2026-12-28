@@ -172,6 +172,12 @@ biasa" / "cam biasa" means: follow all of these.
   before the watermark. Keep them off the product's key detail: trousers in
   the shirt area at the top (y ~0.12), shirts in the trouser area (y ~0.70)
   or beside the detail on close-ups. Never invent fabric, sizes or prices.
+  **Label look** (owner, 2026-12-29: "kena tukar text, bagi nampak aesthetic"):
+  no more white-bold-on-dark pill. Default `--style editorial` (white Playfair
+  Display italic, short hairline under it, soft shadow, eased slide-up and
+  fade); `minimal` (spaced capitals between thin rules) and `glass` (frosted
+  pill) are the alternatives. Fonts are in `tools/fonts` (SIL OFL). Check a
+  frame of each label that it reads on light garments too.
   No other text outside text_behind. **No colour filter or grade on any video**
   (owner, 2026-11-13: "lepasni edit jangan letak filter"), cinematic included:
   cinematic keeps only its slow tilt and drift.

@@ -189,7 +189,8 @@ so in the report if fewer than 4,000 are left.
      eyes), Laplacian per cut, and no belly/boxer frames. Fix anything before
      going on.
    - Feature labels (CLAUDE.md): 2-3 short English labels with
-     `python3 tools/feature_text.py in.mp4 out.mp4 labels.json`; save
+     `python3 tools/feature_text.py in.mp4 out.mp4 labels.json` (default
+     style `editorial`, owner 2026-12-29: aesthetic labels); save
      labels.json with the plan.
    - Moon / Raya element (owner, 2026-12-27, every video): after the labels,
      `python3 tools/raya_fx.py lab.mp4 rf.mp4 --theme bulan|raya|both
