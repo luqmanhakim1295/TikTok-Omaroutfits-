@@ -13,6 +13,9 @@ Styles (owner, 2026-12-29: "kena tukar text, bagi nampak aesthetic"):
   glass                frosted-glass pill (blurred video behind it, thin
                        white outline), Montserrat semibold
   pill                 the old white-bold-on-dark-pill look
+  boutique             upright Cormorant Garamond like boutique shop videos:
+                       "Name|Colour" text gives a two-line title card,
+                       other labels read "- Feature"
 A label entry can override the style with "style".
 
 labels.json: [{"start": 2.0, "end": 3.5, "text": "Elastic waist", "y": 0.12}, ...]
@@ -29,6 +32,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
 SERIF = os.path.join(FD, "PlayfairDisplay-Italic.ttf")
 SANS = os.path.join(FD, "Montserrat.ttf")
+GARAMOND = os.path.join(FD, "CormorantGaramond.ttf")
 INTER = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 FADE, SLIDE, RISE = 0.25, 0.45, 16      # fade s, slide-in s, slide px
 PAD = 40                                 # room around text for the shadow
@@ -124,7 +128,30 @@ def pill(text):
     return img, None
 
 
-STYLES = {"editorial": editorial, "minimal": minimal, "glass": glass, "pill": pill}
+def boutique(text):
+    """Upright Cormorant Garamond, no box. "Title|Sub" gives a two-line title
+    card (bold name, lighter colour line under it); plain text gives a
+    small "- Feature" line."""
+    if "|" in text:
+        t1, t2 = [x.strip() for x in text.split("|", 1)]
+        f1, f2 = font(GARAMOND, 84, 700), font(GARAMOND, 62, 500)
+        b1, b2 = f1.getbbox(t1), f2.getbbox(t2)
+        w = int(max(f1.getlength(t1), f2.getlength(t2)))
+        h1, h2, gap = b1[3] - b1[1], b2[3] - b2[1], 22
+        img = Image.new("RGBA", (w + 2 * PAD, h1 + gap + h2 + 2 * PAD), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        d.text(((img.width - f1.getlength(t1)) / 2, PAD - b1[1]), t1, font=f1, fill=(255, 255, 255, 255))
+        d.text(((img.width - f2.getlength(t2)) / 2, PAD + h1 + gap - b2[1]), t2, font=f2, fill=(255, 255, 255, 245))
+        return with_shadow(img, 10, 150), None
+    t = "- " + text
+    f = font(GARAMOND, 54, 700)
+    bb = f.getbbox(t)
+    img = Image.new("RGBA", (int(f.getlength(t)) + 2 * PAD, bb[3] - bb[1] + 2 * PAD), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((PAD, PAD - bb[1]), t, font=f, fill=(255, 255, 255, 255))
+    return with_shadow(img, 9, 150), None
+
+
+STYLES = {"editorial": editorial, "minimal": minimal, "glass": glass, "pill": pill, "boutique": boutique}
 
 
 def main():
