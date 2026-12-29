@@ -238,6 +238,17 @@ reply in Malay with a short table: video, folder, length, suggested caption
 comment on, everything else (Duet, Stitch, branded/commercial content
 label, AI label) off. Mention anything skipped.
 
+## Song reviews (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
+
+From the 2026-12-30 evening run every video (4 clothing + 1 Jam) is a song
+review, made as in CLAUDE.md "Song review (lagu)": lyrics -> one music take
+(next genre from `queue.json` `song`) -> Scribe word times -> cut plan on the
+lines and beats -> build -> QC -> labels -> raya_fx -> watermark ->
+`tools/music_mix.py --delay`. Record `genre`, `song` (generation id) and
+`lyrics` in the history entry and `vo.json`; move `song.next` / `jam_next` on.
+`tools/beatsync.py beats` gives the song's beat grid; `music_mix.py` is now a
+daily tool.
+
 ## Test tools, not in the daily run (owner, 2026-12-29: "aku test je")
 
 `tools/beatsync.py` (puts cut boundaries on the music bed's beat, sets

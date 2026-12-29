@@ -5947,5 +5947,32 @@
   "next_n": 3,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8). Cycle 3 from 2026-12-29 (cycle 2 ran jam_c2_1..6; all good stretches used, new windows from 0702/0711/0712/0713/0715)."
+ },
+ "song": {
+  "since": "2026-12-30",
+  "owner": "Lepasni buat guna lagu pulak, pelbagaikan genre lagu",
+  "model": "eleven_music_v2_5",
+  "sample": "output/test/lagu_review_yooka-black-long-sleeves_boutique.mp4 (acoustic pop, 92 bpm, 2026-12-29)",
+  "genres": [
+   "Malay R&B, smooth and groovy",
+   "dangdut with tabla and flute, playful",
+   "Malaysian 90s rock ballad with electric guitar",
+   "Malay hip-hop with a laid-back boom-bap beat and a sung hook",
+   "funky city pop with slap bass and bright keys",
+   "irama raya festive pop with kompang and accordion",
+   "reggae, easy offbeat guitar",
+   "upbeat dance-pop with synths",
+   "keroncong with ukulele and strings, light and nostalgic",
+   "acoustic pop with guitar and soft piano"
+  ],
+  "next": 0,
+  "jam_genres": [
+   "smooth jazz with soft saxophone and brushed drums",
+   "bossa nova with nylon guitar",
+   "lo-fi R&B, warm keys, slow beat",
+   "soft piano ballad with strings",
+   "cinematic ambient pop, slow and elegant"
+  ],
+  "jam_next": 0
  }
 }

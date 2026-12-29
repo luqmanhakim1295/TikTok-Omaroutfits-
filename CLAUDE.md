@@ -216,7 +216,52 @@ biasa" / "cam biasa" means: follow all of these.
   going into a pocket, hand in pocket, back view, fabric texture, logos /
   patches, wide-leg vs jogger via hem cord, rolled-up sleeves.
 
+## Song review (lagu) (owner, 2026-12-30)
+
+**From the 2026-12-30 evening run: every daily video is a song review instead
+of a spoken voice-over** (owner: "Lepasni buat guna lagu pulak, pelbagaikan
+genre lagu", after the sample `output/test/lagu_review_yooka-black-long-sleeves_boutique.mp4`).
+All 5 videos, Jam included. The voice-over rules below still hold for the
+words (chatting not selling, slang, one real-review-not-AI line, facts only
+from the listing and the footage, no prices, soft yellow-basket CTA, "Sam
+Wukong belanja ke?" at most once per batch); only the delivery changes:
+- **Vary the genre** across the batch and from day to day: take the next
+  genres from `queue.json` `song.genres` (clothing) and `song.jam_genres`
+  (Jam: calm, premium ones), moving `song.next` / `song.jam_next` on. Never
+  the same genre twice in one batch. Describe the genre in the music prompt
+  in plain words (instruments, tempo, mood); never name or imitate a real
+  artist or song.
+- Lyrics in Bahasa Melayu (English garment words as people say them), 6-8
+  short lines: `[Verse]` the daily-life hook and what it is, `[Chorus]` the
+  features, the real-review line and "tekan beg kuning". Spell names the way
+  they must be sung (the sample sang "beg kuning" as "B kuning": write "beg
+  yang kuning" or "beg warna kuning"); product facts only from the listing.
+- ElevenLabs `creative_generate_in_flow`, `node_type` music, model
+  `eleven_music_v2_5`, `generations_count` 1, `model_parameters`
+  {`duration_seconds` 40-55, `lyrics_type` "custom", `lyrics`}, the prompt
+  asking for a male vocal singing clearly in Bahasa Melayu, the vocal starting
+  within the first two seconds and a short outro after the last line (a 30 s
+  request came back with an 11 s intro and stopped mid-chorus). Never repeat
+  the call to retry. About 7.5 credits per second of song.
+- Word times: Scribe (`creative_transcribe_audio`, `eleven_scribe_v1`) on the
+  song, about 5.5 credits per second. Cut so each feature line sits over its
+  own shot; get the beat grid with `python3 tools/beatsync.py beats song.mp3`
+  and put the cuts on beats near the line starts.
+- Length follows the song: about 30-45 s (the sample was 44 s). Never pad with
+  repeated or still shots; when the footage is thin, write fewer lines. Every
+  other rule (four angles, one movement, centred, sharp, no belly) still holds.
+- Mix with `tools/music_mix.py video.mp4 song.mp3 out.mp4 --start <song start>
+  --delay <lag>` (the song is the whole soundtrack: no voice-over, no music
+  bed). Measure the real cut times with scene detection first and set
+  `--delay` to the render lag (sample: 0.09 s) so the cuts land on the lines.
+- Credits: about 700 a video (song + Scribe), about 3,500 a batch. Below 4,000
+  make fewer videos and tell the owner.
+- The report says the genre of each video and quotes its real-review line.
+
 ## Voice-over (ElevenLabs) (owner, 2026-11-16)
+
+**Replaced in the daily run by the song review above from 2026-12-30.**
+The rules here still apply to the words of the lyrics.
 
 **From 2026-11-29: every daily video has a voice-over, 5 VO videos a day,
 and only VO videos are sent** (owner: "cuba up video voice over shaja,
