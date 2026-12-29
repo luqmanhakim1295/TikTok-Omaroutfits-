@@ -181,17 +181,7 @@ biasa" / "cam biasa" means: follow all of these.
   No other text outside text_behind. **No colour filter or grade on any video**
   (owner, 2026-11-13: "lepasni edit jangan letak filter"), cinematic included:
   cinematic keeps only its slow tilt and drift.
-- **Music only, no voice-over** (owner, 2026-12-29: "Cuba jangan letak vo. Just letak
-  music dan video tu bagi beats dia sama dgn music"). Every video, Jam included, has
-  the music bed `assets/music/bed_chillpop_100bpm.mp3` (100 bpm, 1 beat = 0.6 s)
-  and every cut lands on its beat: plan cuts in whole beats (wide 3 beats = 1.8 s,
-  detail 2 beats = 1.2 s, hook cuts 1-2 beats, 3-4 beat end hold; Jam scenes 4-8
-  beats), run `tools/beatsync.py sync spec.json <bed> <total> spec_b.json --labels
-  labels.json --cuts cuts.txt --from <offset> --max-len 15`, build from spec_b.json,
-  then after the watermark `tools/music_mix.py wm.mp4 <bed> final.mp4 --start
-  <music_start>`. 15 s or less again (rule 4). No ElevenLabs VO until the owner asks
-  for it again; the section "Voice-over" below is on hold. Tell the owner not to add
-  another TikTok sound (or keep it at 0-5 %).
+- **No audio**; the owner adds a trending sound in TikTok.
 - **Moon or Raya element on every video** (owner, 2026-12-27: "Start harini
   semua content perlu ada elemen bulan atau raya, pilih salah satu atau
   gabungkan kedua2nya"). After the labels, before the watermark:
@@ -227,9 +217,6 @@ biasa" / "cam biasa" means: follow all of these.
   patches, wide-leg vs jogger via hem cord, rolled-up sleeves.
 
 ## Voice-over (ElevenLabs) (owner, 2026-11-16)
-
-**ON HOLD since 2026-12-29** (owner: "Cuba jangan letak vo"): videos are music
-only, beat-synced (Default recipe). Keep these rules for when VO comes back.
 
 **From 2026-11-29: every daily video has a voice-over, 5 VO videos a day,
 and only VO videos are sent** (owner: "cuba up video voice over shaja,
@@ -312,10 +299,6 @@ the 15 s limit for that video:
   pasted text (TikTok links hit a bot check, never work around it).
 - Generate the VO first, then cut the video to follow it: each cut shows what
   the line says at that moment (word times from Scribe); length follows the VO.
-- **Cuts on the music's beat** (owner, 2026-12-29: "cuba masukkan sekali music bagi
-  rhythm selari dgn video"): every VO video's cut boundaries go on the beat of
-  the music bed with `tools/beatsync.py` before the build (schedule/DAILY.md),
-  music at -8 dB under the voice. The owner then needs no TikTok sound.
 - Mix with `tools/vo_mix.py` (music bed ducked under the voice, -14 LUFS, video
   stream copied). Generate music as instrumental; don't transcribe music to
   check for vocals (it cost 825 credits).

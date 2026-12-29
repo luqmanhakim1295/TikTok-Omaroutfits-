@@ -109,27 +109,7 @@ day), marks them `done` with the output path, and leaves `next_type`/`pointer`
 alone. Send those new videos to drafts **before** the older `draft_failed` backlog (history entries with `send_first`). After the last slot, delete `new_first` and rotate as usual; the new
 folders are already in `folders` (Jam is its own category, see CLAUDE.md "Jam").
 
-## Music only, beat-synced (owner, 2026-12-29: "Cuba jangan letak vo. Just letak music
-dan video tu bagi beats dia sama dgn music")
-
-From 2026-12-29 no video gets a voice-over; the VO section below is on hold.
-For every video (clothing and Jam):
-1. Plan the cut list in whole beats of the bed (100 bpm, 0.6 s): wide 3 beats,
-   detail 2 beats, hook cuts 1-2 beats, end hold 3-4 beats, total <= 15 s
-   (Jam: 3-4 scenes of 4-8 beats). Every other rule still applies (four angles,
-   one movement, action in every cut, sharp, centred, no skin).
-2. `python3 tools/beatsync.py sync spec.json assets/music/bed_chillpop_100bpm.mp3
-   <total> spec_b.json --labels labels.json --cuts cuts.txt --from <offset>
-   --max-len 15` with a different `--from` per video (e.g. 4, 30, 56, 82, 108).
-3. Build from spec_b.json, then labels, raya_fx, watermark (--cuts from cuts.txt).
-4. `python3 tools/music_mix.py wm.mp4 assets/music/bed_chillpop_100bpm.mp3
-   final.mp4 --start <spec_b beat_synced.music_start>`.
-5. Check: `beatsync.beat_grid(final.mp4)` beats within ~20 ms of every cut,
-   loudness about -14 LUFS, length <= 15 s.
-6. History: `"voiceover": false, "music": {"bed": ..., "music_start": ...}`.
-   Every video goes to drafts (the old "only VO videos are sent" rule is lifted).
-
-## Voice-over week (ON HOLD since 2026-12-29) (owner, 2026-11-16: "try seminggu dulu VO, lepastu kita random")
+## Voice-over week (owner, 2026-11-16: "try seminggu dulu VO, lepastu kita random")
 
 **From 2026-11-29 (owner: "cuba up video voice over shaja, create 5 sehari"):
 all 5 videos of every run get a VO, and only VO videos go to TikTok drafts
@@ -159,28 +139,16 @@ Per video (Jam included, calm and premium):
 3. Plan the cuts on the Scribe word times so each line plays over the shot it
    describes (four angles still required); length follows the VO: review
    style about 20-30 s when the footage has enough clean scenes, shorter
-   otherwise, never over 30 s (CLAUDE.md "Review style").
-   **Beat sync (owner, 2026-12-29: "masukkan sekali music bagi rhythm selari
-   dgn video"):** before building, put the cuts on the music's beat:
-   `python3 tools/beatsync.py sync spec.json assets/music/bed_chillpop_100bpm.mp3
-   <VO end> spec_b.json --mix vo/mix.json --labels labels.json --cuts cuts.txt
-   --from <offset>` (the bed is 100 bpm, one beat 0.6 s; it sets
-   `music_start` on a bar so t=0 lands on a downbeat, moves each boundary by
-   at most 0.32 s, ends the video on the first beat after the VO). Use a
-   different `--from` per video (e.g. 4, 30, 56, 82, 108) so the batch doesn't
-   share one stretch of music. Build from spec_b.json, re-check the
-   first/last frames of moved cuts, and **never overwrite `music_start`
-   afterwards** (the old post.sh wrote an int there, which breaks the sync).
-   Mix with `music_db` -8 so the rhythm is heard under the voice. Build with `tools/build_focus.py`, labels, `tools/raya_fx.py` (moon/raya element), watermark, then
+   otherwise, never over 30 s (CLAUDE.md "Review style"). Build with `tools/build_focus.py`, labels, `tools/raya_fx.py` (moon/raya element), watermark, then
    `tools/vo_mix.py` (one segment, music bed from an instrumental
    `eleven_music_v2_5` track; reuse a bed across a batch to save credits).
-   The bed (`assets/music/bed_chillpop_100bpm.mp3`, was `d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
+   The bed (`d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
    `music_start` + video length must stay under 150 s, so vary it between
    about 4 and 120 (it kept growing by 6 per video until it passed 150, and
    the 2026-12-08 batch came out with no music; remixed 2026-12-09).
 4. Captions in the report and the draft stay as before (under 10 words, no
-   hashtags); remind the owner the video already has audio with the cuts on
-   its beat, so don't add another TikTok sound (or keep it at 0-5 %).
+   hashtags); remind the owner the video already has audio, so any TikTok
+   sound must stay very quiet.
 Long VO videos: `text_behind` (tools/fx_style.py) runs out of memory on 20+ s
 renders; apply it to the opening part only (split at a cut, run fx_style on
 the first part, concat). Brand names in the script come from the listing or
@@ -269,3 +237,10 @@ reply in Malay with a short table: video, folder, length, suggested caption
 (in a code block, easy to copy) and whether the TikTok draft arrived. Remind him of his upload settings: High quality upload on, Allow
 comment on, everything else (Duet, Stitch, branded/commercial content
 label, AI label) off. Mention anything skipped.
+
+## Test tools, not in the daily run (owner, 2026-12-29: "aku test je")
+
+`tools/beatsync.py` (puts cut boundaries on the music bed's beat, sets
+`music_start`) and `tools/music_mix.py` (music only, no VO) were made as a test.
+Don't use them in the daily run until the owner says so. A copy of the music
+bed is in `assets/music/bed_chillpop_100bpm.mp3` (100 bpm, beat 0.6 s).

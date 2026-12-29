@@ -83,11 +83,7 @@ length, about 20–30 s, so the middle cuts are longer than in the reference.
    detail section. The usual tracked crop and eased push stay on (CLAUDE.md
    rule 1a), so the shot is never fully static.
 
-2. **Beat:** run `tools/beatsync.py sync` on the cut plan (schedule/DAILY.md).
-   With the 100 bpm bed, one beat is 0.6 s, so the hook cuts become exactly
-   one beat each and the middle cuts two or three beats.
-
-3. **Cut plan:** map the shot order onto our footage and the VO word times.
+2. **Cut plan:** map the shot order onto our footage and the VO word times.
    - **Hook (VO hook line, about the first 2.5–3 s):** 4–5 cuts of 0.5–0.6 s.
      Use close-up hands (sleeve roll, button, hand into pocket), then a wide
      front, a wide side, and a closer front if one exists. Every cut still
@@ -106,7 +102,7 @@ length, about 20–30 s, so the middle cuts are longer than in the reference.
      That is the point of this style. The rest of the video keeps cuts long
      enough to read (at least 0.9 s).
 
-4. **Labels:** `tools/feature_text.py ... --style boutique`.
+3. **Labels:** `tools/feature_text.py ... --style boutique`.
    - **Title card:** first label text `"<Product name>|<Colour>"`, e.g.
      `"Corduroy shirt|Blue"` or `"Relaxed pants|Grey"`. Make it a short
      English name of what it is, from the listing; never a brand claim the
@@ -120,14 +116,14 @@ length, about 20–30 s, so the middle cuts are longer than in the reference.
    - The reference puts its title on the chest, but on our shirts that
      hides the placket, so don't copy that.
 
-5. **Raya / bulan element** as usual (`tools/raya_fx.py`). Keep the swags
+4. **Raya / bulan element** as usual (`tools/raya_fx.py`). Keep the swags
    small, because this look is minimal. Turn the moon off on cuts where it
    crowds the title card.
 
-6. **Watermark** as usual (`tools/watermark.py --avoid rf.json`). Never on the
+5. **Watermark** as usual (`tools/watermark.py --avoid rf.json`). Never on the
    garment, unlike the reference.
 
-7. **Caption:** keep our rules (under 10 words, no hashtags, no CTA) unless
+6. **Caption:** keep our rules (under 10 words, no hashtags, no CTA) unless
    the owner changes them. The reference's hashtags are noted above only as
    an idea to offer.
 
