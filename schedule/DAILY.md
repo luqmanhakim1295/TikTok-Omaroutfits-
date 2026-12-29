@@ -241,7 +241,8 @@ label, AI label) off. Mention anything skipped.
 ## Song reviews (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
 
 From the 2026-12-30 evening run every video (4 clothing + 1 Jam) is a song
-review, made as in CLAUDE.md "Song review (lagu)": lyrics -> one music take
+review under 25 s (owner, 2026-12-30: "bawah 25 saat je cukup"), made as in
+CLAUDE.md "Song review (lagu)": lyrics -> one music take
 (next genre from `queue.json` `song`) -> Scribe word times -> cut plan on the
 lines and beats -> build -> QC -> labels -> raya_fx -> watermark ->
 `tools/music_mix.py --delay`. Record `genre`, `song` (generation id) and

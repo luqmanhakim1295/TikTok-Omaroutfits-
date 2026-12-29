@@ -5973,6 +5973,8 @@
    "soft piano ballad with strings",
    "cinematic ambient pop, slow and elegant"
   ],
-  "jam_next": 0
+  "jam_next": 0,
+  "max_length_s": 25,
+  "length_note": "owner 2026-12-30: \"bawah 25 saat je cukup\" (all 5 videos, Jam included)"
  }
 }

@@ -231,30 +231,37 @@ Wukong belanja ke?" at most once per batch); only the delivery changes:
   the same genre twice in one batch. Describe the genre in the music prompt
   in plain words (instruments, tempo, mood); never name or imitate a real
   artist or song.
-- Lyrics in Bahasa Melayu (English garment words as people say them), 6-8
-  short lines: `[Verse]` the daily-life hook and what it is, `[Chorus]` the
-  features, the real-review line and "tekan beg kuning". Spell names the way
+- Lyrics in Bahasa Melayu (English garment words as people say them), 4-6
+  short lines so the whole song fits under 25 s: `[Verse]` the daily-life
+  hook and what it is, `[Chorus]` 2-3 features, the real-review line and
+  "tekan beg kuning". Spell names the way
   they must be sung (the sample sang "beg kuning" as "B kuning": write "beg
   yang kuning" or "beg warna kuning"); product facts only from the listing.
 - ElevenLabs `creative_generate_in_flow`, `node_type` music, model
   `eleven_music_v2_5`, `generations_count` 1, `model_parameters`
-  {`duration_seconds` 40-55, `lyrics_type` "custom", `lyrics`}, the prompt
-  asking for a male vocal singing clearly in Bahasa Melayu, the vocal starting
-  within the first two seconds and a short outro after the last line (a 30 s
-  request came back with an 11 s intro and stopped mid-chorus). Never repeat
+  {`duration_seconds` about 30, `lyrics_type` "custom", `lyrics`}, the prompt
+  asking for a male vocal singing clearly in Bahasa Melayu, NO intro (the
+  vocal starts within the first second), a brisk tempo, and the song ending
+  right after the last line (a 30 s request once came back with an 11 s
+  intro: say "no intro" plainly). Use the song from its first sung word
+  (`--start` just before it), so the video starts on the hook. Never repeat
   the call to retry. About 7.5 credits per second of song.
 - Word times: Scribe (`creative_transcribe_audio`, `eleven_scribe_v1`) on the
   song, about 5.5 credits per second. Cut so each feature line sits over its
   own shot; get the beat grid with `python3 tools/beatsync.py beats song.mp3`
   and put the cuts on beats near the line starts.
-- Length follows the song: about 30-45 s (the sample was 44 s). Never pad with
-  repeated or still shots; when the footage is thin, write fewer lines. Every
+- **Under 25 s** (owner, 2026-12-30: "bawah 25 saat je cukup"), Jam
+  included. The video ends about 0.5 s after the last sung word with a short
+  fade; never cut a word or a line. If the song's last line ends after ~24.3 s,
+  drop the instrumental parts with the cut points between lines only where
+  the music allows it cleanly; otherwise write fewer lines next time. Never
+  pad with repeated or still shots. Every
   other rule (four angles, one movement, centred, sharp, no belly) still holds.
 - Mix with `tools/music_mix.py video.mp4 song.mp3 out.mp4 --start <song start>
   --delay <lag>` (the song is the whole soundtrack: no voice-over, no music
   bed). Measure the real cut times with scene detection first and set
   `--delay` to the render lag (sample: 0.09 s) so the cuts land on the lines.
-- Credits: about 700 a video (song + Scribe), about 3,500 a batch. Below 4,000
+- Credits: about 400 a video (30 s song ~225 + Scribe ~165), about 2,000 a batch. Below 4,000
   make fewer videos and tell the owner.
 - The report says the genre of each video and quotes its real-review line.
 
