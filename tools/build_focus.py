@@ -4,12 +4,13 @@ from the mouth down and on the body's centre line (tools/shirtframe.py).
 usage: python3 tools/build_focus.py spec.json rawdir out.mp4 workdir
 
 spec.json:
-{"style": "classic" | "flash_punch" | "torn_glitch" | "cinematic" | "fast_beat" | "text_behind" | "split_screen" | "detail_first",
+{"style": "classic" | "flash_punch" | "torn_glitch" | "cinematic" | "fast_beat" | "text_behind" | "split_screen" | "detail_first" | "boutique",
  "tops": {"IMG_0275.MOV": 150},          # mouth-line row for back/side views per clip
  "ch": {"IMG_0275.MOV": 3400},           # crop height per clip (room to centre)
  "cuts": [["IMG_0275.MOV", 131.6, 2.0, "back"],   # optional 5th item: crop height for this cut, 6th: {"top": row, "cx": centre} overrides
           ["IMG_0278.MOV", 82.2, 1.5, "detail"], ...],
  "text": {...fx_style spec...},           # text_behind only
+ "dip": 6,                                # boutique: index of the cut that gets the quick dip to black
  "tilt": 640,                             # cinematic: tilt-up travel of the first cut (px); no colour grade (owner 2026-11-13)
  "garment": "seluar"}                     # trousers: waist-to-shoe crops tracked on the legs
                                           # (tops default 240, ch 3600, rows 0.4-0.98)
@@ -126,6 +127,22 @@ elif style == "split_screen":
                     "-movflags", "+faststart", out], check=True)
     t = t - a - b + L
     cuts_t = [round(c - a - b + L, 3) for c in cuts_t[1:]]
+elif style == "boutique":
+    # Clean boutique look (study of a reference shop video, 2026-12-29,
+    # .claude/skills/boutique-edit): hard cuts everywhere except one quick
+    # dip to black (about 0.1 s down, 0.1 s up) where the video moves from
+    # the worn-outfit opener to the detail section.
+    k = int(spec.get("dip", min(5, len(cuts_t) - 1)))
+    if 0 <= k < len(cuts_t):
+        c = cuts_t[k]
+        fc = (f"color=black:s=1080x1920:r=60:d={t:.3f},format=rgba,"
+              f"geq=r=0:g=0:b=0:a='255*max(0,1-abs(T-{c:.3f})/0.11)'[k];"
+              f"[0:v][k]overlay=0:0:shortest=1,format=yuv420p[v]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-filter_complex", fc, "-map", "[v]",
+                        "-r", "60", "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt", "yuv420p",
+                        "-movflags", "+faststart", out], check=True)
+    else:
+        os.replace(base, out)
 else:
     os.replace(base, out)
 print("cuts", [0.0] + cuts_t + [round(t, 3)])

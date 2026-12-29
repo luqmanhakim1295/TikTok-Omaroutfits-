@@ -81,6 +81,10 @@ Styles:
 - `split_screen`: opens with front and back side by side (two 540-wide
   tracked panels), then normal cuts.
 - `detail_first`: opens on three close-ups, then reveals the four angles.
+- `boutique` (owner, 2026-12-29, from a reference shop video): clean bright
+  look, a hook of 4-5 cuts of 0.5 s, a serif title card "Name|Colour" and
+  "- Feature" lines (`feature_text.py --style boutique`), hard cuts with one
+  dip to black, a calm wide ending hold. Follow `.claude/skills/boutique-edit`.
 Name outputs `output/daily/baju_<slug>_f<n>_<style>.mp4` (n = running number
 per product in focus mode) and record `style` in the history entry.
 
@@ -94,7 +98,7 @@ details, CLAUDE.md rules) and build it with
 `tops`/`ch` per clip, default 240/3600) and the shirt mouth-line `tops` for
 baju. Then `tools/watermark.py`. The styles are described under "Focus mode"
 below (flash_punch, torn_glitch, cinematic, fast_beat, split_screen,
-detail_first, text_behind, classic). Record `style` in the history entry.
+boutique, detail_first, text_behind, classic). Record `style` in the history entry.
 
 ## New folders first (owner, 2026-11-14)
 

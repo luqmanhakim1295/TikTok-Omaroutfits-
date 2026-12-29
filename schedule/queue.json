@@ -5790,6 +5790,7 @@
    "torn_glitch",
    "cinematic",
    "fast_beat",
+   "boutique",
    "detail_first",
    "text_behind",
    "classic"
@@ -5797,7 +5798,8 @@
   "next": 4,
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
-  }
+  },
+  "boutique_added": "2026-12-29: owner sent a reference shop video and asked to study its editing style and make it a skill (.claude/skills/boutique-edit). Inserted at styles.next so the next batch's first clothing video uses it."
  },
  "no_filter_since": "2026-11-13 (owner: \"lepasni edit jangan letak filter\")",
  "new_first_done": {

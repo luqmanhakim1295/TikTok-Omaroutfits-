@@ -346,7 +346,8 @@ open collar + Boru Japan ran 2026-10-31..11-04 and has ended: owner, "rotate
 semula mcm biasa semua item"). **Vary the editing style** (owner,
 2026-11-05, "pelbagaikan editing style"): every video takes the next style
 in `queue.json` `styles` (flash_punch, torn_glitch, cinematic, fast_beat,
-split_screen, detail_first, text_behind, classic), built with
+boutique, detail_first, text_behind, classic; boutique follows
+`.claude/skills/boutique-edit`), built with
 `tools/build_focus.py` (`"garment": "seluar"` for trousers). Styles are listed
 in `schedule/DAILY.md`; text only in text_behind (big English word), colour
 no colour grade/filter in any style (owner 2026-11-13). All non-negotiables still apply in every style. For
