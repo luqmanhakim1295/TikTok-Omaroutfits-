@@ -109,7 +109,27 @@ day), marks them `done` with the output path, and leaves `next_type`/`pointer`
 alone. Send those new videos to drafts **before** the older `draft_failed` backlog (history entries with `send_first`). After the last slot, delete `new_first` and rotate as usual; the new
 folders are already in `folders` (Jam is its own category, see CLAUDE.md "Jam").
 
-## Voice-over week (owner, 2026-11-16: "try seminggu dulu VO, lepastu kita random")
+## Music only, beat-synced (owner, 2026-12-29: "Cuba jangan letak vo. Just letak music
+dan video tu bagi beats dia sama dgn music")
+
+From 2026-12-29 no video gets a voice-over; the VO section below is on hold.
+For every video (clothing and Jam):
+1. Plan the cut list in whole beats of the bed (100 bpm, 0.6 s): wide 3 beats,
+   detail 2 beats, hook cuts 1-2 beats, end hold 3-4 beats, total <= 15 s
+   (Jam: 3-4 scenes of 4-8 beats). Every other rule still applies (four angles,
+   one movement, action in every cut, sharp, centred, no skin).
+2. `python3 tools/beatsync.py sync spec.json assets/music/bed_chillpop_100bpm.mp3
+   <total> spec_b.json --labels labels.json --cuts cuts.txt --from <offset>
+   --max-len 15` with a different `--from` per video (e.g. 4, 30, 56, 82, 108).
+3. Build from spec_b.json, then labels, raya_fx, watermark (--cuts from cuts.txt).
+4. `python3 tools/music_mix.py wm.mp4 assets/music/bed_chillpop_100bpm.mp3
+   final.mp4 --start <spec_b beat_synced.music_start>`.
+5. Check: `beatsync.beat_grid(final.mp4)` beats within ~20 ms of every cut,
+   loudness about -14 LUFS, length <= 15 s.
+6. History: `"voiceover": false, "music": {"bed": ..., "music_start": ...}`.
+   Every video goes to drafts (the old "only VO videos are sent" rule is lifted).
+
+## Voice-over week (ON HOLD since 2026-12-29) (owner, 2026-11-16: "try seminggu dulu VO, lepastu kita random")
 
 **From 2026-11-29 (owner: "cuba up video voice over shaja, create 5 sehari"):
 all 5 videos of every run get a VO, and only VO videos go to TikTok drafts
