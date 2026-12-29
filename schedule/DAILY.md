@@ -139,16 +139,28 @@ Per video (Jam included, calm and premium):
 3. Plan the cuts on the Scribe word times so each line plays over the shot it
    describes (four angles still required); length follows the VO: review
    style about 20-30 s when the footage has enough clean scenes, shorter
-   otherwise, never over 30 s (CLAUDE.md "Review style"). Build with `tools/build_focus.py`, labels, `tools/raya_fx.py` (moon/raya element), watermark, then
+   otherwise, never over 30 s (CLAUDE.md "Review style").
+   **Beat sync (owner, 2026-12-29: "masukkan sekali music bagi rhythm selari
+   dgn video"):** before building, put the cuts on the music's beat:
+   `python3 tools/beatsync.py sync spec.json assets/music/bed_chillpop_100bpm.mp3
+   <VO end> spec_b.json --mix vo/mix.json --labels labels.json --cuts cuts.txt
+   --from <offset>` (the bed is 100 bpm, one beat 0.6 s; it sets
+   `music_start` on a bar so t=0 lands on a downbeat, moves each boundary by
+   at most 0.32 s, ends the video on the first beat after the VO). Use a
+   different `--from` per video (e.g. 4, 30, 56, 82, 108) so the batch doesn't
+   share one stretch of music. Build from spec_b.json, re-check the
+   first/last frames of moved cuts, and **never overwrite `music_start`
+   afterwards** (the old post.sh wrote an int there, which breaks the sync).
+   Mix with `music_db` -8 so the rhythm is heard under the voice. Build with `tools/build_focus.py`, labels, `tools/raya_fx.py` (moon/raya element), watermark, then
    `tools/vo_mix.py` (one segment, music bed from an instrumental
    `eleven_music_v2_5` track; reuse a bed across a batch to save credits).
-   The bed (`d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
+   The bed (`assets/music/bed_chillpop_100bpm.mp3`, was `d31/music.mp3`, queue.json `voiceover.music_bed`) is only 150 s long:
    `music_start` + video length must stay under 150 s, so vary it between
    about 4 and 120 (it kept growing by 6 per video until it passed 150, and
    the 2026-12-08 batch came out with no music; remixed 2026-12-09).
 4. Captions in the report and the draft stay as before (under 10 words, no
-   hashtags); remind the owner the video already has audio, so any TikTok
-   sound must stay very quiet.
+   hashtags); remind the owner the video already has audio with the cuts on
+   its beat, so don't add another TikTok sound (or keep it at 0-5 %).
 Long VO videos: `text_behind` (tools/fx_style.py) runs out of memory on 20+ s
 renders; apply it to the opening part only (split at a cut, run fx_style on
 the first part, concat). Brand names in the script come from the listing or

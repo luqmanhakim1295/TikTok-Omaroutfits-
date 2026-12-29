@@ -299,6 +299,10 @@ the 15 s limit for that video:
   pasted text (TikTok links hit a bot check, never work around it).
 - Generate the VO first, then cut the video to follow it: each cut shows what
   the line says at that moment (word times from Scribe); length follows the VO.
+- **Cuts on the music's beat** (owner, 2026-12-29: "cuba masukkan sekali music bagi
+  rhythm selari dgn video"): every VO video's cut boundaries go on the beat of
+  the music bed with `tools/beatsync.py` before the build (schedule/DAILY.md),
+  music at -8 dB under the voice. The owner then needs no TikTok sound.
 - Mix with `tools/vo_mix.py` (music bed ducked under the voice, -14 LUFS, video
   stream copied). Generate music as instrumental; don't transcribe music to
   check for vocals (it cost 825 credits).
