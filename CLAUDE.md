@@ -231,6 +231,12 @@ Wukong belanja ke?" at most once per batch); only the delivery changes:
   the same genre twice in one batch. Describe the genre in the music prompt
   in plain words (instruments, tempo, mood); never name or imitate a real
   artist or song.
+  **Malay 80s-90s vibe** (owner, 2026-12-30: "Aku nak ada feel lagu2 melayu
+  80an 90an ... Senang cerita ada vibe lagu melayu"): every genre in the lists
+  is a Malaysian 80s/90s era sound (slow rock ballad, rock kapak pop-rock, pop
+  balada with accordion/violin, 80s synth-pop, irama Malaysia). Describe the
+  era's instruments and production; the owner's example bands are only a
+  reference for the era, never put their names in a prompt.
 - Lyrics in Bahasa Melayu (English garment words as people say them), 4-6
   short lines so the whole song fits under 25 s: `[Verse]` the daily-life
   hook and what it is, `[Chorus]` 2-3 features, the real-review line and

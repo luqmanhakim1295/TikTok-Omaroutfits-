@@ -5954,6 +5954,24 @@
   "model": "eleven_music_v2_5",
   "sample": "output/test/lagu_review_yooka-black-long-sleeves_boutique.mp4 (acoustic pop, 92 bpm, 2026-12-29)",
   "genres": [
+   "Malaysian 90s slow rock ballad: emotional high male rock vocal, chorus-effect guitar arpeggios, big power chords and a short melodic guitar lead, synth strings",
+   "late-80s Malaysian rock kapak pop-rock: crunchy guitar riff, gated 80s drums, analog synth stabs, gang backing vocals on the chorus",
+   "90s Malaysian pop balada with a Malay melodic touch: keyboard piano and string pads, accordion and violin answering the vocal, ornamented Malay phrasing",
+   "80s Malay synth-pop: bright FM electric piano, drum machine, synth bass, cheerful cassette-era radio feel",
+   "90s Malaysian pop-rock anthem: mid-tempo, driving electric guitars, organ, singalong chorus",
+   "90s Malay irama Malaysia pop: gambus and violin with a pop band, joget-tinged rhythm",
+   "90s Malaysian acoustic slow rock: twelve-string acoustic guitar, soft drums, a warm electric guitar solo line"
+  ],
+  "next": 0,
+  "jam_genres": [
+   "90s Malay piano ballad with lush string pads and a soft saxophone line, calm and elegant",
+   "80s Malay jazzy pop ballad: Rhodes piano, fretless bass, soft sax, late-night city mood",
+   "90s Malaysian slow rock ballad, gentle and restrained: clean guitar arpeggios, synth strings, soft held vocal"
+  ],
+  "jam_next": 0,
+  "max_length_s": 25,
+  "length_note": "owner 2026-12-30: \"bawah 25 saat je cukup\" (all 5 videos, Jam included)",
+  "old_genres_2026_12_30": [
    "Malay R&B, smooth and groovy",
    "dangdut with tabla and flute, playful",
    "Malaysian 90s rock ballad with electric guitar",
@@ -5965,16 +5983,13 @@
    "keroncong with ukulele and strings, light and nostalgic",
    "acoustic pop with guitar and soft piano"
   ],
-  "next": 0,
-  "jam_genres": [
+  "old_jam_genres_2026_12_30": [
    "smooth jazz with soft saxophone and brushed drums",
    "bossa nova with nylon guitar",
    "lo-fi R&B, warm keys, slow beat",
    "soft piano ballad with strings",
    "cinematic ambient pop, slow and elegant"
   ],
-  "jam_next": 0,
-  "max_length_s": 25,
-  "length_note": "owner 2026-12-30: \"bawah 25 saat je cukup\" (all 5 videos, Jam included)"
+  "vibe": "owner 2026-12-30: \"Aku nak ada feel lagu2 melayu 80an 90an ... Senang cerita ada vibe lagu melayu\" (named era bands as examples; never name or imitate a specific artist in the prompt: describe the era sound)"
  }
 }
