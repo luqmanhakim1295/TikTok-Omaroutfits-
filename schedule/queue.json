@@ -5795,6 +5795,24 @@
    "note": "17.9 s VO played whole, video 18.6 s, 4 slow scenes: 0709 0.0-4.0 wrist (push_soft), 0710 11.0-14.9 wrist turn (drift), 0715 9.4-13.4 dial and date close-up (drift), 0714 0.9-7.6 watch in the palm (push_soft) under the 'pegang sendiri' line. Bulan theme. Labels Black dial with date / Steel bracelet. Brand name on the dial not used. Watermark none on the dial close-up.",
    "delivery": "tiktok-draft (sent 2026-12-30 05:24 MYT)",
    "zernio_post": "6b3424edfe68333fe1339860"
+  },
+  {
+   "date": "2026-12-30",
+   "type": "Baju",
+   "folder": "Kurta ammar",
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "file": "0fdc8697-ssstik.io_1798633543708.mp3 (owner's upload)",
+    "start": 0.0
+   },
+   "output": "output/test/kurta-ammar_slowmo_v4.mp4",
+   "draft_file": "~/omar_drafts/kurta-ammar_soul_v4_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Kurta Ammar light blue, simple tapi kemas",
+   "plan": "output/test/kurta_ammar_beat/v4",
+   "note": "Owner 2026-12-30: 'Up terus video kurta td'. The 5 draft slots were used at 05:21-05:24 MYT, so it waits for the first slot to reopen and goes before every other pending draft.",
+   "delivery": "pending (draft limit, first slot after 2026-12-31 05:22 MYT)",
+   "send_first": true
   }
  ],
  "discontinued": [

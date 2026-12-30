@@ -209,7 +209,8 @@ so in the report if fewer than 4,000 are left.
      ornaments; CLAUDE.md).
 4. Save as `output/daily/<type>_<folder-slug>_c<cycle>.mp4`, add a README
    line, commit, push. Delete the raw files to free disk.
-5. Send to TikTok drafts: confirm the raw GitHub URL
+5. Send to TikTok drafts (a video with one of the owner's songs: pass the
+   local mixed file, `zernio_draft.py` uploads it to Zernio; never commit it): confirm the raw GitHub URL
    (`https://raw.githubusercontent.com/luqmanhakim1295/TikTok-Omaroutfits-/<branch>/<path>`,
    the repo is public) answers 200/206, then
    `python3 tools/zernio_draft.py <url> "<caption>"` and check it ends

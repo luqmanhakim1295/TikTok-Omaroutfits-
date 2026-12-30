@@ -1,6 +1,9 @@
 """Send a finished video to the owner's TikTok drafts (Creator Inbox) via Zernio.
 
-usage: python3 tools/zernio_draft.py <public-video-url> "<caption>" [--dry-run]
+usage: python3 tools/zernio_draft.py <public-video-url | local.mp4> "<caption>" [--dry-run]
+
+A local file is uploaded to Zernio's media store first (presigned upload),
+so videos with the owner's songs never need a public URL in the repo.
 
 The Zernio API key is injected by the environment's network secret for
 zernio.com (Authorization: Bearer ...), so it never appears here. TikTok
@@ -23,6 +26,13 @@ def call(method, path, body=None):
 
 
 url, caption = sys.argv[1], sys.argv[2]
+import os
+if os.path.isfile(url):
+    pre = call("POST", "/media/presign", {"filename": os.path.basename(url), "contentType": "video/mp4"})
+    subprocess.run(["curl", "-sS", "-f", "-m", "900", "-X", "PUT", pre["uploadUrl"], "-H", "Content-Type: video/mp4",
+                    "--data-binary", "@" + url], check=True, capture_output=True)
+    url = pre["publicUrl"]
+    print("uploaded", url)
 body = {
     "content": caption,
     "mediaItems": [{"type": "video", "url": url}],
