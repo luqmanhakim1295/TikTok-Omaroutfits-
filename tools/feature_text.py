@@ -13,6 +13,8 @@ Styles (owner, 2026-12-29: "kena tukar text, bagi nampak aesthetic"):
   glass                frosted-glass pill (blurred video behind it, thin
                        white outline), Montserrat semibold
   pill                 the old white-bold-on-dark-pill look
+  headline             big centred intro title: Playfair italic name, hairline,
+                       spaced capitals under it ("Name|Sub")
   boutique             upright Cormorant Garamond like boutique shop videos:
                        "Name|Colour" text gives a two-line title card,
                        other labels read "- Feature"
@@ -151,7 +153,27 @@ def boutique(text):
     return with_shadow(img, 9, 150), None
 
 
-STYLES = {"editorial": editorial, "minimal": minimal, "glass": glass, "pill": pill, "boutique": boutique}
+def headline(text):
+    """Big centred intro title: Playfair italic name, a hairline, and an
+    optional spaced-capitals line ("Name|Sub")."""
+    t1, t2 = ([x.strip() for x in text.split("|", 1)] + [""])[:2]
+    f1, f2 = font(SERIF, 128), font(SANS, 38, 500)
+    b1 = f1.getbbox(t1)
+    t2s = " ".join(t2.upper()) if t2 else ""
+    b2 = f2.getbbox(t2s) if t2 else (0, 0, 0, 0)
+    w = int(max(f1.getlength(t1), f2.getlength(t2s) if t2 else 0))
+    h1, h2, gap = b1[3] - b1[1], b2[3] - b2[1], 34
+    img = Image.new("RGBA", (w + 2 * PAD, h1 + 2 * gap + h2 + 2 * PAD), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.text(((img.width - f1.getlength(t1)) / 2, PAD - b1[1]), t1, font=f1, fill=(255, 255, 255, 255))
+    ly = PAD + h1 + gap
+    d.line([(img.width / 2 - 90, ly), (img.width / 2 + 90, ly)], fill=(255, 255, 255, 220), width=2)
+    if t2:
+        d.text(((img.width - f2.getlength(t2s)) / 2, ly + gap - b2[1]), t2s, font=f2, fill=(255, 255, 255, 235))
+    return with_shadow(img, 12, 170), None
+
+
+STYLES = {"headline": headline, "editorial": editorial, "minimal": minimal, "glass": glass, "pill": pill, "boutique": boutique}
 
 
 def main():
