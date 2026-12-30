@@ -4,7 +4,7 @@ dengan movement, zoom dan sebagainya").
 
 usage: python3 tools/beat_fx.py in.mp4 out.mp4 --cuts 1.347 2.008 ...
           [--punch 0.10] [--pulses 4.005:0.035 6.676:0.02 ...]
-          [--zoomblur 2.682 10.008] [--fade-out 0.35] [--trim 14.70]
+          [--zoomblur 2.682 10.008] [--dip 2.98] [--fade-out 0.35] [--trim 14.70]
 
 --cuts      cut times (the music's hits). Each cut gets a punch: the first
             0.22 s zooms from 100+punch % back to 100 % (eased).
@@ -12,6 +12,8 @@ usage: python3 tools/beat_fx.py in.mp4 out.mp4 --cuts 1.347 2.008 ...
             +amount scale with a 90 ms decay, so the frame bumps with the kick.
 --zoomblur  cuts that get a radial zoom-blur pass (about 0.07 s either side),
             like a whip-zoom from one shot into the next.
+--dip       cuts that flash through black (~0.05 s black, eased), like a
+            hanger-to-worn reveal.
 --fade-out  fade to black over the last seconds (after --trim).
 No colour grade (owner 2026-11-13). Frames are streamed.
 """
@@ -24,6 +26,7 @@ ap.add_argument("--cuts", type=float, nargs="+", required=True)
 ap.add_argument("--punch", type=float, default=0.10)
 ap.add_argument("--pulses", nargs="*", default=[])
 ap.add_argument("--zoomblur", type=float, nargs="*", default=[])
+ap.add_argument("--dip", type=float, nargs="*", default=[])
 ap.add_argument("--fade-out", type=float, default=0.0)
 ap.add_argument("--trim", type=float, default=None)
 a = ap.parse_args()
@@ -79,6 +82,11 @@ while n < nmax:
         for i in range(steps):
             acc += scaled(f, 1 + 0.16 * k * i / (steps - 1)).astype(np.float32)
         f = (acc / steps).astype(np.uint8)
+    for c in a.dip:                        # quick dip to black on a cut
+        d = abs(t - c)
+        if d < 0.09:
+            g = min(1.0, max(0.0, (d - 0.025) / 0.065))
+            f = (f.astype(np.float32) * g).astype(np.uint8)
     if a.fade_out and t > dur - a.fade_out:
         g = max(0.0, (dur - t) / a.fade_out)
         f = (f.astype(np.float32) * g).astype(np.uint8)
