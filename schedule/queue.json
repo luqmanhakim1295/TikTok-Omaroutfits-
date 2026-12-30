@@ -5889,7 +5889,8 @@
   "dropped": {
    "split_screen": "2026-11-12: TikTok Shop 'non-interactive content' violation on the split-screen Yooka white slack video (appeal rejected)."
   },
-  "boutique_added": "2026-12-29: owner sent a reference shop video and asked to study its editing style and make it a skill (.claude/skills/boutique-edit). Inserted at styles.next so the next batch's first clothing video uses it."
+  "boutique_added": "2026-12-29: owner sent a reference shop video and asked to study its editing style and make it a skill (.claude/skills/boutique-edit). Inserted at styles.next so the next batch's first clothing video uses it.",
+  "paused_2026_12_30": "Owner 2026-12-30: 'guna style ni untuk semua video lepas ni' (Kurta Ammar v4). Every video uses the soul style (tools/soul_edit.py, CLAUDE.md 'Soul style'); this rotation is paused, styles.next unchanged."
  },
  "no_filter_since": "2026-11-13 (owner: \"lepasni edit jangan letak filter\")",
  "new_first_done": {
@@ -5990,6 +5991,18 @@
    "soft piano ballad with strings",
    "cinematic ambient pop, slow and elegant"
   ],
-  "vibe": "owner 2026-12-30: \"Aku nak ada feel lagu2 melayu 80an 90an ... Senang cerita ada vibe lagu melayu\" (named era bands as examples; never name or imitate a specific artist in the prompt: describe the era sound)"
+  "vibe": "owner 2026-12-30: \"Aku nak ada feel lagu2 melayu 80an 90an ... Senang cerita ada vibe lagu melayu\" (named era bands as examples; never name or imitate a specific artist in the prompt: describe the era sound)",
+  "replaced_2026_12_30": "Songs now come from the owner's list (soul style); the genres below are the fallback."
+ },
+ "soul": {
+  "since": "2026-12-30",
+  "owner": [
+   "guna style ni untuk semua video lepas ni",
+   "Cuma, aku kena buat list lagu, dan ko kena pilih lagu yg bersesuaian"
+  ],
+  "reference": "output/test/kurta-ammar_slowmo_v4.mp4 (silent copy in the repo; plan in output/test/kurta_ammar_beat/v4)",
+  "tool": "tools/soul_edit.py",
+  "songs": "music/songs.json, files in the Drive library folder 'Lagu'",
+  "fallback": "ElevenLabs song recipe (song.genres) when the owner's list has too few suitable songs"
  }
 }

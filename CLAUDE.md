@@ -20,7 +20,8 @@ biasa" / "cam biasa" means: follow all of these.
    sources the crop can barely move sideways, so pick windows whose source
    centre (stepscan "centre" column) is within ~25 px of 540, or use a
    slightly smaller crop for that cut.
-2. **Frame up to the mouth: no higher, and no lower.** The top edge sits at
+2. **Frame up to the mouth: no higher, and no lower.** (Soul style, from
+   2026-12-30: wide cuts go up to the nose instead, never the eyes.) The top edge sits at
    mouth level: never show the nose or eyes, at any point of the cut
    (including the start of the zoom-out), but don't crop the top down to the
    neck or shoulders either. On whole-body shots this competes with rule 1:
@@ -154,7 +155,66 @@ biasa" / "cam biasa" means: follow all of these.
    native close-ups (e.g. ~15 vs 800+) is broken and must go. Fewer scenes
    (shorter video) is better than a broken one.
 
+## Soul style: DEFAULT for every video (owner, 2026-12-30)
+
+After the Kurta Ammar tests (`output/test/kurta-ammar_slowmo_v4.mp4`, from a
+reference raya shop video) the owner said **"guna style ni untuk semua video
+lepas ni"**, then "aku kena buat list lagu, dan ko kena pilih lagu yg
+bersesuaian". This section wins over the older rules it names; everything
+else in this file still holds (four angles, one movement, an action in every
+cut, centred, sharp, no belly/boxer, no beard in close-ups, watermark, no
+colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
+
+- **Build with `tools/soul_edit.py spec.json rawdir out.mp4 workdir`** (spec
+  format in its docstring). It does the slow motion, framing, zoom, dips,
+  headline and watermark; mix the song after it with `tools/music_mix.py`.
+- **Slow pace, real slow motion**: about 8 cuts of 2-3.3 s, under 25 s in all.
+  Each cut's source window plays at **0.6x** (the intro and the ending
+  **0.5x**), motion-interpolated to 60 fps. Pick windows whose single
+  movement fits in len x speed of source time (a 2 s cut shows 1.2 s of
+  footage). Check a moving hand at 100 % for interpolation smears.
+- **Cuts follow the song**: on beats (`tools/beatsync.py beats`) near the
+  lyric line starts (`tools/lyric_times.py`, local, no credits). The video
+  ends in a gap between lyric lines with a fade (never inside a word).
+  Never fast cuts, punches or whip-zooms ("teruknya ... jangan laju2").
+- **Zoom in / out**: an eased 5 % zoom on every cut, alternating in and out,
+  ending on a slow push-in (soul_edit does it).
+- **Product-to-worn reveal**: where the folder has hanger or flat-lay
+  footage, open on it and dip through black (about 0.05 s) into the worn
+  shot; use one or two such dips per video (`"dip": true`), hard cuts elsewhere.
+- **Frame up to the NOSE** on wide cuts (owner: "bagi nampak sampai hidung"):
+  the top edge just above the nose tip, never the eyes, down to the shoes.
+  This replaces the mouth line of rule 2 for wide cuts (rule 6c still keeps
+  the beard and chin out of close-ups). soul_edit uses the pose fit
+  (`shirtframe.py --lip -0.45`); a fixed `"tops"` row wins; check the top
+  strip of every wide cut for eyes.
+- **Headline, no labels**: one big centred title on the intro,
+  `"headline": "<Product name>|<Colour>"` (English, from the listing and what
+  the footage shows). No feature labels (replaces "Feature labels on every
+  video") and **no raya/bulan ornaments** (replaces "Moon or Raya element";
+  owner: "buang text dan hiasan raya"). The caption can still carry raya.
+- **Songs from the owner's list**: the owner keeps the songs (trending
+  sounds) in the Drive library folder **`Lagu`**; `music/songs.json` holds
+  what is known about each (title, mood, bpm, the lyric line times, clean
+  start/end points, which videos used it). For every video pick the song that
+  fits the product and mood (calm ballads for kurta, smart shirts and Jam;
+  brighter ones for casual tees and joggers), not the same song twice in a
+  batch and not the song of that product's last video, and say in the report
+  which song and why. Use a stretch from a line start (often the start of the
+  song). Never download sounds from TikTok yourself; only files the owner
+  supplies. If the list has fewer suitable songs than videos, make the
+  rest with the ElevenLabs song recipe below and tell the owner.
+- **The repo is public: never commit the owner's song files or videos with
+  one of them mixed in** (our own ElevenLabs songs are fine). Commit the silent render (`output/daily/<name>.mp4`) and the plan
+  (song + start in `plan.json`); mix the song into a scratch copy for the
+  TikTok draft and keep it only there. The owner should swap in the same
+  sound from TikTok's library when posting (licensed, helps reach), starting
+  at the same point.
+
 ## Default recipe
+
+(Older defaults; the soul style above replaces the cut lengths, labels, raya
+element and motions here.)
 
 - 1080x1920 at **60 fps** (owner's request; `tools/render_plan.py --fps 60`).
 - About 8 scenes, hard cuts, total 15 s or less: the four angle cuts
@@ -217,6 +277,9 @@ biasa" / "cam biasa" means: follow all of these.
   patches, wide-leg vs jogger via hem cord, rolled-up sleeves.
 
 ## Song review (lagu) (owner, 2026-12-30)
+
+**From 2026-12-30 (later) the songs come from the owner's list (soul style
+above); this ElevenLabs recipe is the fallback when the list runs short.**
 
 **From the 2026-12-30 evening run: every daily video is a song review instead
 of a spoken voice-over** (owner: "Lepasni buat guna lagu pulak, pelbagaikan

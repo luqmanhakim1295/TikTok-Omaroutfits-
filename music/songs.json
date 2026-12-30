@@ -1,0 +1,13 @@
+{
+ "note": "Owner's song list for the soul style (owner 2026-12-30: 'aku kena buat list lagu, dan ko kena pilih lagu yg bersesuaian'). The audio files live in the Drive library folder 'Lagu' (the repo is public: never commit them). One entry per song; 'used' lists the videos that used it.",
+ "songs": [
+  {"file": "0fdc8697-ssstik.io_1798633543708.mp3",
+   "title": "unknown (owner's upload 2026-12-30, used for the Kurta Ammar tests)",
+   "in_drive": false,
+   "bpm": 90, "length_s": 105.25,
+   "mood": "slow, emotional Malay ballad; soft intro straight into the vocal",
+   "lines": [[0.4, 9.0], [10.5, 18.0], [20.0, 26.7]],
+   "clean_stretches": [[0.0, 19.6, "first two lines, ends in the gap before line 3"]],
+   "used": ["output/test/kurta-ammar_slowmo_v4.mp4"]}
+ ]
+}

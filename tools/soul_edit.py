@@ -1,0 +1,159 @@
+"""The "soul" style, the default for every video (owner, 2026-12-30, after the
+Kurta Ammar v4 test: "guna style ni untuk semua video lepas ni").
+
+Slow motion that follows the song: every cut's source window is played at
+0.6x (intro and ending 0.5x) and motion-interpolated to 60 fps, about 8 cuts
+of 2-3.3 s on the song's beats / lyric phrases, an eased 5 % zoom that
+alternates in and out, quick dips through black on the product-to-worn
+reveals, wide cuts framed up to the NOSE (never the eyes) and down to the
+shoes, a big centred headline on the intro, no feature labels, no raya/bulan
+ornaments, watermark last. Music is mixed afterwards (tools/music_mix.py).
+
+usage: python3 tools/soul_edit.py spec.json rawdir out.mp4 workdir
+
+spec.json:
+{"garment": "baju" | "seluar" | "jam",
+ "headline": "Kurta Ammar|Light blue",       # "Name|Colour"; null for none
+ "speed": 0.6,                                # default speed of every cut
+ "tops": {"IMG_1050.MOV": 0},                 # nose row for back/side views (from a front cut)
+ "ch": {"IMG_1050.MOV": 1820},                # wide crop height per clip (top to the shoes)
+ "cuts": [
+   {"clip": "IMG_1055.MOV", "start": 0.0, "len": 2.983, "view": "detail", "speed": 0.5},
+   {"clip": "IMG_1050.MOV", "start": 13.3, "len": 2.033, "view": "front", "dip": true},
+   {"clip": "IMG_1044.MOV", "start": 1.35, "len": 2.65, "view": "detail", "top": 420, "ch": 1500},
+   ...],
+ "spots": [...],                              # optional watermark.py --spots
+ "trim": 19.58}                               # optional total length (default: sum of len)
+
+"start" is the SOURCE time; the cut shows len*speed seconds of the source
+stretched to len, so pick windows whose one movement fits in len*speed.
+"len" is the OUTPUT length: make the boundaries land on the song's beats
+(tools/beatsync.py beats song.mp3) and lyric line starts. views: front (pose
+fit, top at the nose line, x on the shoulders), side / back (top from
+"tops", torso mask), detail (full frame or "top"/"ch"/"cx" crop), and for
+seluar every wide view is tracked on the legs. Optional per cut: "top",
+"ch", "cx", "dx" (shift the tracked crop), "motion" (override), "dip" (dip
+to black INTO this cut). Prints the cut times and the qc centre lines.
+"""
+import json, os, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+
+here = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(here, ".."))
+import edit_video as e
+
+spec_path, raw, out, work = sys.argv[1:5]
+spec = json.load(open(spec_path))
+g = spec.get("garment", "baju")
+os.makedirs(os.path.join(work, "slow"), exist_ok=True)
+cuts = spec["cuts"]
+py = sys.executable
+
+
+def slow(k, c):
+    sp = float(c.get("speed", spec.get("speed", 0.6)))
+    dst = os.path.join(work, "slow", f"c{k}.mp4")
+    if os.path.exists(dst) and os.path.getsize(dst) > 0 and c.get("_keep", True):
+        return dst
+    d = c["len"] * sp + 0.05
+    vf = f"setpts=PTS/{sp}" + (",minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+                               if sp < 0.99 else ",fps=60")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{c['start']:.3f}", "-t", f"{d:.3f}",
+                    "-i", os.path.join(raw, c["clip"]), "-an", "-vf", vf, "-t", f"{c['len']:.3f}",
+                    "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", dst], check=True)
+    return dst
+
+
+# The slow clips depend on start/len/speed: a changed spec must not reuse old ones.
+sig = os.path.join(work, "slow", "spec.json")
+old = json.load(open(sig)) if os.path.exists(sig) else []
+for k, c in enumerate(cuts):
+    key = [c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))]
+    c["_keep"] = k < len(old) and old[k] == key
+with ThreadPoolExecutor(3) as ex:
+    list(ex.map(lambda kc: slow(*kc), enumerate(cuts)))
+json.dump([[c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))] for c in cuts], open(sig, "w"))
+
+zin = {"baju": "push_top5", "seluar": "push_bottom5"}.get(g, "push_soft5")
+zout = {"baju": "pull_top5", "seluar": "pull_bottom5"}.get(g, "pull_soft5")
+plan, wide = [], []
+for k, c in enumerate(cuts):
+    clip = f"c{k}.mp4"; path = os.path.join(work, "slow", clip)
+    W, H, _ = e.probe(path)
+    view = c["view"] if g != "jam" else "detail"
+    zoom_in = (k % 2 == 0) or k == len(cuts) - 1          # alternate in / out, end on a slow push
+    if view == "detail":
+        mot = c.get("motion", "push_soft5" if zoom_in else "pull_soft5")
+        ch = int(c.get("ch", H)); top = int(c.get("top", 0))
+        plan.append([clip, 0, c["len"], top, int(c.get("cx", W // 2)), ch, mot])
+        continue
+    mot = c.get("motion", zin if zoom_in else zout)
+    xe = os.path.join(work, f"x{k}.txt")
+    ch = int(c.get("ch", spec.get("ch", {}).get(c["clip"], H)))
+    cw = int(ch * 9 / 16) // 2 * 2
+    if g == "seluar":
+        top = int(c.get("top", spec.get("tops", {}).get(c["clip"], 240)))
+        expr = subprocess.run([py, os.path.join(here, "segtrack.py"), path, "0", str(c["len"]), str(cw),
+                               "--rows", "0.4", "0.98"], capture_output=True, text=True, check=True).stdout.strip()
+    else:
+        cmd = [py, os.path.join(here, "shirtframe.py"), path, "0", str(c["len"]), xe, "--ch", str(ch),
+               "--lip", "-0.45"]
+        trow = c.get("top", spec.get("tops", {}).get(c["clip"]))
+        if view != "front":
+            cmd += ["--noface"]
+        if trow is not None:
+            cmd += ["--top", str(trow)]
+        if "cx" in c:
+            cmd += ["--cx", str(c["cx"])]
+        r = json.loads(subprocess.run(cmd, capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
+        # Nose-level top: the owner wants the nose in (never the eyes). A
+        # fixed "top" in the spec wins over the pose estimate.
+        top = int(trow) if trow is not None else r["top"]
+        ch = r["ch"]; cw = int(ch * 9 / 16) // 2 * 2
+        expr = open(xe).read().strip()
+        print(k, c["clip"], c["start"], view, {"top": top, "ch": ch, "mouth": r.get("mouth"), "centres": r.get("centres")})
+    if "dx" in c:
+        expr = f"max(0,min({W - cw},({expr})+{int(c['dx'])}))"
+    open(xe, "w").write(expr + "\n")
+    plan.append([clip, 0, c["len"], top, W // 2, ch, mot, os.path.basename(xe)])
+    wide.append(k)
+pj = os.path.join(work, "plan.json"); json.dump(plan, open(pj, "w"), indent=1)
+base = os.path.join(work, "base.mp4")
+subprocess.run([py, os.path.join(here, "render_plan.py"), pj, os.path.join(work, "slow"), base, "--fps", "60"],
+               check=True, stdout=subprocess.DEVNULL, cwd=work)
+
+# Real cut times (render rounding drifts a few frames from the sum of lengths).
+sd = subprocess.run(["ffmpeg", "-i", base, "-vf", "scale=96:170,select='gt(scene,0.2)',showinfo", "-f", "null", "-"],
+                    capture_output=True, text=True).stderr
+det = [float(x.split(":")[1]) for x in sd.split() if x.startswith("pts_time:")]
+exp, t = [], 0.0
+for c in cuts[:-1]:
+    t += c["len"]; exp.append(t)
+times = [min(det, key=lambda d: abs(d - x)) if det and min(abs(d - x) for d in det) < 0.15 else round(x, 3)
+         for x in exp]
+total = float(spec.get("trim", sum(c["len"] for c in cuts) - 0.02))
+dips = [str(times[k - 1]) for k, c in enumerate(cuts) if k and c.get("dip")]
+fx = os.path.join(work, "fx.mp4")
+subprocess.run([py, os.path.join(here, "beat_fx.py"), base, fx, "--cuts", *map(str, times), "--punch", "0",
+                *(["--dip", *dips] if dips else []), "--fade-out", "0.7", "--trim", f"{total:.3f}"],
+               check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+cur = fx
+if spec.get("headline"):
+    lab = os.path.join(work, "headline.json")
+    json.dump([{"start": 0.35, "end": round(times[0] - 0.2, 3), "text": spec["headline"], "y": 0.43,
+                "style": "headline"}], open(lab, "w"))
+    hl = os.path.join(work, "hl.mp4")
+    subprocess.run([py, os.path.join(here, "feature_text.py"), cur, hl, lab], check=True, stdout=subprocess.DEVNULL)
+    cur = hl
+wm = [py, os.path.join(here, "watermark.py"), cur, out, "--cuts", *map(str, times)]
+if spec.get("spots"):
+    wm += ["--spots", json.dumps(spec["spots"])]
+r = subprocess.run(wm, capture_output=True, text=True, check=True)
+open(os.path.join(work, "wm.json"), "w").write(r.stdout.strip().splitlines()[-1] + "\n")
+b = [0.0] + times + [total]
+print("cuts", [round(x, 3) for x in b])
+for k in wide:
+    rows = ["0.4", "0.95"] if g == "seluar" else ["0.15", "0.6"]
+    q = subprocess.run([py, os.path.join(here, "qc.py"), "centre", out, "--rows", *rows, str(b[k] + 0.02),
+                        str(b[k + 1] - 0.02)], capture_output=True, text=True).stdout
+    print("centre cut", k, cuts[k]["view"], [l for l in q.splitlines() if l.startswith("cut")])

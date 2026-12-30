@@ -265,6 +265,9 @@ MOTIONS = {
     "push_top5": ("1+0.05*(on/F)*(on/F)*(3-2*on/F)", "iw/2-iw/zoom/2", "0"),
     "pull_top5": ("1+0.05*(1-(on/F)*(on/F)*(3-2*on/F))", "iw/2-iw/zoom/2", "0"),
     "push_soft5": ("1+0.05*(on/F)*(on/F)*(3-2*on/F)", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
+    "pull_soft5": ("1+0.05*(1-(on/F)*(on/F)*(3-2*on/F))", "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
+    "push_bottom5": ("1+0.05*(on/F)*(on/F)*(3-2*on/F)", "iw/2-iw/zoom/2", "ih-ih/zoom"),
+    "pull_bottom5": ("1+0.05*(1-(on/F)*(on/F)*(3-2*on/F))", "iw/2-iw/zoom/2", "ih-ih/zoom"),
     # "F1" snap: starts 14% tighter and snaps out in the first 8 frames,
     # then drifts in slowly (2%) for the rest of the cut.
     "snap": ("if(lt(on,8),1+0.14*pow(1-on/8,2),1+0.02*(on-8)/F)",

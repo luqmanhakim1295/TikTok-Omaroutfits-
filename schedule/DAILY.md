@@ -238,7 +238,30 @@ reply in Malay with a short table: video, folder, length, suggested caption
 comment on, everything else (Duet, Stitch, branded/commercial content
 label, AI label) off. Mention anything skipped.
 
-## Song reviews (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
+## Soul style with the owner's songs (owner, 2026-12-30: "guna style ni untuk semua video lepas ni")
+
+Every video (4 clothing + 1 Jam) is made in the soul style of CLAUDE.md:
+1. Songs: download the Drive library folder `Lagu` (gdown, like the footage)
+   to `~/omar_music/`; add any new file to `music/songs.json` (title from the
+   file name, `tools/beatsync.py beats` for the bpm, `python3 -I
+   tools/lyric_times.py` for the lyric lines, a mood line from listening to
+   the energy curve and lyrics). Pick a song per video (fit, not twice in a
+   batch, not the product's last song). No folder or too few songs: the
+   ElevenLabs song recipe for the rest, and say so in the report.
+2. Choose the stretch (from a lyric line start, under 25 s, ending in a gap
+   between lines) and its beat grid; set the cut lengths on those beats.
+3. Pick the windows (hanger/flat-lay intro if the folder has one, the four
+   angles, 2-3 close-ups with an action), then `tools/soul_edit.py`.
+4. QC: the printed centre lines (|offset| <= 30), top strip (nose, no eyes),
+   no belly/boxer, sharpness, a 100 % crop of a moving hand, watermark zooms.
+5. `tools/music_mix.py out.mp4 song.mp3 final.mp4 --start <stretch start>
+   --delay 0.04 --fade-out 0.9`. For the owner's songs commit only the silent
+   `out.mp4` and send `final.mp4` (scratch) as the draft; ElevenLabs songs
+   can be committed mixed as before.
+6. History entry: `style: "soul"`, `song` (title/file + start), and the
+   reason for the pick; update the song's `used` list in `music/songs.json`.
+
+## Song reviews (fallback when the song list runs short) (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
 
 From the 2026-12-30 evening run every video (4 clothing + 1 Jam) is a song
 review under 25 s (owner, 2026-12-30: "bawah 25 saat je cukup"), made as in
@@ -252,6 +275,7 @@ daily tool.
 
 ## Test tools, not in the daily run (owner, 2026-12-29: "aku test je")
 
+(beatsync.py and music_mix.py ARE daily tools since 2026-12-30.)
 `tools/beatsync.py` (puts cut boundaries on the music bed's beat, sets
 `music_start`) and `tools/music_mix.py` (music only, no VO) were made as a test.
 Don't use them in the daily run until the owner says so. A copy of the music
