@@ -1,13 +1,543 @@
 {
- "note": "Owner's song list for the soul style (owner 2026-12-30: 'aku kena buat list lagu, dan ko kena pilih lagu yg bersesuaian'). The audio files live in the Drive library folder 'Lagu' (the repo is public: never commit them). One entry per song; 'used' lists the videos that used it.",
+ "note": "Owner's song list for the soul style (owner 2026-12-30: 'aku kena buat list lagu, dan ko kena pilih lagu yg bersesuaian'; 'kebanyakan video just guna je daripada intro ... buat masa ni mostly lagu tu kau guna daripada awal, so senang nanti aku just upload je nanti di TikTok'). Files: Drive library folder 'Lagu' (id 12HjrYokiI6S_cexGV0zb5Lbuj6i9ST_v), downloaded to ~/omar_music; the repo is public, never commit them. Studied 2026-12-30 by tempo, loudness/brightness curves and local Whisper line times (moods are inferred from those, not listened to). Default start 0 (from the intro); take another stretch only if it is clearly better, and say so. 'clean' = stretches that end in a gap between lines. Never the same song twice in a batch; prefer the least used one that fits.",
  "songs": [
-  {"file": "0fdc8697-ssstik.io_1798633543708.mp3",
-   "title": "unknown (owner's upload 2026-12-30, used for the Kurta Ammar tests)",
-   "in_drive": false,
-   "bpm": 90, "length_s": 105.25,
-   "mood": "slow, emotional Malay ballad; soft intro straight into the vocal",
-   "lines": [[0.4, 9.0], [10.5, 18.0], [20.0, 26.7]],
-   "clean_stretches": [[0.0, 19.6, "first two lines, ends in the gap before line 3"]],
-   "used": ["output/test/kurta-ammar_slowmo_v4.mp4"]}
+  {
+   "file": "ssstik.io_1798633543708.mp3",
+   "drive_id": "1T98iZ-tSqrHF1F6vXet5dOeR-Ohnv19t",
+   "length_s": 105.25,
+   "bpm_detected": 90.0,
+   "beat_s": 0.667,
+   "used": [
+    "output/test/kurta-ammar_slowmo_v4.mp4"
+   ],
+   "tag": "L01",
+   "kind": "vocal, Malay ballad",
+   "bpm": 90,
+   "mood": "slow, emotional Malay ballad, soft intro straight into the vocal",
+   "fits": [
+    "kurta",
+    "baju melayu",
+    "smart shirts",
+    "slacks"
+   ],
+   "lines": [
+    [
+     0.0,
+     9.0
+    ],
+    [
+     10.54,
+     18.0
+    ],
+    [
+     20.0,
+     27.5
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     19.6,
+     "lines 1-2, ends in the gap before line 3"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798640434291.mp3",
+   "drive_id": "1oO8JiI6yQ3JHn41CHN_yaiGDrwhntDZU",
+   "length_s": 30.48,
+   "bpm_detected": 78.2,
+   "beat_s": 0.767,
+   "used": [],
+   "tag": "L02",
+   "kind": "instrumental (no vocal found)",
+   "bpm": 78,
+   "mood": "steady mid-tempo instrumental, even loudness, warm tone",
+   "fits": [
+    "smart shirts",
+    "slacks",
+    "Jam",
+    "casual"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     24.0,
+     "end on a bar near 24 s with the fade"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798640650470.mp3",
+   "drive_id": "1Fu7ePZS_rlXamLAOpPeQL4ChnRgf6us-",
+   "length_s": 53.32,
+   "bpm_detected": 72.0,
+   "beat_s": 0.833,
+   "used": [],
+   "tag": "L03",
+   "kind": "vocal, Indonesian love ballad ('Takkan sia-siakan dia')",
+   "bpm": 72,
+   "mood": "slow, warm, romantic; quiet master",
+   "fits": [
+    "kurta",
+    "baju melayu",
+    "smart shirts",
+    "Jam"
+   ],
+   "lines": [
+    [
+     0.0,
+     3.44
+    ],
+    [
+     4.94,
+     11.06
+    ],
+    [
+     12.0,
+     24.42
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     24.9,
+     "three lines, ends right after 'saksinya'"
+    ],
+    [
+     0.0,
+     11.6,
+     "short: first two lines"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798640827039.mp3",
+   "drive_id": "1m7LqNo38avIyhfxXr5KyD0b3USmLXj7F",
+   "length_s": 160.26,
+   "bpm_detected": 126.0,
+   "beat_s": 0.476,
+   "used": [],
+   "tag": "L04",
+   "kind": "vocal, Indonesian ballad ('dengan namamu')",
+   "bpm": 63,
+   "mood": "very slow, tender ballad",
+   "fits": [
+    "kurta",
+    "baju melayu",
+    "smart shirts"
+   ],
+   "lines": [
+    [
+     0.0,
+     8.7
+    ],
+    [
+     12.52,
+     21.22
+    ],
+    [
+     23.42,
+     26.0
+    ],
+    [
+     29.12,
+     34.22
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     22.2,
+     "lines 1-2, ends in the gap at 21.2-23.4"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798641010282.mp3",
+   "drive_id": "1A1Xlv6cjkj5UqgdkOoBwMYNqgbyR--WN",
+   "length_s": 23.51,
+   "bpm_detected": 154.5,
+   "beat_s": 0.388,
+   "used": [],
+   "tag": "L05",
+   "kind": "vocal, English ('under the moonlight')",
+   "bpm": 77,
+   "mood": "dreamy night ballad, moon theme",
+   "fits": [
+    "Jam",
+    "dark shirts",
+    "smart shirts",
+    "night outfit"
+   ],
+   "lines": [
+    [
+     0.0,
+     8.68
+    ],
+    [
+     12.81,
+     21.14
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     22.0,
+     "whole sound (two lines); fade after 'heart breaking'"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798641397520.mp3",
+   "drive_id": "1TQLty1tiL55q9yGkYIUI0xKe5h6h9rkL",
+   "length_s": 36.08,
+   "bpm_detected": 108.1,
+   "beat_s": 0.555,
+   "used": [],
+   "tag": "L06",
+   "kind": "vocal, Malay/Indo ('di antara senyumanmu dan hujan di hari itu')",
+   "bpm": 54,
+   "mood": "slow, soft, romantic",
+   "fits": [
+    "kurta",
+    "smart shirts",
+    "slacks",
+    "Jam"
+   ],
+   "lines": [
+    [
+     0.0,
+     16.5
+    ],
+    [
+     18.0,
+     34.22
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     17.2,
+     "one full line (the line repeats after)"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798641565456.mp3",
+   "drive_id": "1uoTydRImmc8lDBep7qdwaFTiXLp5fBHY",
+   "length_s": 67.34,
+   "bpm_detected": 73.9,
+   "beat_s": 0.812,
+   "used": [],
+   "tag": "L07",
+   "kind": "vocal, Malay with an akad nikah lafaz from 21 s",
+   "bpm": 74,
+   "mood": "sweet, wedding / raya feel",
+   "fits": [
+    "kurta",
+    "baju melayu",
+    "raya"
+   ],
+   "lines": [
+    [
+     0.0,
+     2.04
+    ],
+    [
+     3.34,
+     6.08
+    ],
+    [
+     8.68,
+     11.4
+    ],
+    [
+     12.84,
+     15.22
+    ],
+    [
+     16.0,
+     18.3
+    ],
+    [
+     20.96,
+     28.68
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     19.8,
+     "ends after the second 'jangan kau risau', before the lafaz"
+    ]
+   ],
+   "caution": "The lafaz from 20.96 s names a real bride: never use that part.",
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798641639183.mp3",
+   "drive_id": "1Z3YS05paEYWFbbT-XokdgCM_7n62ZYI9",
+   "length_s": 123.32,
+   "bpm_detected": 156.9,
+   "beat_s": 0.382,
+   "used": [],
+   "tag": "L08",
+   "kind": "instrumental (no vocal in the first 40 s)",
+   "bpm": 78,
+   "mood": "brighter, upbeat-ish groove",
+   "fits": [
+    "casual tees",
+    "joggers",
+    "cargo",
+    "polo"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     24.0,
+     "end on a bar near 24 s"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798641980566.mp3",
+   "drive_id": "1_39bkocaFhUOuAU_eJSCiIdh_7c77pyr",
+   "length_s": 24.45,
+   "bpm_detected": 85.6,
+   "beat_s": 0.701,
+   "used": [],
+   "tag": "L09",
+   "kind": "vocal, English R&B",
+   "bpm": 86,
+   "mood": "R&B",
+   "fits": [],
+   "lines": [],
+   "clean": [],
+   "excluded": "Explicit lyrics (slur and swearing at 3.5-15 s): not used for the brand. Tell the owner.",
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798642075766.mp3",
+   "drive_id": "1eOmvLRBwUcrsMVGfQwhMRNWbXbXojyQF",
+   "length_s": 111.6,
+   "bpm_detected": 139.5,
+   "beat_s": 0.43,
+   "used": [],
+   "tag": "L10",
+   "kind": "vocal, English rap/hip-hop ('look both ways before you cross my mind')",
+   "bpm": 70,
+   "mood": "moody, laid-back hip-hop",
+   "fits": [
+    "streetwear",
+    "cargo",
+    "joggers",
+    "jackets",
+    "casual tees"
+   ],
+   "lines": [
+    [
+     3.52,
+     14.44
+    ],
+    [
+     22.0,
+     24.0
+    ],
+    [
+     25.24,
+     35.62
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     21.5,
+     "intro + first verse line, ends in the gap 14.4-22"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798642155311.mp3",
+   "drive_id": "1r3QkODAJqj9c9_YWNwEQpK4zW3r81AtJ",
+   "length_s": 37.33,
+   "bpm_detected": 103.0,
+   "beat_s": 0.582,
+   "used": [],
+   "tag": "L11",
+   "kind": "vocal hook from 15.7 s ('I've got no fear ... bang bang')",
+   "bpm": 103,
+   "mood": "energetic build then a punchy hook",
+   "fits": [
+    "joggers",
+    "cargo",
+    "sporty",
+    "casual tees",
+    "windbreaker"
+   ],
+   "lines": [
+    [
+     15.72,
+     17.38
+    ],
+    [
+     18.53,
+     28.34
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     24.5,
+     "build-up 0-15.7 then the hook; end in the gap after 23.4"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798642263646.mp3",
+   "drive_id": "1YBaZ82z6LUE0HF5qKxoDhYosa1pVO9fN",
+   "length_s": 15.46,
+   "bpm_detected": 109.4,
+   "beat_s": 0.548,
+   "used": [],
+   "tag": "L12",
+   "kind": "instrumental, short (15.5 s, fades at 13)",
+   "bpm": 55,
+   "mood": "dark, calm",
+   "fits": [
+    "Jam",
+    "dark shirts"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     13.5,
+     "only for videos under 14 s"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798642612371.mp3",
+   "drive_id": "1hfAl5yW-4vPhfnpMdYL-eCOYf-gW53Au",
+   "length_s": 42.19,
+   "bpm_detected": 113.4,
+   "beat_s": 0.529,
+   "used": [],
+   "tag": "L13",
+   "kind": "vocal, Malay, continuous singing from 4 s (lyrics unclear to the transcriber)",
+   "bpm": 57,
+   "mood": "slow ballad",
+   "fits": [
+    "kurta",
+    "smart shirts"
+   ],
+   "lines": [
+    [
+     4.1,
+     34.5
+    ]
+   ],
+   "clean": [
+    [
+     0.0,
+     4.0,
+     "instrumental intro only"
+    ]
+   ],
+   "caution": "No clear gap between lines in the first 34 s: pick it only if a natural pause is found (check the energy curve), else skip.",
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798643669157.mp3",
+   "drive_id": "1YJYJyekQE6KXwIwXTvbbQJgL8Zw83T7l",
+   "length_s": 22.86,
+   "bpm_detected": 97.5,
+   "beat_s": 0.615,
+   "used": [],
+   "tag": "L14",
+   "kind": "instrumental (22.9 s)",
+   "bpm": 97,
+   "mood": "light, bright, cheerful",
+   "fits": [
+    "casual tees",
+    "polo",
+    "shorts",
+    "light colours"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     22.8,
+     "whole sound with the fade"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798643921370.mp3",
+   "drive_id": "1-39WAkgmBGG5nACacbVeDH9xe0ErtexX",
+   "length_s": 18.76,
+   "bpm_detected": 139.0,
+   "beat_s": 0.432,
+   "used": [],
+   "tag": "L15",
+   "kind": "instrumental (18.8 s), very quiet master (-31 LUFS; music_mix loudnorm lifts it)",
+   "bpm": 70,
+   "mood": "soft, calm",
+   "fits": [
+    "Jam",
+    "smart shirts"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     18.7,
+     "whole sound"
+    ]
+   ],
+   "start_default": 0.0
+  },
+  {
+   "file": "ssstik.io_1798644393189.mp3",
+   "drive_id": "10ZnQTygh2OPpFrA7HcIHpXgWuxdcFckO",
+   "length_s": 27.9,
+   "bpm_detected": 92.7,
+   "beat_s": 0.647,
+   "used": [],
+   "tag": "L16",
+   "kind": "instrumental (27.9 s)",
+   "bpm": 93,
+   "mood": "mid-tempo, darker warm tone",
+   "fits": [
+    "slacks",
+    "smart shirts",
+    "jackets",
+    "Jam"
+   ],
+   "lines": [],
+   "clean": [
+    [
+     0.0,
+     24.5,
+     "end on a bar near 24.5 s"
+    ]
+   ],
+   "start_default": 0.0
+  }
  ]
 }

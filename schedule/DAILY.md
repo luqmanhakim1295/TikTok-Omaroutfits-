@@ -247,8 +247,9 @@ Every video (4 clothing + 1 Jam) is made in the soul style of CLAUDE.md:
    file name, `tools/beatsync.py beats` for the bpm, `python3 -I
    tools/lyric_times.py` for the lyric lines, a mood line from listening to
    the energy curve and lyrics). Pick a song per video (fit, not twice in a
-   batch, not the product's last song). No folder or too few songs: the
-   ElevenLabs song recipe for the rest, and say so in the report.
+   batch, not the product's last song), from 0 s unless another stretch is
+   clearly better. No voice-over, no ElevenLabs songs (owner 2026-12-30).
+   Too few fitting songs: reuse the least used one and ask for more.
 2. Choose the stretch (from a lyric line start, under 25 s, ending in a gap
    between lines) and its beat grid; set the cut lengths on those beats.
 3. Pick the windows (hanger/flat-lay intro if the folder has one, the four
@@ -257,12 +258,12 @@ Every video (4 clothing + 1 Jam) is made in the soul style of CLAUDE.md:
    no belly/boxer, sharpness, a 100 % crop of a moving hand, watermark zooms.
 5. `tools/music_mix.py out.mp4 song.mp3 final.mp4 --start <stretch start>
    --delay 0.04 --fade-out 0.9`. For the owner's songs commit only the silent
-   `out.mp4` and send `final.mp4` (scratch) as the draft; ElevenLabs songs
-   can be committed mixed as before.
+   `out.mp4` and send `final.mp4` (scratch, or ~/omar_drafts) as the draft:
+   `tools/zernio_draft.py ~/omar_drafts/<name>.mp4 "<caption>"` uploads it.
 6. History entry: `style: "soul"`, `song` (title/file + start), and the
    reason for the pick; update the song's `used` list in `music/songs.json`.
 
-## Song reviews (fallback when the song list runs short) (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
+## Song reviews (STOPPED 2026-12-30, reference only) (owner, 2026-12-30: "Lepasni buat guna lagu pulak, pelbagaikan genre lagu")
 
 From the 2026-12-30 evening run every video (4 clothing + 1 Jam) is a song
 review under 25 s (owner, 2026-12-30: "bawah 25 saat je cukup"), made as in

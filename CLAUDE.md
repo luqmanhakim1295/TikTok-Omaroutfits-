@@ -202,8 +202,17 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   batch and not the song of that product's last video, and say in the report
   which song and why. Use a stretch from a line start (often the start of the
   song). Never download sounds from TikTok yourself; only files the owner
-  supplies. If the list has fewer suitable songs than videos, make the
-  rest with the ElevenLabs song recipe below and tell the owner.
+  supplies. **Start from the intro (0 s) by default** (owner: "kebanyakan
+  video just guna je daripada intro ... buat masa ni mostly lagu tu kau guna
+  daripada awal, so senang nanti aku just upload je nanti di TikTok"): he
+  adds the same sound in TikTok from its start, so the cuts must sit on the
+  song from 0. Take a later stretch only when it is clearly the best part,
+  and say so (and its start time) in the report. Skip songs marked
+  `excluded` (explicit lyrics) and the parts marked `caution`.
+- **No voice-over and no ElevenLabs songs** (owner, 2026-12-30: "lepasni
+  stop dulu voice over, fokus video lagu yg aku upload je"). Every video uses
+  a song from the owner's list; if too few songs fit, reuse the least used
+  fitting one (never twice in a batch) and ask the owner for more.
 - **The repo is public: never commit the owner's song files or videos with
   one of them mixed in** (our own ElevenLabs songs are fine). Commit the silent render (`output/daily/<name>.mp4`) and the plan
   (song + start in `plan.json`); mix the song into a scratch copy for the
@@ -278,8 +287,9 @@ element and motions here.)
 
 ## Song review (lagu) (owner, 2026-12-30)
 
-**From 2026-12-30 (later) the songs come from the owner's list (soul style
-above); this ElevenLabs recipe is the fallback when the list runs short.**
+**STOPPED 2026-12-30 (owner: "stop dulu voice over, fokus video lagu yg aku
+upload je"): no ElevenLabs songs; the songs come from the owner's list
+(soul style above). Kept for reference only.**
 
 **From the 2026-12-30 evening run: every daily video is a song review instead
 of a spoken voice-over** (owner: "Lepasni buat guna lagu pulak, pelbagaikan
@@ -335,6 +345,8 @@ Wukong belanja ke?" at most once per batch); only the delivery changes:
 - The report says the genre of each video and quotes its real-review line.
 
 ## Voice-over (ElevenLabs) (owner, 2026-11-16)
+
+**STOPPED 2026-12-30** (owner: "lepasni stop dulu voice over"). Kept for reference only.
 
 **Replaced in the daily run by the song review above from 2026-12-30.**
 The rules here still apply to the words of the lyrics.
