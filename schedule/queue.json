@@ -5914,7 +5914,8 @@
    "plan": "schedule/plans/jam_c3_3/spec.json",
    "scenes": "IMG_0711 9.0-10.55 (0.5x); IMG_0710 1.9-3.77; IMG_0715 14.4-16.27; IMG_0709 4.2-6.07; IMG_0712 4.0-5.87; IMG_0711 23.0-24.87; IMG_0702 14.0-15.68 (0.5x)",
    "note": "Soul style, 7 slow cuts of 3.1 s on 2-bar boundaries of the 77/154 bpm song. Headline 'Steel Watch|Black dial' at y 0.85 (on the bracelet) so it does not cover the dial in the big intro close-up. Facts only from the footage.",
-   "delivery": "pending (draft limit; after the 4 clothing drafts)"
+   "delivery": "pending (draft limit; after the 4 clothing drafts)",
+   "send_first": true
   }
  ],
  "discontinued": [
