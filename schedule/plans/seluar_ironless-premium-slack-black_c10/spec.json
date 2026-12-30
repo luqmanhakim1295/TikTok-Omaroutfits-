@@ -1,0 +1,12 @@
+{"garment": "seluar", "headline": "Ironless Premium Slack|Black", "speed": 0.6,
+ "tops": {"IMG_0703.MOV": 80, "IMG_0707.MOV": 260}, "ch": {"IMG_0703.MOV": 1840, "IMG_0707.MOV": 1660},
+ "cuts": [
+  {"clip": "IMG_0703.MOV", "start": 49.9, "len": 3.43, "view": "front", "speed": 0.5},
+  {"clip": "IMG_0704.MOV", "start": 82.7, "len": 2.49, "view": "detail"},
+  {"clip": "IMG_0703.MOV", "start": 74.6, "len": 2.51, "view": "side"},
+  {"clip": "IMG_0705.MOV", "start": 0.9, "len": 3.33, "view": "detail"},
+  {"clip": "IMG_0703.MOV", "start": 89.4, "len": 3.33, "view": "back"},
+  {"clip": "IMG_0703.MOV", "start": 59.6, "len": 3.34, "view": "side"},
+  {"clip": "IMG_0707.MOV", "start": 37.0, "len": 3.33, "view": "front"},
+  {"clip": "IMG_0703.MOV", "start": 42.6, "len": 3.14, "view": "front", "speed": 0.5}],
+ "trim": 24.9}

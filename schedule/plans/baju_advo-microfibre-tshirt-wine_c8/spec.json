@@ -1,0 +1,68 @@
+{
+ "garment": "baju",
+ "headline": "Advo Microfibre Tee|Wine",
+ "speed": 0.6,
+ "tops": {
+  "IMG_0693.MOV": 0
+ },
+ "ch": {
+  "IMG_0693.MOV": 1800
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 64.7,
+   "len": 3.715,
+   "view": "front",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0695.MOV",
+   "start": 19.9,
+   "len": 2.465,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 83.4,
+   "len": 2.46,
+   "view": "side"
+  },
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 139.4,
+   "len": 3.08,
+   "view": "back"
+  },
+  {
+   "clip": "IMG_0695.MOV",
+   "start": 26.7,
+   "len": 2.46,
+   "view": "detail",
+   "top": 380,
+   "ch": 1540
+  },
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 92.2,
+   "len": 2.46,
+   "view": "side"
+  },
+  {
+   "clip": "IMG_0695.MOV",
+   "start": 173.5,
+   "len": 3.08,
+   "view": "detail",
+   "top": 320,
+   "ch": 1600
+  },
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 77.5,
+   "len": 3.08,
+   "view": "front",
+   "speed": 0.5
+  }
+ ],
+ "trim": 22.8
+}

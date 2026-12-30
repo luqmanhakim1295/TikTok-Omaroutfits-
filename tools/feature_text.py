@@ -158,6 +158,10 @@ def headline(text):
     optional spaced-capitals line ("Name|Sub")."""
     t1, t2 = ([x.strip() for x in text.split("|", 1)] + [""])[:2]
     f1, f2 = font(SERIF, 128), font(SANS, 38, 500)
+    # long names ("Ironless Premium Slack") would run off the 1080 frame:
+    # shrink the name to fit 920 px
+    if f1.getlength(t1) > 920:
+        f1 = font(SERIF, max(64, int(128 * 920 / f1.getlength(t1))))
     b1 = f1.getbbox(t1)
     t2s = " ".join(t2.upper()) if t2 else ""
     b2 = f2.getbbox(t2s) if t2 else (0, 0, 0, 0)

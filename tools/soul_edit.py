@@ -14,6 +14,7 @@ usage: python3 tools/soul_edit.py spec.json rawdir out.mp4 workdir
 spec.json:
 {"garment": "baju" | "seluar" | "jam",
  "headline": "Kurta Ammar|Light blue",       # "Name|Colour"; null for none
+ "headline_y": 0.43,                          # move it off the product (e.g. 0.85 on a big watch dial)
  "speed": 0.6,                                # default speed of every cut
  "tops": {"IMG_1050.MOV": 0},                 # nose row for back/side views (from a front cut)
  "ch": {"IMG_1050.MOV": 1820},                # wide crop height per clip (top to the shoes)
@@ -25,6 +26,8 @@ spec.json:
  "spots": [...],                              # optional watermark.py --spots
  "trim": 19.58}                               # optional total length (default: sum of len)
 
+Pixel values (tops, ch, top, cx, dx) are in SOURCE pixels; 4K sources are
+scaled to 2160 high before the slow motion and the values follow.
 "start" is the SOURCE time; the cut shows len*speed seconds of the source
 stretched to len, so pick windows whose one movement fits in len*speed.
 "len" is the OUTPUT length: make the boundaries land on the song's beats
@@ -50,13 +53,21 @@ cuts = spec["cuts"]
 py = sys.executable
 
 
+def scale_of(clip):
+    """4K sources are scaled to 2160 high before the interpolation (minterpolate
+    on 3840 rows is far too slow); the 1920-row output crop loses nothing."""
+    h = e.probe(os.path.join(raw, clip))[1]
+    return 1.0 if h <= 2200 else 2160 / h
+
+
 def slow(k, c):
     sp = float(c.get("speed", spec.get("speed", 0.6)))
+    f = scale_of(c["clip"])
     dst = os.path.join(work, "slow", f"c{k}.mp4")
     if os.path.exists(dst) and os.path.getsize(dst) > 0 and c.get("_keep", True):
         return dst
     d = c["len"] * sp + 0.05
-    vf = f"setpts=PTS/{sp}" + (",minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+    vf = (f"scale=-2:2160:flags=lanczos," if f < 1 else "") + f"setpts=PTS/{sp}" + (",minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
                                if sp < 0.99 else ",fps=60")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{c['start']:.3f}", "-t", f"{d:.3f}",
                     "-i", os.path.join(raw, c["clip"]), "-an", "-vf", vf, "-t", f"{c['len']:.3f}",
@@ -69,6 +80,11 @@ sig = os.path.join(work, "slow", "spec.json")
 old = json.load(open(sig)) if os.path.exists(sig) else []
 for k, c in enumerate(cuts):
     key = [c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))]
+    c["_f"] = scale_of(c["clip"])
+    # pixel values in the spec are in SOURCE pixels: bring them to the slow clip
+    for kk in ("top", "ch", "cx", "dx"):
+        if kk in c:
+            c[kk] = int(round(c[kk] * c["_f"]))
     c["_keep"] = k < len(old) and old[k] == key
 with ThreadPoolExecutor(3) as ex:
     list(ex.map(lambda kc: slow(*kc), enumerate(cuts)))
@@ -82,6 +98,9 @@ for k, c in enumerate(cuts):
     W, H, _ = e.probe(path)
     view = c["view"] if g != "jam" else "detail"
     zoom_in = (k % 2 == 0) or k == len(cuts) - 1          # alternate in / out, end on a slow push
+    sf = c["_f"]
+    stop = {kk: int(round(v * sf)) for kk, v in spec.get("tops", {}).items()}
+    sch = {kk: int(round(v * sf)) for kk, v in spec.get("ch", {}).items()}
     if view == "detail":
         mot = c.get("motion", "push_soft5" if zoom_in else "pull_soft5")
         ch = int(c.get("ch", H)); top = int(c.get("top", 0))
@@ -89,16 +108,16 @@ for k, c in enumerate(cuts):
         continue
     mot = c.get("motion", zin if zoom_in else zout)
     xe = os.path.join(work, f"x{k}.txt")
-    ch = int(c.get("ch", spec.get("ch", {}).get(c["clip"], H)))
+    ch = min(H, int(c.get("ch", sch.get(c["clip"], H))))
     cw = int(ch * 9 / 16) // 2 * 2
     if g == "seluar":
-        top = int(c.get("top", spec.get("tops", {}).get(c["clip"], 240)))
+        top = int(c.get("top", stop.get(c["clip"], int(240 * sf))))
         expr = subprocess.run([py, os.path.join(here, "segtrack.py"), path, "0", str(c["len"]), str(cw),
                                "--rows", "0.4", "0.98"], capture_output=True, text=True, check=True).stdout.strip()
     else:
         cmd = [py, os.path.join(here, "shirtframe.py"), path, "0", str(c["len"]), xe, "--ch", str(ch),
                "--lip", "-0.45"]
-        trow = c.get("top", spec.get("tops", {}).get(c["clip"]))
+        trow = c.get("top", stop.get(c["clip"]))
         if view != "front":
             cmd += ["--noface"]
         if trow is not None:
@@ -140,7 +159,7 @@ subprocess.run([py, os.path.join(here, "beat_fx.py"), base, fx, "--cuts", *map(s
 cur = fx
 if spec.get("headline"):
     lab = os.path.join(work, "headline.json")
-    json.dump([{"start": 0.35, "end": round(times[0] - 0.2, 3), "text": spec["headline"], "y": 0.43,
+    json.dump([{"start": 0.35, "end": round(times[0] - 0.2, 3), "text": spec["headline"], "y": float(spec.get("headline_y", 0.43)),
                 "style": "headline"}], open(lab, "w"))
     hl = os.path.join(work, "hl.mp4")
     subprocess.run([py, os.path.join(here, "feature_text.py"), cur, hl, lab], check=True, stdout=subprocess.DEVNULL)

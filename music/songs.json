@@ -76,7 +76,9 @@
    "length_s": 53.32,
    "bpm_detected": 72.0,
    "beat_s": 0.833,
-   "used": [],
+   "used": [
+    "output/daily/seluar_ironless-premium-slack-black_c10.mp4"
+   ],
    "tag": "L03",
    "kind": "vocal, Indonesian love ballad ('Takkan sia-siakan dia')",
    "bpm": 72,
@@ -164,7 +166,9 @@
    "length_s": 23.51,
    "bpm_detected": 154.5,
    "beat_s": 0.388,
-   "used": [],
+   "used": [
+    "output/daily/jam_c3_3.mp4"
+   ],
    "tag": "L05",
    "kind": "vocal, English ('under the moonlight')",
    "bpm": 77,
@@ -200,7 +204,9 @@
    "length_s": 36.08,
    "bpm_detected": 108.1,
    "beat_s": 0.555,
-   "used": [],
+   "used": [
+    "output/daily/seluar_zeke-white-slack_c12.mp4"
+   ],
    "tag": "L06",
    "kind": "vocal, Malay/Indo ('di antara senyumanmu dan hujan di hari itu')",
    "bpm": 54,
@@ -373,7 +379,9 @@
    "length_s": 37.33,
    "bpm_detected": 103.0,
    "beat_s": 0.582,
-   "used": [],
+   "used": [
+    "output/daily/baju_zeke-windbreaker_c11.mp4"
+   ],
    "tag": "L11",
    "kind": "vocal hook from 15.7 s ('I've got no fear ... bang bang')",
    "bpm": 103,
@@ -466,7 +474,9 @@
    "length_s": 22.86,
    "bpm_detected": 97.5,
    "beat_s": 0.615,
-   "used": [],
+   "used": [
+    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4"
+   ],
    "tag": "L14",
    "kind": "instrumental (22.9 s)",
    "bpm": 97,

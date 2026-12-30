@@ -3,8 +3,8 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 11,
-  "Seluar": 8
+  "Baju": 13,
+  "Seluar": 10
  },
  "cycle": {
   "Baju": 9,
@@ -5813,6 +5813,108 @@
    "note": "Owner 2026-12-30: 'Up terus video kurta td'. The 5 draft slots were used at 05:21-05:24 MYT, so it waits for the first slot to reopen and goes before every other pending draft.",
    "delivery": "pending (draft limit, first slot after 2026-12-31 05:22 MYT)",
    "send_first": true
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Seluar",
+   "folder": "Zeke white slack",
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L06",
+    "file": "ssstik.io_1798641397520.mp3",
+    "start": 0.0,
+    "why": "Slow, soft Malay line ('di antara senyumanmu dan hujan di hari itu'): calm and clean like a white slack; the first full line from the intro."
+   },
+   "length_s": 17.2,
+   "output": "output/daily/seluar_zeke-white-slack_c12.mp4",
+   "draft_file": "~/omar_drafts/seluar_zeke-white-slack_c12_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Slack Zeke putih, kemas sambut tahun baru",
+   "plan": "schedule/plans/seluar_zeke-white-slack_c12/spec.json",
+   "note": "7 cuts on the 108 bpm grid near the line phrases: front (crossed arms, leg cross) 0.5x, pocket close-up, left side (pulling the fabric at the thigh), back (hand to back), seated with phone + leg cross, right side (hand in pocket, one step), front ending (hand in pocket, leg cross) 0.5x. Right side moved from 116.3 to 117.6 s (body off the crop at the start of the turn, -48 px). Centre 20/6/2/0/-2.",
+   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Baju",
+   "folder": "Zeke windbreaker",
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L11",
+    "file": "ssstik.io_1798642155311.mp3",
+    "start": 0.0,
+    "why": "Build-up then a punchy 'I've got no fear' hook: sporty energy for a rain jacket; whole stretch from the intro to the gap after the hook."
+   },
+   "length_s": 24.5,
+   "output": "output/daily/baju_zeke-windbreaker_c11.mp4",
+   "draft_file": "~/omar_drafts/baju_zeke-windbreaker_c11_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Windbreaker Zeke, ringan untuk hujan hujung tahun",
+   "plan": "schedule/plans/baju_zeke-windbreaker_c11/spec.json",
+   "note": "9 cuts: zip up (0.5x), hand into the side pocket, right side (cuff), back, hand across the chest logo, front pulling the hem, hem pull close-up, left side (439.9, crop to below the knee so the leaning body stays centred), front hands in pockets (0.5x). Nose-level tops (eyes checked out), fronts down to the shoes. Phone-into-pocket at 399-404 not used (phone never fully in). Centre 5/17/-2/-5/-8/-10.",
+   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Seluar",
+   "folder": "Ironless premium slack black",
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L03",
+    "file": "ssstik.io_1798640650470.mp3",
+    "start": 0.0,
+    "why": "Warm, slow love ballad ('takkan sia-siakan dia'): premium, smart feel for a black slack; three lines from the intro, ends after 'saksinya'."
+   },
+   "length_s": 24.9,
+   "output": "output/daily/seluar_ironless-premium-slack-black_c10.mp4",
+   "draft_file": "~/omar_drafts/seluar_ironless-premium-slack-black_c10_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Slack Ironless hitam, smart untuk malam tahun baru",
+   "plan": "schedule/plans/seluar_ironless-premium-slack-black_c10/spec.json",
+   "note": "8 cuts on the 72 bpm grid (cuts at 'belum', 'satu', 'banyak'): front hand into pocket (0.5x), pocket with the watch, left side hand into pocket, fabric pinch close-up, back hand to the back pocket, right side one step, seated leg cross (body centred; legs read +71 when crossed), front hands to the waist (0.5x). Headline shrunk to fit (long name).",
+   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Baju",
+   "folder": "Advo microfibre tshirt wine",
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L14",
+    "file": "ssstik.io_1798643669157.mp3",
+    "start": 0.0,
+    "why": "Light, bright instrumental: casual and cheerful for a microfibre tee; the whole sound with the fade."
+   },
+   "length_s": 22.8,
+   "output": "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4",
+   "draft_file": "~/omar_drafts/baju_advo-microfibre-tshirt-wine_c8_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Tshirt Advo wine, ringan untuk cuti hujung tahun",
+   "plan": "schedule/plans/baju_advo-microfibre-tshirt-wine_c8/spec.json",
+   "note": "8 cuts on the 97.5 bpm grid: front crossing arms (0.5x), hand on the mesh fabric, right side (83.4, centred), back pulling the hem, collar close-up (top 380, no chin), left side turn with hand in pocket, chest/sleeve close-up (top 320, beard out), front hands to the hem (0.5x). Footage top is at the nose/mouth (top 0); the tripod clip stops at the ankles.",
+   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 3,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L05",
+    "file": "ssstik.io_1798641010282.mp3",
+    "start": 0.0,
+    "why": "Dreamy 'under the moonlight' night ballad: calm and premium for a black-dial watch; both lines from the intro, fade after 'heart breaking'."
+   },
+   "length_s": 22.0,
+   "output": "output/daily/jam_c3_3.mp4",
+   "draft_file": "~/omar_drafts/jam_c3_3_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Jam dial hitam, steady masuk 2027",
+   "plan": "schedule/plans/jam_c3_3/spec.json",
+   "scenes": "IMG_0711 9.0-10.55 (0.5x); IMG_0710 1.9-3.77; IMG_0715 14.4-16.27; IMG_0709 4.2-6.07; IMG_0712 4.0-5.87; IMG_0711 23.0-24.87; IMG_0702 14.0-15.68 (0.5x)",
+   "note": "Soul style, 7 slow cuts of 3.1 s on 2-bar boundaries of the 77/154 bpm song. Headline 'Steel Watch|Black dial' at y 0.85 (on the bracelet) so it does not cover the dial in the big intro close-up. Facts only from the footage.",
+   "delivery": "pending (draft limit; after the 4 clothing drafts)"
   }
  ],
  "discontinued": [
@@ -5964,7 +6066,7 @@
  },
  "jam": {
   "cycle": 3,
-  "next_n": 3,
+  "next_n": 4,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8). Cycle 3 from 2026-12-29 (cycle 2 ran jam_c2_1..6; all good stretches used, new windows from 0702/0711/0712/0713/0715)."
  },

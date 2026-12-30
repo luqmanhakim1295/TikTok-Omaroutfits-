@@ -1,0 +1,11 @@
+{"garment": "seluar", "headline": "Zeke Slack|White", "speed": 0.6,
+ "tops": {"IMG_0262.MOV": 300, "IMG_0265.MOV": 300}, "ch": {"IMG_0262.MOV": 3540, "IMG_0265.MOV": 3540},
+ "cuts": [
+  {"clip": "IMG_0262.MOV", "start": 258.3, "len": 2.29, "view": "front", "speed": 0.5},
+  {"clip": "IMG_0263.MOV", "start": 35.55, "len": 2.22, "view": "detail"},
+  {"clip": "IMG_0262.MOV", "start": 130.4, "len": 2.22, "view": "side"},
+  {"clip": "IMG_0265.MOV", "start": 64.0, "len": 2.23, "view": "back"},
+  {"clip": "IMG_0264.MOV", "start": 63.0, "len": 2.77, "view": "detail"},
+  {"clip": "IMG_0262.MOV", "start": 117.6, "len": 2.78, "view": "side"},
+  {"clip": "IMG_0262.MOV", "start": 126.65, "len": 2.69, "view": "front", "speed": 0.5}],
+ "trim": 17.2}
