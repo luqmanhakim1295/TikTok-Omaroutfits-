@@ -5832,7 +5832,8 @@
    "caption": "Slack Zeke putih, kemas sambut tahun baru",
    "plan": "schedule/plans/seluar_zeke-white-slack_c12/spec.json",
    "note": "7 cuts on the 108 bpm grid near the line phrases: front (crossed arms, leg cross) 0.5x, pocket close-up, left side (pulling the fabric at the thigh), back (hand to back), seated with phone + leg cross, right side (hand in pocket, one step), front ending (hand in pocket, leg cross) 0.5x. Right side moved from 116.3 to 117.6 s (body off the crop at the start of the turn, -48 px). Centre 20/6/2/0/-2.",
-   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+   "delivery": "tiktok-draft (sent 2026-12-31 05:32 MYT)",
+   "zernio_post": "6b35787640aeed41d0a70cf0"
   },
   {
    "date": "2026-12-31",
@@ -5852,7 +5853,8 @@
    "caption": "Windbreaker Zeke, ringan untuk hujan hujung tahun",
    "plan": "schedule/plans/baju_zeke-windbreaker_c11/spec.json",
    "note": "9 cuts: zip up (0.5x), hand into the side pocket, right side (cuff), back, hand across the chest logo, front pulling the hem, hem pull close-up, left side (439.9, crop to below the knee so the leaning body stays centred), front hands in pockets (0.5x). Nose-level tops (eyes checked out), fronts down to the shoes. Phone-into-pocket at 399-404 not used (phone never fully in). Centre 5/17/-2/-5/-8/-10.",
-   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+   "delivery": "tiktok-draft (sent 2026-12-31 05:33 MYT)",
+   "zernio_post": "6b3578a7676a4a3e0e7c6b53"
   },
   {
    "date": "2026-12-31",
@@ -5872,7 +5874,8 @@
    "caption": "Slack Ironless hitam, smart untuk malam tahun baru",
    "plan": "schedule/plans/seluar_ironless-premium-slack-black_c10/spec.json",
    "note": "8 cuts on the 72 bpm grid (cuts at 'belum', 'satu', 'banyak'): front hand into pocket (0.5x), pocket with the watch, left side hand into pocket, fabric pinch close-up, back hand to the back pocket, right side one step, seated leg cross (body centred; legs read +71 when crossed), front hands to the waist (0.5x). Headline shrunk to fit (long name).",
-   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+   "delivery": "tiktok-draft (sent 2026-12-31 05:34 MYT)",
+   "zernio_post": "6b3578da053264b698bfd299"
   },
   {
    "date": "2026-12-31",
@@ -5892,7 +5895,8 @@
    "caption": "Tshirt Advo wine, ringan untuk cuti hujung tahun",
    "plan": "schedule/plans/baju_advo-microfibre-tshirt-wine_c8/spec.json",
    "note": "8 cuts on the 97.5 bpm grid: front crossing arms (0.5x), hand on the mesh fabric, right side (83.4, centred), back pulling the hem, collar close-up (top 380, no chin), left side turn with hand in pocket, chest/sleeve close-up (top 320, beard out), front hands to the hem (0.5x). Footage top is at the nose/mouth (top 0); the tripod clip stops at the ankles.",
-   "delivery": "pending (draft limit: slots reopen 2026-12-31 05:21-05:24 MYT, after the Kurta draft)"
+   "delivery": "tiktok-draft (sent 2026-12-31 05:35 MYT)",
+   "zernio_post": "6b35790cfdcbf102b94c98d5"
   },
   {
    "date": "2026-12-31",
@@ -5914,7 +5918,7 @@
    "plan": "schedule/plans/jam_c3_3/spec.json",
    "scenes": "IMG_0711 9.0-10.55 (0.5x); IMG_0710 1.9-3.77; IMG_0715 14.4-16.27; IMG_0709 4.2-6.07; IMG_0712 4.0-5.87; IMG_0711 23.0-24.87; IMG_0702 14.0-15.68 (0.5x)",
    "note": "Soul style, 7 slow cuts of 3.1 s on 2-bar boundaries of the 77/154 bpm song. Headline 'Steel Watch|Black dial' at y 0.85 (on the bracelet) so it does not cover the dial in the big intro close-up. Facts only from the footage.",
-   "delivery": "pending (draft limit; after the 4 clothing drafts)",
+   "delivery": "pending (draft limit; first slot after 2027-01-01 05:26 MYT)",
    "send_first": true
   }
  ],
