@@ -5811,8 +5811,8 @@
    "caption": "Kurta Ammar light blue, simple tapi kemas",
    "plan": "output/test/kurta_ammar_beat/v4",
    "note": "Owner 2026-12-30: 'Up terus video kurta td'. The 5 draft slots were used at 05:21-05:24 MYT, so it waits for the first slot to reopen and goes before every other pending draft.",
-   "delivery": "pending (draft limit, first slot after 2026-12-31 05:22 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2026-12-31 05:26 MYT)",
+   "zernio_post": "6b3576e47430d81137647984"
   },
   {
    "date": "2026-12-31",
