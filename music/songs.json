@@ -41,7 +41,79 @@
      "lines 1-2, ends in the gap before line 3"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Theme music",
+      0.196
+     ],
+     [
+      "Background music",
+      0.1
+     ],
+     [
+      "Sad music",
+      0.091
+     ],
+     [
+      "Singing",
+      0.071
+     ],
+     [
+      "Tender music",
+      0.053
+     ],
+     [
+      "Soundtrack music",
+      0.037
+     ],
+     [
+      "Orchestra",
+      0.035
+     ],
+     [
+      "Wedding music",
+      0.031
+     ],
+     [
+      "Musical instrument",
+      0.027
+     ],
+     [
+      "Christmas music",
+      0.022
+     ]
+    ],
+    "raya_score": 0.047,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      10.0,
+      "Badari tulang telah berlalu",
+      0.18
+     ],
+     [
+      10.0,
+      20.0,
+      "Sahkan ku mati ku besar",
+      0.18
+     ],
+     [
+      20.0,
+      25.0,
+      "Tidak mungkin menjelangkan",
+      0.18
+     ],
+     [
+      25.0,
+      36.0,
+      "Suding ku kumaman hara bersama",
+      0.06
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798640434291.mp3",
@@ -51,14 +123,13 @@
    "beat_s": 0.767,
    "used": [],
    "tag": "L02",
-   "kind": "instrumental (no vocal found)",
+   "kind": "vocal (soft, Malay/Indonesian, inspirational: 'kita akan mempercayai perjuangan ... tenangkan dirimu, aku bersamamu'); not instrumental",
    "bpm": 78,
-   "mood": "steady mid-tempo instrumental, even loudness, warm tone",
+   "mood": "calm, hopeful, nasyid-like",
    "fits": [
     "smart shirts",
     "slacks",
-    "Jam",
-    "casual"
+    "kurta"
    ],
    "lines": [],
    "clean": [
@@ -68,7 +139,79 @@
      "end on a bar near 24 s with the fade"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Christian music",
+      0.339
+     ],
+     [
+      "Singing",
+      0.168
+     ],
+     [
+      "Christmas music",
+      0.13
+     ],
+     [
+      "Jingle bell",
+      0.088
+     ],
+     [
+      "Wedding music",
+      0.052
+     ],
+     [
+      "Musical instrument",
+      0.05
+     ],
+     [
+      "Gospel music",
+      0.037
+     ],
+     [
+      "Jingle (music)",
+      0.029
+     ],
+     [
+      "Independent music",
+      0.027
+     ],
+     [
+      "Orchestra",
+      0.021
+     ]
+    ],
+    "raya_score": 0.052,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      8.0,
+      "Kami akan mempercayai perjuangan, kita akan mempercayai perjuangan",
+      0.43
+     ],
+     [
+      8.0,
+      14.0,
+      "Jika jika jatuh terang",
+      0.43
+     ],
+     [
+      14.0,
+      21.0,
+      "Mungkin kita akan menerima keadaan",
+      0.43
+     ],
+     [
+      21.0,
+      27.0,
+      "Tenangkan dirimu, aku bersamamu",
+      0.43
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798640650470.mp3",
@@ -115,7 +258,79 @@
      "short: first two lines"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Singing",
+      0.126
+     ],
+     [
+      "Soul music",
+      0.117
+     ],
+     [
+      "Christian music",
+      0.107
+     ],
+     [
+      "Happy music",
+      0.08
+     ],
+     [
+      "Pop music",
+      0.054
+     ],
+     [
+      "Rhythm and blues",
+      0.048
+     ],
+     [
+      "Christmas music",
+      0.047
+     ],
+     [
+      "Independent music",
+      0.045
+     ],
+     [
+      "Gospel music",
+      0.039
+     ],
+     [
+      "Tender music",
+      0.025
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      5.0,
+      "Takkan siakan dia",
+      0.61
+     ],
+     [
+      5.0,
+      12.0,
+      "Belum tentu ada yang seperti dia",
+      0.61
+     ],
+     [
+      12.0,
+      18.0,
+      "Satu dunia tahu aku bahagia",
+      0.61
+     ],
+     [
+      18.0,
+      26.0,
+      "Banyak pasang mata saksinya",
+      0.61
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798640827039.mp3",
@@ -158,7 +373,103 @@
      "lines 1-2, ends in the gap at 21.2-23.4"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Soul music",
+      0.21
+     ],
+     [
+      "Singing",
+      0.079
+     ],
+     [
+      "Rhythm and blues",
+      0.076
+     ],
+     [
+      "Independent music",
+      0.057
+     ],
+     [
+      "Tender music",
+      0.052
+     ],
+     [
+      "Sad music",
+      0.05
+     ],
+     [
+      "Christian music",
+      0.048
+     ],
+     [
+      "Pop music",
+      0.033
+     ],
+     [
+      "Musical instrument",
+      0.025
+     ],
+     [
+      "Christmas music",
+      0.022
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      12.0,
+      "Ada titik-titik di ujung doa",
+      0.36
+     ],
+     [
+      12.0,
+      23.0,
+      "Mendoa kesalahan tanpa nutuk malam yang harus diisi nama",
+      0.36
+     ],
+     [
+      23.0,
+      29.0,
+      "Maka ku isi",
+      0.59
+     ],
+     [
+      29.0,
+      32.0,
+      "Dengan namamu",
+      0.59
+     ],
+     [
+      32.0,
+      35.0,
+      "Dengan namamu",
+      0.59
+     ],
+     [
+      35.0,
+      40.0,
+      "Nama lengkapmu, hurufnya ku hias",
+      0.59
+     ],
+     [
+      40.0,
+      46.0,
+      "Berjuta warna",
+      0.59
+     ],
+     [
+      46.0,
+      52.0,
+      "Sebisanya aku kamparkan juga",
+      0.59
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798641010282.mp3",
@@ -196,7 +507,91 @@
      "whole sound (two lines); fade after 'heart breaking'"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Christian music",
+      0.167
+     ],
+     [
+      "Jingle (music)",
+      0.162
+     ],
+     [
+      "Singing",
+      0.127
+     ],
+     [
+      "Christmas music",
+      0.057
+     ],
+     [
+      "Pop music",
+      0.049
+     ],
+     [
+      "Independent music",
+      0.039
+     ],
+     [
+      "Ringtone",
+      0.038
+     ],
+     [
+      "Soul music",
+      0.033
+     ],
+     [
+      "Happy music",
+      0.029
+     ],
+     [
+      "Gospel music",
+      0.018
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      3.0,
+      "Give all you've got",
+      0.31
+     ],
+     [
+      3.0,
+      6.0,
+      "Under the moonlight",
+      0.31
+     ],
+     [
+      6.0,
+      11.0,
+      "It's yours for the taking",
+      0.31
+     ],
+     [
+      12.0,
+      15.0,
+      "Don't turn around",
+      0.31
+     ],
+     [
+      15.0,
+      18.0,
+      "If you hear a sound",
+      0.31
+     ],
+     [
+      18.0,
+      23.0,
+      "It's just my heart breaking",
+      0.31
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798641397520.mp3",
@@ -234,7 +629,79 @@
      "one full line (the line repeats after)"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Christmas music",
+      0.16
+     ],
+     [
+      "Christian music",
+      0.111
+     ],
+     [
+      "Mantra",
+      0.094
+     ],
+     [
+      "Singing",
+      0.057
+     ],
+     [
+      "Jingle, tinkle",
+      0.051
+     ],
+     [
+      "Jingle bell",
+      0.046
+     ],
+     [
+      "Soul music",
+      0.035
+     ],
+     [
+      "Jingle (music)",
+      0.035
+     ],
+     [
+      "Gospel music",
+      0.025
+     ],
+     [
+      "Ding",
+      0.018
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      9.2,
+      "Di antara senyumanmu dan hujan di hari itu",
+      0.26
+     ],
+     [
+      9.2,
+      17.9,
+      "Aku tak tahu mana yang lebih indah",
+      0.26
+     ],
+     [
+      17.9,
+      26.9,
+      "Di antara senyumanmu dan hujan di hari itu",
+      0.26
+     ],
+     [
+      26.9,
+      35.9,
+      "Aku tak tahu ada yang lebih indah",
+      0.07
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798641565456.mp3",
@@ -286,7 +753,91 @@
     ]
    ],
    "caution": "The lafaz from 20.96 s names a real bride: never use that part.",
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Theme music",
+      0.271
+     ],
+     [
+      "Background music",
+      0.108
+     ],
+     [
+      "Television",
+      0.103
+     ],
+     [
+      "Speech",
+      0.093
+     ],
+     [
+      "Sad music",
+      0.053
+     ],
+     [
+      "Soundtrack music",
+      0.046
+     ],
+     [
+      "Tender music",
+      0.036
+     ],
+     [
+      "Video game music",
+      0.034
+     ],
+     [
+      "Singing",
+      0.024
+     ],
+     [
+      "Christian music",
+      0.019
+     ]
+    ],
+    "raya_score": 0.011,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      7.4,
+      "Gila waktunya, menikmah menggiru",
+      0.04
+     ],
+     [
+      7.4,
+      16.1,
+      "Mengalir, jahatkan risau",
+      0.04
+     ],
+     [
+      16.1,
+      21.4,
+      "Semuanya tak bersalah",
+      0.04
+     ],
+     [
+      21.4,
+      24.2,
+      "Saya terima nikahnya, noor isyafikan video Zani",
+      0.04
+     ],
+     [
+      24.2,
+      28.1,
+      "Dengan maskawenya, ringgit Malaysia, 120 ringgit selenai",
+      0.04
+     ],
+     [
+      28.1,
+      29.1,
+      "Saksikan.",
+      0.13
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798641639183.mp3",
@@ -296,14 +847,11 @@
    "beat_s": 0.382,
    "used": [],
    "tag": "L08",
-   "kind": "instrumental (no vocal in the first 40 s)",
+   "kind": "instrumental: flute, violin, accordion (raya / kenduri sound)",
    "bpm": 78,
-   "mood": "brighter, upbeat-ish groove",
+   "mood": "festive, traditional (raya)",
    "fits": [
-    "casual tees",
-    "joggers",
-    "cargo",
-    "polo"
+    "raya content only: kurta, baju melayu, samping"
    ],
    "lines": [],
    "clean": [
@@ -313,7 +861,55 @@
      "end on a bar near 24 s"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Flute",
+      0.138
+     ],
+     [
+      "Musical instrument",
+      0.075
+     ],
+     [
+      "Background music",
+      0.057
+     ],
+     [
+      "Violin, fiddle",
+      0.056
+     ],
+     [
+      "Wind instrument, woodwind instrument",
+      0.047
+     ],
+     [
+      "Theme music",
+      0.046
+     ],
+     [
+      "Wedding music",
+      0.042
+     ],
+     [
+      "Television",
+      0.037
+     ],
+     [
+      "Tender music",
+      0.03
+     ],
+     [
+      "Sad music",
+      0.021
+     ]
+    ],
+    "raya_score": 0.264,
+    "lyrics_first_60s": []
+   },
+   "raya": true
   },
   {
    "file": "ssstik.io_1798641980566.mp3",
@@ -330,7 +926,85 @@
    "lines": [],
    "clean": [],
    "excluded": "Explicit lyrics (slur and swearing at 3.5-15 s): not used for the brand. Tell the owner.",
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Afrobeat",
+      0.124
+     ],
+     [
+      "Rhythm and blues",
+      0.099
+     ],
+     [
+      "Singing",
+      0.086
+     ],
+     [
+      "Music of Africa",
+      0.084
+     ],
+     [
+      "Hip hop music",
+      0.042
+     ],
+     [
+      "Pop music",
+      0.034
+     ],
+     [
+      "Male singing",
+      0.028
+     ],
+     [
+      "Soul music",
+      0.024
+     ],
+     [
+      "Zing",
+      0.022
+     ],
+     [
+      "Song",
+      0.02
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      7.0,
+      "Don't slip, don't slip, cause a nigga might push up on it",
+      0.44
+     ],
+     [
+      7.0,
+      11.0,
+      "Don't really wanna lose this moment, while windows shopping you own it",
+      0.44
+     ],
+     [
+      11.0,
+      15.0,
+      "Don't put it down, don't fuck around",
+      0.44
+     ],
+     [
+      15.0,
+      18.0,
+      "I want you now, I want you now",
+      0.44
+     ],
+     [
+      20.0,
+      23.0,
+      "I don't wanna give you the wrong impression",
+      0.44
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798642075766.mp3",
@@ -338,7 +1012,9 @@
    "length_s": 111.6,
    "bpm_detected": 139.5,
    "beat_s": 0.43,
-   "used": [],
+   "used": [
+    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4"
+   ],
    "tag": "L10",
    "kind": "vocal, English rap/hip-hop ('look both ways before you cross my mind')",
    "bpm": 70,
@@ -371,7 +1047,85 @@
      "intro + first verse line, ends in the gap 14.4-22"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Soul music",
+      0.301
+     ],
+     [
+      "Reggae",
+      0.193
+     ],
+     [
+      "Speech",
+      0.075
+     ],
+     [
+      "Funk",
+      0.055
+     ],
+     [
+      "Rhythm and blues",
+      0.041
+     ],
+     [
+      "Jingle (music)",
+      0.039
+     ],
+     [
+      "Singing",
+      0.033
+     ],
+     [
+      "Happy music",
+      0.024
+     ],
+     [
+      "Swing music",
+      0.019
+     ],
+     [
+      "Independent music",
+      0.018
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      14.0,
+      "Oh, whatever goes around eventually comes back to you, so you gotta be careful, baby, and look both ways before you cross my mind.",
+      0.58
+     ],
+     [
+      40.2,
+      46.8,
+      "It ain't the same on the phone, no But everybody's got a goal, don't they?",
+      0.68
+     ],
+     [
+      46.8,
+      50.3,
+      "Yes we do So if you need a hero",
+      0.68
+     ],
+     [
+      50.3,
+      58.3,
+      "Just look in the mirror No one's gonna save you now",
+      0.68
+     ],
+     [
+      58.3,
+      60.3,
+      "So you better",
+      0.68
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798642155311.mp3",
@@ -410,7 +1164,54 @@
      "build-up 0-15.7 then the hook; end in the gap after 23.4"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Afrobeat",
+      0.116
+     ],
+     [
+      "Hip hop music",
+      0.081
+     ],
+     [
+      "Disco",
+      0.064
+     ],
+     [
+      "Ringtone",
+      0.048
+     ],
+     [
+      "Funk",
+      0.047
+     ],
+     [
+      "Speech",
+      0.044
+     ],
+     [
+      "Rhythm and blues",
+      0.042
+     ],
+     [
+      "Dance music",
+      0.039
+     ],
+     [
+      "Funny music",
+      0.032
+     ],
+     [
+      "Sampler",
+      0.031
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": []
+   }
   },
   {
    "file": "ssstik.io_1798642263646.mp3",
@@ -420,7 +1221,7 @@
    "beat_s": 0.548,
    "used": [],
    "tag": "L12",
-   "kind": "instrumental, short (15.5 s, fades at 13)",
+   "kind": "instrumental R&B, short",
    "bpm": 55,
    "mood": "dark, calm",
    "fits": [
@@ -435,7 +1236,54 @@
      "only for videos under 14 s"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Rhythm and blues",
+      0.186
+     ],
+     [
+      "Pop music",
+      0.09
+     ],
+     [
+      "Singing",
+      0.051
+     ],
+     [
+      "Speech",
+      0.034
+     ],
+     [
+      "Soul music",
+      0.024
+     ],
+     [
+      "Music of Asia",
+      0.023
+     ],
+     [
+      "Zing",
+      0.017
+     ],
+     [
+      "Hip hop music",
+      0.017
+     ],
+     [
+      "Afrobeat",
+      0.012
+     ],
+     [
+      "Electronic music",
+      0.012
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": []
+   }
   },
   {
    "file": "ssstik.io_1798642612371.mp3",
@@ -466,7 +1314,109 @@
     ]
    ],
    "caution": "No clear gap between lines in the first 34 s: pick it only if a natural pause is found (check the energy curve), else skip.",
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Singing",
+      0.227
+     ],
+     [
+      "Music of Asia",
+      0.098
+     ],
+     [
+      "Pop music",
+      0.083
+     ],
+     [
+      "Independent music",
+      0.064
+     ],
+     [
+      "Christian music",
+      0.038
+     ],
+     [
+      "Musical instrument",
+      0.035
+     ],
+     [
+      "Speech",
+      0.031
+     ],
+     [
+      "Country",
+      0.021
+     ],
+     [
+      "Rock music",
+      0.021
+     ],
+     [
+      "Wedding music",
+      0.02
+     ]
+    ],
+    "raya_score": 0.02,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      4.0,
+      "Tidak ada diriku",
+      0.58
+     ],
+     [
+      4.0,
+      8.0,
+      "Tidak ku berkenaan mencari",
+      0.58
+     ],
+     [
+      8.0,
+      12.0,
+      "Harapan yang kita inginkan",
+      0.58
+     ],
+     [
+      12.0,
+      16.0,
+      "Dari kelinya sang surya",
+      0.58
+     ],
+     [
+      16.0,
+      21.0,
+      "Hingga tenggelam",
+      0.58
+     ],
+     [
+      21.0,
+      25.0,
+      "Dan ku ini cinta sejati",
+      0.58
+     ],
+     [
+      25.0,
+      30.0,
+      "Tidur-tidur ini, hanapkan hati",
+      0.78
+     ],
+     [
+      30.0,
+      35.0,
+      "Janganlah kau bersedih",
+      0.78
+     ],
+     [
+      35.0,
+      41.0,
+      "Lepaskanlah hatimu",
+      0.78
+     ]
+    ]
+   }
   },
   {
    "file": "ssstik.io_1798643669157.mp3",
@@ -475,17 +1425,14 @@
    "bpm_detected": 97.5,
    "beat_s": 0.615,
    "used": [
-    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4"
+    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4 (replaced)"
    ],
    "tag": "L14",
-   "kind": "instrumental (22.9 s)",
+   "kind": "instrumental: accordion folk tune (irama raya / joget)",
    "bpm": 97,
-   "mood": "light, bright, cheerful",
+   "mood": "festive raya",
    "fits": [
-    "casual tees",
-    "polo",
-    "shorts",
-    "light colours"
+    "raya content only: kurta, baju melayu, samping"
    ],
    "lines": [],
    "clean": [
@@ -495,7 +1442,56 @@
      "whole sound with the fade"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Accordion",
+      0.273
+     ],
+     [
+      "Folk music",
+      0.077
+     ],
+     [
+      "Musical instrument",
+      0.061
+     ],
+     [
+      "Traditional music",
+      0.048
+     ],
+     [
+      "Music of Latin America",
+      0.034
+     ],
+     [
+      "Middle Eastern music",
+      0.028
+     ],
+     [
+      "Soundtrack music",
+      0.026
+     ],
+     [
+      "Swing music",
+      0.025
+     ],
+     [
+      "Funny music",
+      0.022
+     ],
+     [
+      "Video game music",
+      0.017
+     ]
+    ],
+    "raya_score": 0.415,
+    "lyrics_first_60s": []
+   },
+   "raya": true,
+   "note": "Owner 2026-12-31: 'jangan lagu raya g letak kt tshirt, tak kena tu'. It was put on the Advo tee by mistake and replaced by L10."
   },
   {
    "file": "ssstik.io_1798643921370.mp3",
@@ -505,13 +1501,10 @@
    "beat_s": 0.432,
    "used": [],
    "tag": "L15",
-   "kind": "instrumental (18.8 s), very quiet master (-31 LUFS; music_mix loudnorm lifts it)",
+   "kind": "vocal, English, very quiet master; the transcript reads an explicit line ('... baddest b**** in the neighborhood')",
    "bpm": 70,
    "mood": "soft, calm",
-   "fits": [
-    "Jam",
-    "smart shirts"
-   ],
+   "fits": [],
    "lines": [],
    "clean": [
     [
@@ -520,7 +1513,80 @@
      "whole sound"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Pop music",
+      0.117
+     ],
+     [
+      "Music of Asia",
+      0.112
+     ],
+     [
+      "Speech",
+      0.105
+     ],
+     [
+      "Singing",
+      0.033
+     ],
+     [
+      "Rhythm and blues",
+      0.032
+     ],
+     [
+      "Bird",
+      0.032
+     ],
+     [
+      "Exciting music",
+      0.029
+     ],
+     [
+      "Animal",
+      0.022
+     ],
+     [
+      "Inside, small room",
+      0.015
+     ],
+     [
+      "Dance music",
+      0.013
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      7.2,
+      "And so I'm the baddest bitch in the neighborhood",
+      0.39
+     ],
+     [
+      7.2,
+      11.5,
+      "And I don't wanna be so bad and without you by",
+      0.39
+     ],
+     [
+      11.5,
+      14.1,
+      "Come closer to me",
+      0.39
+     ],
+     [
+      14.1,
+      18.6,
+      "And if it wasn't you, I'd have been on it before",
+      0.39
+     ]
+    ]
+   },
+   "caution": "Possible explicit English lyric at 0-7 s: do not use until the owner confirms it is clean."
   },
   {
    "file": "ssstik.io_1798644393189.mp3",
@@ -530,7 +1596,7 @@
    "beat_s": 0.647,
    "used": [],
    "tag": "L16",
-   "kind": "instrumental (27.9 s)",
+   "kind": "instrumental R&B (no vocal found)",
    "bpm": 93,
    "mood": "mid-tempo, darker warm tone",
    "fits": [
@@ -547,7 +1613,57 @@
      "end on a bar near 24.5 s"
     ]
    ],
-   "start_default": 0.0
+   "start_default": 0.0,
+   "study": {
+    "date": "2026-12-31",
+    "tags": [
+     [
+      "Rhythm and blues",
+      0.176
+     ],
+     [
+      "Zing",
+      0.061
+     ],
+     [
+      "Soul music",
+      0.048
+     ],
+     [
+      "Singing",
+      0.044
+     ],
+     [
+      "Hip hop music",
+      0.043
+     ],
+     [
+      "Pop music",
+      0.033
+     ],
+     [
+      "Sad music",
+      0.025
+     ],
+     [
+      "Independent music",
+      0.023
+     ],
+     [
+      "Static",
+      0.02
+     ],
+     [
+      "Tender music",
+      0.019
+     ]
+    ],
+    "raya_score": 0,
+    "lyrics_first_60s": []
+   }
   }
+ ],
+ "notes": [
+  "2026-12-31: every song studied with tools/song_study.py (AudioSet genre/instrument tags + whisper medium lyrics, first 60 s). Songs with raya: true go only on raya content (kurta, baju melayu, samping)."
  ]
 }

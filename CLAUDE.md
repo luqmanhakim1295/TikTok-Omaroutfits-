@@ -88,6 +88,14 @@ biasa" / "cam biasa" means: follow all of these.
    above or beside the pocket) and ends with it fully inside. Never start
    with the phone already at or half in the pocket, and never cut before
    it is in. Check the first and last frames of the cut.
+   **The same for every action: show it succeed, never a fumble** (owner,
+   2026-12-31, Zeke windbreaker: "kalau ada part tarik zip, ambil yg dia
+   successful tarik sampai atas ... g ambik part sangkut nak tarik buat apa
+   ... kena tengok dari pandangan mata manusia, common sense kena ada"). A
+   zip cut shows the zip going up smoothly all the way to the top; a button
+   gets done; a sleeve ends rolled. Never use the part where he fumbles, the
+   zip snags or he tries again. Look at the window at 5 fps as a viewer
+   would before picking it.
 2f. **Every video shows front, left side, right side and back** (owner:
    "video wajib ada depan kiri kanan belakang shoot"). At least one wide
    cut (whole body / full trousers) of each of the four angles: front, his
@@ -173,6 +181,24 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   **0.5x**), motion-interpolated to 60 fps. Pick windows whose single
   movement fits in len x speed of source time (a 2 s cut shows 1.2 s of
   footage). Check a moving hand at 100 % for interpolation smears.
+- **Varied scenes, every clip in the folder** (owner, 2026-12-31: "kurta
+  ammar tu ada je lagi shot scene yg ko tak guna, sebab cara ko pilih scene
+  tu nampak bosan ... kena guna scene berbeza bg nampak video ada soul ...
+  berapa kali dah aku ulang, kena ada soul"). Before picking, make a contact
+  sheet of EVERY clip in the folder and list what each offers. Then build
+  the video like a short story, mixing shot sizes cut to cut:
+  - product alone (hanger / flat lay) -> a hand doing something with the
+    garment (buttoning, zipping all the way, rolling a sleeve, smoothing the
+    collar, hand on the chest) -> the full look -> mid shots (mouth to
+    thigh: crossed arms, hand into a pocket, adjusting the watch or sleeve)
+    -> the four wide angles -> a calm closing pose;
+  - never two cuts of the same size or the same clip back to back, and at
+    most 4 cuts (the four wide angles) from the main tripod clip; the rest
+    from the other clips (mid shots, hand-held close-ups);
+  - prefer moments with feeling: a slow turn, a hand passing over the
+    fabric, a look down at the cuff, a small step; skip plain standing.
+  Check the finished cut list against this before rendering, and say in the
+  report which clips each video used.
 - **Cuts follow the song**: on beats (`tools/beatsync.py beats`) near the
   lyric line starts (`tools/lyric_times.py`, local, no credits). The video
   ends in a gap between lyric lines with a fade (never inside a word).
@@ -209,6 +235,14 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   song from 0. Take a later stretch only when it is clearly the best part,
   and say so (and its start time) in the report. Skip songs marked
   `excluded` (explicit lyrics) and the parts marked `caution`.
+  **Study every song properly** (owner, 2026-12-31: "Lagu kena study betul2
+  ... jangan lagu raya g letak kt tshirt, tak kena tu"): run
+  `tools/song_study.py` on new songs (genre, instruments and mood per 10 s,
+  plus the lyrics) and read its result in `songs.json` `study` before
+  picking; never judge a song by tempo and loudness alone. Songs marked
+  `raya: true` (accordion / flute / violin folk, kenduri or raya feel, raya
+  words) go only on raya content (kurta, baju melayu, samping), never on
+  tees, jeans, slacks, joggers, jackets or Jam.
 - **No voice-over and no ElevenLabs songs** (owner, 2026-12-30: "lepasni
   stop dulu voice over, fokus video lagu yg aku upload je"). Every video uses
   a song from the owner's list; if too few songs fit, reuse the least used
