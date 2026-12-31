@@ -35,7 +35,10 @@ stretched to len, so pick windows whose one movement fits in len*speed.
 fit, top at the nose line, x on the shoulders), side / back (top from
 "tops", torso mask), detail (full frame or "top"/"ch"/"cx" crop), and for
 seluar every wide view is tracked on the legs. Optional per cut: "top",
-"ch", "cx", "dx" (shift the crop), "motion" (override), "dip" (dip
+"ch", "cx", "dx" (shift the crop), "motion" (override), "stab"
+(tools/stabilise.py on/off; on by default for detail cuts, owner 2027-01-01
+"jangan gegar"; it zooms ~6 %),
+"rotate" (degrees, at most 3, to level a tilted collar), "dip" (dip
 to black INTO this cut), "track": true (let the crop follow the body; off by
 default). The wide crop is STATIC per cut (owner, 2026-12-31: the tracked
 crop jittered left and right): the tracker's median x, then only the eased
@@ -71,19 +74,49 @@ def slow(k, c):
     if os.path.exists(dst) and os.path.getsize(dst) > 0 and c.get("_keep", True):
         return dst
     d = c["len"] * sp + 0.05
-    vf = (f"scale=-2:2160:flags=lanczos," if f < 1 else "") + f"setpts=PTS/{sp}" + (",minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
-                               if sp < 0.99 else ",fps=60")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{c['start']:.3f}", "-t", f"{d:.3f}",
-                    "-i", os.path.join(raw, c["clip"]), "-an", "-vf", vf, "-t", f"{c['len']:.3f}",
+    src, ss, pre = os.path.join(raw, c["clip"]), c["start"], ""
+    sc = f"scale=-2:2160:flags=lanczos," if f < 1 else ""
+    if stab_of(c):
+        # Hand-held close-ups wobble, and the slow motion makes it worse (owner,
+        # 2027-01-01: "Tak nak video jadi gegar gegar"). tools/stabilise.py
+        # follows the whole picture (vidstab locked onto the moving hand).
+        m = min(0.5, ss)
+        tmp = os.path.join(work, "slow", f"c{k}_src.mp4")
+        r = subprocess.run([py, os.path.join(here, "stabilise.py"), src, f"{ss - m:.3f}", f"{d + 2 * m:.3f}", tmp,
+                            *(["--scale", "2160"] if f < 1 else [])], check=True, capture_output=True, text=True)
+        print("stab cut", k, r.stdout.strip().splitlines()[-1])
+        src, ss, sc = tmp, m, ""
+    rot = float(c.get("rotate", 0))
+    if rot:
+        # level a slightly tilted collar / placket (at most 3 degrees): rotate,
+        # then zoom just enough to hide the corners
+        import math
+        a = math.radians(max(-3.0, min(3.0, rot)))
+        z = math.cos(a) + (16 / 9) * abs(math.sin(a))
+        W, H = e.probe(os.path.join(raw, c["clip"]))[:2]
+        W, H = (int(round(W * f / 2)) * 2, int(round(H * f / 2)) * 2)
+        pre += (f"rotate={a:.5f}:ow=iw:oh=ih:bilinear=1,scale={int(W * z / 2) * 2 + 2}:{int(H * z / 2) * 2 + 2}:flags=lanczos,"
+                f"crop={W}:{H},")
+    vf = sc + pre + f"setpts=PTS/{sp}" + (",minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+                                         if sp < 0.99 else ",fps=60")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss:.3f}", "-t", f"{d:.3f}",
+                    "-i", src, "-an", "-vf", vf, "-t", f"{c['len']:.3f}",
                     "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", dst], check=True)
+    if stab_of(c):
+        os.remove(tmp)
     return dst
+
+
+def stab_of(c):
+    """Stabilise hand-held detail cuts by default; "stab": true/false overrides."""
+    return bool(c.get("stab", c.get("view") == "detail"))
 
 
 # The slow clips depend on start/len/speed: a changed spec must not reuse old ones.
 sig = os.path.join(work, "slow", "spec.json")
 old = json.load(open(sig)) if os.path.exists(sig) else []
 for k, c in enumerate(cuts):
-    key = [c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))]
+    key = [c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6)), stab_of(c), c.get("rotate", 0)]
     c["_f"] = scale_of(c["clip"])
     # pixel values in the spec are in SOURCE pixels: bring them to the slow clip
     for kk in ("top", "ch", "cx", "dx"):
@@ -92,7 +125,8 @@ for k, c in enumerate(cuts):
     c["_keep"] = k < len(old) and old[k] == key
 with ThreadPoolExecutor(3) as ex:
     list(ex.map(lambda kc: slow(*kc), enumerate(cuts)))
-json.dump([[c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))] for c in cuts], open(sig, "w"))
+json.dump([[c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6)), stab_of(c), c.get("rotate", 0)]
+           for c in cuts], open(sig, "w"))
 
 def xeval(expr, t):
     """Value of our own piecewise-linear ffmpeg x expression at time t."""

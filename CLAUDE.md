@@ -125,6 +125,28 @@ biasa" / "cam biasa" means: follow all of these.
    Laplacian of every cut. Any cut far below the others of the same video
    (e.g. 10 vs 400+) is blurred: look at a 100 % crop and replace or drop
    it before sending.
+   **No shaky cuts, no blurred parts** (owner, 2027-01-01, after the 1/1
+   batch: "Tak nak video jadi gegar gegar, jangan ambil part blur"). The
+   hand-held close-ups wobbled (measured p90 3-8.7 px against 0.3-2 for the
+   tripod; the slow motion makes a wobble worse). For every close-up:
+   - pick the window with `python3 tools/shake.py --scan clip t0 t1 --win
+     <len x speed>`: the steadiest windows first, flagged SHAKY (p90 > 2.5 px)
+     or SOFT (Laplacian under 0.35 x the clip's median); never a SHAKY or SOFT
+     window when the clip has an ok one with the same action;
+   - soul_edit stabilises detail cuts by default (`tools/stabilise.py`, follows
+     the whole picture, ~6 % zoom; "stab": false to turn it off). It fixes
+     camera wobble, not a hand or arm jerking across the frame: such a window
+     still needs replacing;
+   - after the render run `python3 tools/shake.py --plan "<scenes>" --dir raw`
+     and `shake.py` on the slow clips (`work/slow/c<k>.mp4`, must read ok), and
+     look at the cut at 5 fps for a jerky move.
+   **Collar and placket shots must be straight** (same message: "Kalau ada
+   part collar tu ambil yang tak senget"): the placket runs vertical and the
+   collar sits level (symmetric about the centre line), not tilted by a
+   hand-held camera at an angle (Kurta Attiq c10's button close-ups showed
+   the placket slanting). Check the check-sheet frame with a vertical guide;
+   pick a level window, or level a tilt of at most 3 degrees with
+   `"rotate": <deg>` in the soul_edit cut; never use a visibly tilted collar.
 4. **15 seconds or less**, 1080x1920.
 5. **No repeated scenes.** Every cut is a different shot or angle; don't
    put two similar shots back to back.
