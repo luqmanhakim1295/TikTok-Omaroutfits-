@@ -2,8 +2,8 @@
 Kurta Ammar v4 test: "guna style ni untuk semua video lepas ni").
 
 Slow motion that follows the song: every cut's source window is played at
-0.6x (intro and ending 0.5x) and motion-interpolated to 60 fps, about 8 cuts
-of 2-3.3 s on the song's beats / lyric phrases, an eased 5 % zoom that
+0.6x (intro and ending 0.5x) and motion-interpolated to 60 fps, cuts of
+1.5-2.0 s (never over 2 s, owner 2027-01-01) on the song's beats / lyric phrases, an eased 5 % zoom that
 alternates in and out, quick dips through black on the product-to-worn
 reveals, wide cuts framed up to the NOSE (never the eyes) and down to the
 shoes, a big centred headline on the intro, no feature labels, no raya/bulan
@@ -58,6 +58,9 @@ g = spec.get("garment", "baju")
 os.makedirs(os.path.join(work, "slow"), exist_ok=True)
 cuts = spec["cuts"]
 py = sys.executable
+_long = [k for k, c in enumerate(cuts) if c["len"] > 2.05]
+if _long:
+    sys.exit(f"cuts {_long} are over 2 s: the owner's maximum per scene is 2 s (2027-01-01); use 1.5-2.0 s on the beats")
 
 
 def scale_of(clip):

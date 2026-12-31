@@ -251,7 +251,9 @@ Every video (4 clothing + 1 Jam) is made in the soul style of CLAUDE.md:
    clearly better. No voice-over, no ElevenLabs songs (owner 2026-12-30).
    Too few fitting songs: reuse the least used one and ask for more.
 2. Choose the stretch (from a lyric line start, under 25 s, ending in a gap
-   between lines) and its beat grid; set the cut lengths on those beats.
+   between lines) and its beat grid; set the cut lengths on those beats:
+   every cut 1.5-2.0 s (whole beats in that range), never over 2 s (owner
+   2027-01-01), about 9-12 cuts.
 3. Pick the windows (hanger/flat-lay intro if the folder has one, the four
    angles, 2-3 close-ups with an action), then `tools/soul_edit.py`. Close-ups:
    the steadiest, sharp window from `tools/shake.py --scan` (no SHAKY/SOFT);

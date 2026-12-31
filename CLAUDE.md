@@ -207,11 +207,19 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
 - **Build with `tools/soul_edit.py spec.json rawdir out.mp4 workdir`** (spec
   format in its docstring). It does the slow motion, framing, zoom, dips,
   headline and watermark; mix the song after it with `tools/music_mix.py`.
-- **Slow pace, real slow motion**: about 8 cuts of 2-3.3 s, under 25 s in all.
-  Each cut's source window plays at **0.6x** (the intro and the ending
+- **Scene length 1.5-2 s, never over 2 s** (owner, 2027-01-01: "1 scene tu
+  jangan lama sangat, max 2 saat dah cukup. Walaupun ikut beat music tapi
+  jangan slow dan jangan laju sangat"). Every cut is 1.5-2.0 s: the number
+  of whole beats that lands in that range (about 3 beats at 90-110 bpm, 2
+  beats at 60-80 bpm). Not slower (no 2.5-3.3 s cuts any more) and not
+  faster (no 1-beat or sub-1.5 s cuts); keep the pace even through the
+  video. About 9-12 cuts, under 25 s in all; the length still follows the
+  song's clean stretch. soul_edit refuses a cut over 2.05 s.
+- **Real slow motion**: each cut's source window plays at **0.6x** (the intro and the ending
   **0.5x**), motion-interpolated to 60 fps. Pick windows whose single
   movement fits in len x speed of source time (a 2 s cut shows 1.2 s of
-  footage). Check a moving hand at 100 % for interpolation smears.
+  footage, a 1.6 s cut 0.96 s; the intro and ending at 0.5x show 1 s and
+  0.8 s): pick short, complete moves. Check a moving hand at 100 % for interpolation smears.
 - **Varied scenes, every clip in the folder** (owner, 2026-12-31: "kurta
   ammar tu ada je lagi shot scene yg ko tak guna, sebab cara ko pilih scene
   tu nampak bosan ... kena guna scene berbeza bg nampak video ada soul ...
