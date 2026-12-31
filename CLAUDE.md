@@ -242,7 +242,13 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   lyric line starts (`tools/lyric_times.py`, local, no credits). The video
   ends in a gap between lyric lines with a fade (never inside a word).
   Never fast cuts, punches or whip-zooms ("teruknya ... jangan laju2").
-- **Zoom in / out**: an eased 5 % zoom on every cut, alternating in and out,
+- **Zoom in / out, plenty of it** (owner, 2027-01-01: "Banyakkan main zoom in
+  out supaya video nampak hidup"): an eased 10 % zoom on every wide cut and
+  12 % on close-ups (was 5 %), alternating in and out, still smooth (eased,
+  never a snap or whip-zoom); trousers anchored at the bottom (shoes stay),
+  shirts centred (the top moves from the nose towards the mouth, never up to
+  the eyes). Leave room for it when framing: the tight end of the zoom must
+  still read as the outfit (rule 6b),
   ending on a slow push-in (soul_edit does it). The crop never pans left or
   right inside a cut (rule 1a, static camera).
 - **Product-to-worn reveal**: where the folder has hanger or flat-lay

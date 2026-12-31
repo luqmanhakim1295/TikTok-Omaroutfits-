@@ -3,7 +3,7 @@ Kurta Ammar v4 test: "guna style ni untuk semua video lepas ni").
 
 Slow motion that follows the song: every cut's source window is played at
 0.6x (intro and ending 0.5x) and motion-interpolated to 60 fps, cuts of
-1.5-2.0 s (never over 2 s, owner 2027-01-01) on the song's beats / lyric phrases, an eased 5 % zoom that
+1.5-2.0 s (never over 2 s, owner 2027-01-01) on the song's beats / lyric phrases, an eased 10 % zoom (12 % on close-ups) that
 alternates in and out, quick dips through black on the product-to-worn
 reveals, wide cuts framed up to the NOSE (never the eyes) and down to the
 shoes, a big centred headline on the intro, no feature labels, no raya/bulan
@@ -138,8 +138,15 @@ def xeval(expr, t):
                        "max": max, "min": min, "t": t}))
 
 
-zin = {"baju": "push_top5", "seluar": "push_bottom5"}.get(g, "push_soft5")
-zout = {"baju": "pull_top5", "seluar": "pull_bottom5"}.get(g, "pull_soft5")
+# Eased zoom per cut, alternating in / out (owner, 2027-01-01: "Banyakkan main
+# zoom in out supaya video nampak hidup"): 10 % on wide cuts, 12 % on
+# close-ups (was 5 %); "zoom" / "zoom_detail" in the spec override.
+zw, zd = int(spec.get("zoom", 10)), int(spec.get("zoom_detail", 12))
+# trousers: anchored at the bottom (the shoes stay, the top moves down over
+# the shirt); shirts: centred, so the top only moves from the nose towards the
+# mouth (never up to the eyes) and the shoes lose ~5 % at most
+anc = {"seluar": "bottom"}.get(g, "soft")
+zin, zout = f"push_{anc}{zw}", f"pull_{anc}{zw}"
 plan, wide = [], []
 for k, c in enumerate(cuts):
     clip = f"c{k}.mp4"; path = os.path.join(work, "slow", clip)
@@ -150,7 +157,7 @@ for k, c in enumerate(cuts):
     stop = {kk: int(round(v * sf)) for kk, v in spec.get("tops", {}).items()}
     sch = {kk: int(round(v * sf)) for kk, v in spec.get("ch", {}).items()}
     if view == "detail":
-        mot = c.get("motion", "push_soft5" if zoom_in else "pull_soft5")
+        mot = c.get("motion", f"push_soft{zd}" if zoom_in else f"pull_soft{zd}")
         ch = int(c.get("ch", H)); top = int(c.get("top", 0))
         plan.append([clip, 0, c["len"], top, int(c.get("cx", W // 2)), ch, mot])
         continue

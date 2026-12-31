@@ -273,6 +273,14 @@ MOTIONS = {
     "snap": ("if(lt(on,8),1+0.14*pow(1-on/8,2),1+0.02*(on-8)/F)",
              "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
 }
+# Stronger eased zooms for the soul style (owner, 2027-01-01: "Banyakkan main
+# zoom in out supaya video nampak hidup"): push_<anchor><pct> / pull_<anchor><pct>.
+_ANCH = {"top": ("iw/2-iw/zoom/2", "0"), "soft": ("iw/2-iw/zoom/2", "ih/2-ih/zoom/2"),
+         "bottom": ("iw/2-iw/zoom/2", "ih-ih/zoom")}
+for _pct in (10, 12, 15):
+    for _a, (_x, _y) in _ANCH.items():
+        MOTIONS[f"push_{_a}{_pct}"] = (f"1+{_pct / 100:.2f}*(on/F)*(on/F)*(3-2*on/F)", _x, _y)
+        MOTIONS[f"pull_{_a}{_pct}"] = (f"1+{_pct / 100:.2f}*(1-(on/F)*(on/F)*(3-2*on/F))", _x, _y)
 MOTION_ORDER = ["zoom_in", "zoom_out", "pan_down", "zoom_in", "pan_up"]
 # ffmpeg xfade transitions used in turn between cuts.
 TRANSITIONS = ["zoomin", "smoothleft", "hblur", "smoothup", "smoothright", "fadeblack"]
