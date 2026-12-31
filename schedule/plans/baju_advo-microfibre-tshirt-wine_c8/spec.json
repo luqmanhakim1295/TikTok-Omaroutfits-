@@ -12,57 +12,62 @@
   {
    "clip": "IMG_0693.MOV",
    "start": 64.7,
-   "len": 3.715,
    "view": "front",
-   "speed": 0.5
+   "speed": 0.5,
+   "len": 3.228
   },
   {
    "clip": "IMG_0695.MOV",
-   "start": 19.9,
-   "len": 2.465,
-   "view": "detail"
+   "start": 20.3,
+   "view": "detail",
+   "len": 2.577
   },
   {
    "clip": "IMG_0693.MOV",
    "start": 83.4,
-   "len": 2.46,
-   "view": "side"
-  },
-  {
-   "clip": "IMG_0693.MOV",
-   "start": 139.4,
-   "len": 3.08,
-   "view": "back"
+   "view": "side",
+   "len": 2.601,
+   "ch": 1640
   },
   {
    "clip": "IMG_0695.MOV",
    "start": 26.7,
-   "len": 2.46,
    "view": "detail",
    "top": 380,
-   "ch": 1540
+   "ch": 1540,
+   "len": 2.577
   },
   {
    "clip": "IMG_0693.MOV",
-   "start": 92.2,
-   "len": 2.46,
-   "view": "side"
+   "start": 139.4,
+   "view": "back",
+   "len": 2.589
+  },
+  {
+   "clip": "IMG_0695.MOV",
+   "start": 128.0,
+   "view": "detail",
+   "len": 2.543,
+   "top": 400,
+   "ch": 1520
+  },
+  {
+   "clip": "IMG_0693.MOV",
+   "start": 94.0,
+   "view": "side",
+   "len": 2.635,
+   "cx": 645,
+   "ch": 1500
   },
   {
    "clip": "IMG_0695.MOV",
    "start": 173.5,
-   "len": 3.08,
    "view": "detail",
    "top": 320,
-   "ch": 1600
-  },
-  {
-   "clip": "IMG_0693.MOV",
-   "start": 77.5,
-   "len": 3.08,
-   "view": "front",
-   "speed": 0.5
+   "ch": 1600,
+   "speed": 0.5,
+   "len": 2.75
   }
  ],
- "trim": 22.8
+ "trim": 21.5
 }

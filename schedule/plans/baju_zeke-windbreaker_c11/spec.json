@@ -9,67 +9,64 @@
  "cuts": [
   {
    "clip": "IMG_0203-2.mov",
-   "start": 330.0,
+   "start": 327.7,
    "len": 3.5,
    "view": "front",
    "speed": 0.5,
    "ch": 3700
   },
   {
-   "clip": "IMG_0739.MOV",
-   "start": 36.0,
-   "len": 2.33,
-   "view": "detail"
+   "clip": "IMG_0205.MOV",
+   "start": 44.1,
+   "view": "detail",
+   "len": 2.333
   },
   {
    "clip": "IMG_0203-2.mov",
    "start": 375.4,
-   "len": 2.33,
+   "len": 2.334,
    "view": "side",
    "top": 320
   },
   {
+   "clip": "IMG_0205.MOV",
+   "start": 118.2,
+   "view": "detail",
+   "len": 2.333
+  },
+  {
    "clip": "IMG_0203-2.mov",
    "start": 460.9,
-   "len": 2.33,
+   "len": 2.917,
    "view": "back",
    "top": 300
   },
   {
    "clip": "IMG_0205.MOV",
-   "start": 255.0,
-   "len": 2.91,
-   "view": "detail"
-  },
-  {
-   "clip": "IMG_0203-2.mov",
-   "start": 357.0,
-   "len": 2.33,
-   "view": "front",
-   "ch": 3700
+   "start": 101.7,
+   "view": "detail",
+   "len": 2.333
   },
   {
    "clip": "IMG_0739.MOV",
-   "start": 42.4,
-   "len": 2.91,
+   "start": 36.0,
+   "len": 2.917,
    "view": "detail"
   },
   {
    "clip": "IMG_0203-2.mov",
    "start": 439.9,
-   "len": 2.92,
+   "len": 2.933,
    "view": "side",
    "top": 300,
    "ch": 3072
   },
   {
-   "clip": "IMG_0203-2.mov",
-   "start": 349.2,
-   "len": 2.94,
-   "view": "front",
+   "clip": "IMG_0205.MOV",
+   "start": 255.0,
+   "view": "detail",
    "speed": 0.5,
-   "top": 390,
-   "ch": 3420
+   "len": 2.9
   }
  ],
  "trim": 24.5

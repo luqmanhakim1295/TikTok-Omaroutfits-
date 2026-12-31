@@ -5831,9 +5831,17 @@
    "draft_file": "~/omar_drafts/seluar_zeke-white-slack_c12_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Slack Zeke putih, kemas sambut tahun baru",
    "plan": "schedule/plans/seluar_zeke-white-slack_c12/spec.json",
-   "note": "7 cuts on the 108 bpm grid near the line phrases: front (crossed arms, leg cross) 0.5x, pocket close-up, left side (pulling the fabric at the thigh), back (hand to back), seated with phone + leg cross, right side (hand in pocket, one step), front ending (hand in pocket, leg cross) 0.5x. Right side moved from 116.3 to 117.6 s (body off the crop at the start of the turn, -48 px). Centre 20/6/2/0/-2.",
-   "delivery": "tiktok-draft (sent 2026-12-31 05:32 MYT)",
-   "zernio_post": "6b35787640aeed41d0a70cf0"
+   "note": "7 cuts on the L06 grid: front crossed feet (0.5x, headline, IMG_0262), hand into the side pocket close-up (IMG_0263 35.55; no boxer band), right side (IMG_0262), phone out and sitting down on the stool (IMG_0264, top 1000 so the face stays out), back with a hand pulling the fabric at the hip (IMG_0265), seated with the phone (IMG_0264), side with a hand in the pocket ending (0.5x). Rejected: IMG_0263 41.6 and 69-80 (boxer band shows), IMG_0265 102.9 (side step, cannot be centred).",
+   "delivery": "redone file sent to the owner in chat 2026-12-31; the earlier TikTok draft (tiktok-draft (sent 2026-12-31 05:32 MYT)) is the old version",
+   "zernio_post": "6b35787640aeed41d0a70cf0",
+   "scenes": "IMG_0262 258.30-259.44 front (0.5x); IMG_0263 35.55-36.88 detail; IMG_0262 130.40-131.73 side; IMG_0264 46.70-48.04 detail; IMG_0265 50.20-51.86 back; IMG_0264 63.00-64.67 detail; IMG_0262 117.60-118.94 side (0.5x)",
+   "clips_used": [
+    "IMG_0262.MOV",
+    "IMG_0263.MOV",
+    "IMG_0264.MOV",
+    "IMG_0265.MOV"
+   ],
+   "redo": "2026-12-31 redo after the owner's \"kena ada soul\" feedback: varied scenes from every clip, at most 4 cuts from the main tripod clip, successful actions only. Replaces the draft sent earlier (tiktok-draft (sent 2026-12-31 05:32 MYT))."
   },
   {
    "date": "2026-12-31",
@@ -5852,9 +5860,16 @@
    "draft_file": "~/omar_drafts/baju_zeke-windbreaker_c11_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Windbreaker Zeke, ringan untuk hujan hujung tahun",
    "plan": "schedule/plans/baju_zeke-windbreaker_c11/spec.json",
-   "note": "9 cuts: zip up (0.5x), hand into the side pocket, right side (cuff), back, hand across the chest logo, front pulling the hem, hem pull close-up, left side (439.9, crop to below the knee so the leaning body stays centred), front hands in pockets (0.5x). Nose-level tops (eyes checked out), fronts down to the shoes. Phone-into-pocket at 399-404 not used (phone never fully in). Centre 5/17/-2/-5/-8/-10.",
-   "delivery": "tiktok-draft (sent 2026-12-31 05:33 MYT)",
-   "zernio_post": "6b3578a7676a4a3e0e7c6b53"
+   "note": "9 cuts on the L11 grid: full zip-up from the bottom to the collar (IMG_0203-2 327.7, 0.5x, headline; replaces the earlier window where the hand stopped at the chest), cuff tug close-up (IMG_0205 44.1), right side, both hands smoothing the front (IMG_0205), back, powerbank into the inner pocket with the lining showing (IMG_0205), hand into the side pocket (IMG_0739), left side, hand flat on the chest by the logo (IMG_0205, 0.5x). IMG_0203-2 only for the four angles.",
+   "delivery": "redone file sent to the owner in chat 2026-12-31; the earlier TikTok draft (tiktok-draft (sent 2026-12-31 05:33 MYT)) is the old version",
+   "zernio_post": "6b3578a7676a4a3e0e7c6b53",
+   "scenes": "IMG_0203-2 327.70-329.45 front (0.5x); IMG_0205 44.10-45.50 detail; IMG_0203-2 375.40-376.80 side; IMG_0205 118.20-119.60 detail; IMG_0203-2 460.90-462.65 back; IMG_0205 101.70-103.10 detail; IMG_0739 36.00-37.75 detail; IMG_0203-2 439.90-441.66 side; IMG_0205 255.00-256.45 detail (0.5x)",
+   "clips_used": [
+    "IMG_0203-2.mov",
+    "IMG_0205.MOV",
+    "IMG_0739.MOV"
+   ],
+   "redo": "2026-12-31 redo after the owner's \"kena ada soul\" feedback: varied scenes from every clip, at most 4 cuts from the main tripod clip, successful actions only. Replaces the draft sent earlier (tiktok-draft (sent 2026-12-31 05:33 MYT))."
   },
   {
    "date": "2026-12-31",
@@ -5873,9 +5888,17 @@
    "draft_file": "~/omar_drafts/seluar_ironless-premium-slack-black_c10_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Slack Ironless hitam, smart untuk malam tahun baru",
    "plan": "schedule/plans/seluar_ironless-premium-slack-black_c10/spec.json",
-   "note": "8 cuts on the 72 bpm grid (cuts at 'belum', 'satu', 'banyak'): front hand into pocket (0.5x), pocket with the watch, left side hand into pocket, fabric pinch close-up, back hand to the back pocket, right side one step, seated leg cross (body centred; legs read +71 when crossed), front hands to the waist (0.5x). Headline shrunk to fit (long name).",
-   "delivery": "tiktok-draft (sent 2026-12-31 05:34 MYT)",
-   "zernio_post": "6b3578da053264b698bfd299"
+   "note": "8 cuts on the L03 grid: front (0.5x, headline) from IMG_0703, hand into the pocket with the watch (IMG_0704), right side, fabric pinch close-up (IMG_0705), back, seated hands on knees then crossing a leg (IMG_0707), left side mid-step, standing front from IMG_0707 hands into the pockets (0.5x, top 200 ch 1720 so the shirt shows; tracked crop -21 px). The seated cut measures +69 because the crossed leg pulls the mask; the torso is on the centre line (checked on frames).",
+   "delivery": "redone file sent to the owner in chat 2026-12-31; the earlier TikTok draft (tiktok-draft (sent 2026-12-31 05:34 MYT)) is the old version",
+   "zernio_post": "6b3578da053264b698bfd299",
+   "scenes": "IMG_0703 49.90-51.62 front (0.5x); IMG_0704 82.70-84.19 detail; IMG_0703 74.60-76.11 side; IMG_0705 0.90-2.90 detail; IMG_0703 89.40-91.40 back; IMG_0707 37.00-39.00 front; IMG_0703 59.60-61.60 side; IMG_0707 52.30-53.87 front (0.5x)",
+   "clips_used": [
+    "IMG_0703.MOV",
+    "IMG_0704.MOV",
+    "IMG_0705.MOV",
+    "IMG_0707.MOV"
+   ],
+   "redo": "2026-12-31 redo after the owner's \"kena ada soul\" feedback: varied scenes from every clip, at most 4 cuts from the main tripod clip, successful actions only. Replaces the draft sent earlier (tiktok-draft (sent 2026-12-31 05:34 MYT))."
   },
   {
    "date": "2026-12-31",
@@ -5884,19 +5907,25 @@
    "style": "soul",
    "voiceover": false,
    "song": {
-    "tag": "L14",
-    "file": "ssstik.io_1798643669157.mp3",
+    "tag": "L10",
+    "file": "ssstik.io_1798642075766.mp3",
     "start": 0.0,
-    "why": "Light, bright instrumental: casual and cheerful for a microfibre tee; the whole sound with the fade."
+    "why": "Laid-back, moody hip-hop (\"look both ways\"): relaxed casual feel for a tee; clean stretch from the intro to 21.5 s. Replaces L14, which the owner pointed out is a raya accordion tune (not for a tee)."
    },
-   "length_s": 22.8,
+   "length_s": 21.5,
    "output": "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4",
    "draft_file": "~/omar_drafts/baju_advo-microfibre-tshirt-wine_c8_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Tshirt Advo wine, ringan untuk cuti hujung tahun",
    "plan": "schedule/plans/baju_advo-microfibre-tshirt-wine_c8/spec.json",
-   "note": "8 cuts on the 97.5 bpm grid: front crossing arms (0.5x), hand on the mesh fabric, right side (83.4, centred), back pulling the hem, collar close-up (top 380, no chin), left side turn with hand in pocket, chest/sleeve close-up (top 320, beard out), front hands to the hem (0.5x). Footage top is at the nose/mouth (top 0); the tripod clip stops at the ankles.",
-   "delivery": "tiktok-draft (sent 2026-12-31 05:35 MYT)",
-   "zernio_post": "6b35790cfdcbf102b94c98d5"
+   "note": "8 cuts on the L10 beat grid, alternating the tripod clip (four angles) with hand-held close-ups from IMG_0695: front crossing arms (0.5x, headline), hand sweeping over the mesh fabric, right side (ch 1640), collar close-up (top 380, chin out), back, sleeve tug (top 400, beard out), left profile with hand into the pocket (cx 645, ch 1500), hand passing over the chest (0.5x). Footage top is at the nose/mouth (top 0); the tripod clip stops at the ankles.",
+   "delivery": "redone file sent to the owner in chat 2026-12-31; the earlier TikTok draft (tiktok-draft (sent 2026-12-31 05:35 MYT)) is the old version",
+   "zernio_post": "6b35790cfdcbf102b94c98d5",
+   "scenes": "IMG_0693 64.70-66.31 front (0.5x); IMG_0695 20.30-21.85 detail; IMG_0693 83.40-84.96 side; IMG_0695 26.70-28.25 detail; IMG_0693 139.40-140.95 back; IMG_0695 128.00-129.53 detail; IMG_0693 94.00-95.58 side; IMG_0695 173.50-174.88 detail (0.5x)",
+   "clips_used": [
+    "IMG_0693.MOV",
+    "IMG_0695.MOV"
+   ],
+   "redo": "2026-12-31 redo after the owner's \"kena ada soul\" feedback: varied scenes from every clip, at most 4 cuts from the main tripod clip, successful actions only. Replaces the draft sent earlier (tiktok-draft (sent 2026-12-31 05:35 MYT))."
   },
   {
    "date": "2026-12-31",
