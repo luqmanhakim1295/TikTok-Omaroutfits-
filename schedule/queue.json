@@ -5951,8 +5951,8 @@
    "plan": "schedule/plans/jam_c3_3/spec.json",
    "scenes": "IMG_0711 9.0-10.55 (0.5x); IMG_0710 1.9-3.77; IMG_0715 14.4-16.27; IMG_0709 4.2-6.07; IMG_0712 4.0-5.87; IMG_0711 23.0-24.87; IMG_0702 14.0-15.68 (0.5x)",
    "note": "Soul style, 7 slow cuts of 3.1 s on 2-bar boundaries of the 77/154 bpm song. Headline 'Steel Watch|Black dial' at y 0.85 (on the bracelet) so it does not cover the dial in the big intro close-up. Facts only from the footage.",
-   "delivery": "pending (draft limit; first slot after 2027-01-01 05:26 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2027-01-01 05:38 MYT)",
+   "zernio_post": "6b36cb42900486b4876ebf6c"
   },
   {
    "date": "2027-01-01",
@@ -5982,8 +5982,8 @@
    ],
    "camera": "static crop per cut, zoom only",
    "note": "Soul style, 8 cuts on the L16 beat grid (0.647 s beat): thigh close-up with a hand over the denim (0.5x, headline), front with hands into pockets, drawstring being tied, side, hand into the side pocket, back with hands into the back pockets, sitting down and crossing a leg, side ending (0.5x). Rejected: IMG_0724 57.5 back-pocket close-up (soft, Laplacian 12-16), IMG_0726/0733 (top-down POV, mostly floor), IMG_0732 (blurred). Watermark off the two denim close-ups (all garment).",
-   "delivery": "pending (draft limit; slots reopen from 2027-01-01 05:26 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2027-01-01 05:38 MYT)",
+   "zernio_post": "6b36cb74900486b4876ec063"
   },
   {
    "date": "2027-01-01",
@@ -6011,8 +6011,8 @@
    ],
    "camera": "static crop per cut, zoom only",
    "note": "Soul style, 7 cuts on the L10 grid: front tugging the hem straight (0.5x, headline), fingers over the embroidered logo, right side with a hand to the hem, hand passing over the chest, side with a hand into the pocket, collar rib pinched (crop below the chin, rule 6c), back pulling the hem (0.5x ending). The tripod was set off-centre for the side views, so both sides use a pinned crop (ch 1600, cx 450 / 630). The source top is at the beard, so the wide cuts cannot reach the nose. Watermark off the logo and chest close-ups (all garment). Rejected: IMG_0698 5-11 and 38-43 (soft).",
-   "delivery": "pending (draft limit; slots reopen from 2027-01-01 05:26 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2027-01-01 05:39 MYT)",
+   "zernio_post": "6b36cba5e0e9cc4087f82127"
   },
   {
    "date": "2027-01-01",
@@ -6040,8 +6040,8 @@
    ],
    "camera": "static crop per cut, zoom only",
    "note": "Soul style, 7 cuts on the L11 grid: front with both hands going into the pockets (IMG_0730, 0.5x, headline), hand into the side pocket close-up, turn into the side profile (IMG_0730), seated leg cross (top below the beard), back with hands at the back pockets, hand into the back pocket close-up, other side with a hand into the pocket (0.5x ending). IMG_0729 front (135-150 s) and side (188-198 s) windows were too far off centre for a 90 % crop, so the front, one side and the back come from IMG_0730. Waist strips checked at 4 fps: shirt stays down, no skin or boxer band. Watermark pinned (none on the pocket close-up).",
-   "delivery": "pending (draft limit; slots reopen from 2027-01-01 05:26 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2027-01-01 05:40 MYT)",
+   "zernio_post": "6b36cbdfccadfd473622065d"
   },
   {
    "date": "2027-01-01",
@@ -6068,8 +6068,8 @@
    ],
    "camera": "static crop per cut, zoom only",
    "note": "Soul style, 7 cuts: front doing the top button (0.5x, headline, top 80 so the eyes stay out), placket button close-up with the fingers, side, button close-up, back, watch on the sleeve close-up, other side with a hand into the pocket (0.5x ending, crop pinned at cx 550 because the dark rack pulled the measure). Rejected: IMG_0701 82.9 sleeve close-up (soft, smeared at 100 %); 8 cuts would have needed it, so 7 cuts on 21.6 s.",
-   "delivery": "pending (draft limit; slots reopen from 2027-01-01 05:26 MYT)",
-   "send_first": true
+   "delivery": "tiktok-draft (sent 2027-01-01 05:41 MYT)",
+   "zernio_post": "6b36cc11ddbbd803c6811133"
   },
   {
    "date": "2027-01-01",
@@ -6098,7 +6098,7 @@
    ],
    "camera": "static crop per cut, zoom only",
    "note": "Soul style, 5 slow cuts of the watch held and worn (0.5x intro and ending), headline at y 0.85 on the bracelet. New cycle-3 windows not used by jam_c3_1..3. Facts only from the footage.",
-   "delivery": "pending (draft limit; slots reopen from 2027-01-01 05:26 MYT)",
+   "delivery": "pending (draft limit; first slot after 2027-01-02 05:38 MYT)",
    "send_first": true
   }
  ],
