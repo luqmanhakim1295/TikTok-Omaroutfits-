@@ -41,7 +41,16 @@ biasa" / "cam biasa" means: follow all of these.
    use a smaller `--ch` for that cut (crop ends above the feet) or another
    window; never lower the top below the mouth. If he looks down in a
    window so the nose/eyes would show at the mouth line, pick another window.
-1a. **Camera-tracking effect on every video** (owner's standing order,
+1a. **STATIC camera, zoom only** (owner, 2026-12-31, Advo tee 5-8 s: "kamera
+   tu kejap ke kiri, kejap ke kanan ... dia macam bergegar ... tak smooth ...
+   statik je macam tu, just main zoom in zoom out je"). The crop x never moves
+   inside a cut: `tools/soul_edit.py` takes one x per cut (the median of the
+   body track) and only the eased zoom moves. Centre by picking windows where
+   the body stays on the centre line without a pan (a step sideways or a turn
+   that drifts the body needs another window), never by a crop that follows
+   him. This replaces the camera-tracking order below; `"track": true` only
+   if the owner asks for it again.
+   *Old rule (replaced):* **Camera-tracking effect on every video** (owner's standing order,
    "masukkan effect camera tracking"). Every whole-body / full-trouser cut
    uses a crop whose x follows the subject like a camera operator
    (`tools/segtrack.py clip start len cw` → expression file, 8th field of
@@ -204,7 +213,8 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   ends in a gap between lyric lines with a fade (never inside a word).
   Never fast cuts, punches or whip-zooms ("teruknya ... jangan laju2").
 - **Zoom in / out**: an eased 5 % zoom on every cut, alternating in and out,
-  ending on a slow push-in (soul_edit does it).
+  ending on a slow push-in (soul_edit does it). The crop never pans left or
+  right inside a cut (rule 1a, static camera).
 - **Product-to-worn reveal**: where the folder has hanger or flat-lay
   footage, open on it and dip through black (about 0.05 s) into the worn
   shot; use one or two such dips per video (`"dip": true`), hard cuts elsewhere.

@@ -35,8 +35,12 @@ stretched to len, so pick windows whose one movement fits in len*speed.
 fit, top at the nose line, x on the shoulders), side / back (top from
 "tops", torso mask), detail (full frame or "top"/"ch"/"cx" crop), and for
 seluar every wide view is tracked on the legs. Optional per cut: "top",
-"ch", "cx", "dx" (shift the tracked crop), "motion" (override), "dip" (dip
-to black INTO this cut). Prints the cut times and the qc centre lines.
+"ch", "cx", "dx" (shift the crop), "motion" (override), "dip" (dip
+to black INTO this cut), "track": true (let the crop follow the body; off by
+default). The wide crop is STATIC per cut (owner, 2026-12-31: the tracked
+crop jittered left and right): the tracker's median x, then only the eased
+zoom moves. Pick windows where the body stays centred without a pan.
+Prints the cut times and the qc centre lines.
 """
 import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -90,6 +94,13 @@ with ThreadPoolExecutor(3) as ex:
     list(ex.map(lambda kc: slow(*kc), enumerate(cuts)))
 json.dump([[c["clip"], c["start"], c["len"], c.get("speed", spec.get("speed", 0.6))] for c in cuts], open(sig, "w"))
 
+def xeval(expr, t):
+    """Value of our own piecewise-linear ffmpeg x expression at time t."""
+    return float(eval(expr.replace("if(", "If("), {"__builtins__": {}},
+                      {"If": lambda c, a, b: a if c else b, "lt": lambda a, b: a < b,
+                       "max": max, "min": min, "t": t}))
+
+
 zin = {"baju": "push_top5", "seluar": "push_bottom5"}.get(g, "push_soft5")
 zout = {"baju": "pull_top5", "seluar": "pull_bottom5"}.get(g, "pull_soft5")
 plan, wide = [], []
@@ -131,6 +142,12 @@ for k, c in enumerate(cuts):
         ch = r["ch"]; cw = int(ch * 9 / 16) // 2 * 2
         expr = open(xe).read().strip()
         print(k, c["clip"], c["start"], view, {"top": top, "ch": ch, "mouth": r.get("mouth"), "centres": r.get("centres")})
+    if not c.get("track", False):
+        # Static camera (owner, 2026-12-31: "kejap ke kiri, kejap ke kanan ...
+        # tak smooth ... statik je, just main zoom in zoom out"): one crop x
+        # per cut, the median of where the tracker would have put it.
+        xs = sorted(xeval(expr, i * 0.02) for i in range(int(c["len"] / 0.02) + 1))
+        expr = str(int(round(min(max(xs[len(xs) // 2], 0), W - cw))))
     if "dx" in c:
         expr = f"max(0,min({W - cw},({expr})+{int(c['dx'])}))"
     open(xe, "w").write(expr + "\n")
