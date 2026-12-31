@@ -1,0 +1,98 @@
+{
+ "garment": "seluar",
+ "headline": "Straight Cut Jeans|Light Blue",
+ "speed": 0.6,
+ "tops": {
+  "IMG_0723.MOV": 120
+ },
+ "ch": {
+  "IMG_0723.MOV": 1728
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0725.MOV",
+   "start": 0.8,
+   "len": 3.367,
+   "view": "detail",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0723.MOV",
+   "start": 131.0,
+   "len": 3.228,
+   "view": "front"
+  },
+  {
+   "clip": "IMG_0727.MOV",
+   "start": 3.6,
+   "len": 2.589,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0723.MOV",
+   "start": 68.3,
+   "len": 3.228,
+   "view": "side"
+  },
+  {
+   "clip": "IMG_0724.MOV",
+   "start": 28.6,
+   "len": 3.239,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0723.MOV",
+   "start": 103.6,
+   "len": 2.589,
+   "view": "back"
+  },
+  {
+   "clip": "IMG_0728.MOV",
+   "start": 36.0,
+   "len": 3.228,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0723.MOV",
+   "start": 120.0,
+   "len": 3.033,
+   "view": "side",
+   "speed": 0.5
+  }
+ ],
+ "trim": 24.5,
+ "spots": [
+  "none",
+  [
+   "v",
+   10,
+   200
+  ],
+  "none",
+  [
+   "v",
+   10,
+   200
+  ],
+  [
+   "v",
+   1039,
+   620
+  ],
+  [
+   "v",
+   10,
+   200
+  ],
+  [
+   "h",
+   18,
+   770
+  ],
+  [
+   "h",
+   18,
+   170
+  ]
+ ]
+}

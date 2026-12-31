@@ -1,0 +1,91 @@
+{
+ "garment": "baju",
+ "headline": "BGM Round Neck Tee|Olive",
+ "speed": 0.6,
+ "tops": {
+  "IMG_0697.MOV": 0
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0697.MOV",
+   "start": 75.0,
+   "len": 3.228,
+   "view": "front",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0699.MOV",
+   "start": 46.0,
+   "len": 3.019,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0697.MOV",
+   "start": 85.3,
+   "len": 2.972,
+   "view": "side",
+   "ch": 1600,
+   "cx": 450
+  },
+  {
+   "clip": "IMG_0698.MOV",
+   "start": 45.6,
+   "len": 3.053,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0697.MOV",
+   "start": 95.4,
+   "len": 3.019,
+   "view": "side",
+   "speed": 0.5,
+   "ch": 1600,
+   "cx": 630
+  },
+  {
+   "clip": "IMG_0699.MOV",
+   "start": 17.4,
+   "len": 3.007,
+   "view": "detail",
+   "top": 520,
+   "ch": 1400
+  },
+  {
+   "clip": "IMG_0697.MOV",
+   "start": 144.6,
+   "len": 3.203,
+   "view": "back",
+   "speed": 0.5
+  }
+ ],
+ "trim": 21.5,
+ "spots": [
+  [
+   "v",
+   10,
+   200
+  ],
+  "none",
+  [
+   "h",
+   18,
+   170
+  ],
+  "none",
+  [
+   "h",
+   18,
+   170
+  ],
+  [
+   "v",
+   1039,
+   320
+  ],
+  [
+   "v",
+   10,
+   260
+  ]
+ ]
+}

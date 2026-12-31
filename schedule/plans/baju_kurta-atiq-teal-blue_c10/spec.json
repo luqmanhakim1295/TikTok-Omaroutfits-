@@ -1,0 +1,61 @@
+{
+ "garment": "baju",
+ "headline": "Kurta Attiq|Teal Blue",
+ "speed": 0.6,
+ "tops": {
+  "IMG_0700.MOV": 80
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0700.MOV",
+   "start": 91.2,
+   "len": 3.274,
+   "view": "front",
+   "speed": 0.5,
+   "top": 80,
+   "ch": 1700
+  },
+  {
+   "clip": "IMG_0701.MOV",
+   "start": 33.0,
+   "len": 3.065,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0700.MOV",
+   "start": 108.4,
+   "len": 2.995,
+   "view": "side",
+   "ch": 1600
+  },
+  {
+   "clip": "IMG_0701.MOV",
+   "start": 43.0,
+   "len": 3.088,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0700.MOV",
+   "start": 160.8,
+   "len": 3.042,
+   "view": "back",
+   "ch": 1700
+  },
+  {
+   "clip": "IMG_0701.MOV",
+   "start": 96.0,
+   "len": 3.053,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0700.MOV",
+   "start": 173.4,
+   "len": 3.062,
+   "view": "side",
+   "speed": 0.5,
+   "ch": 1600,
+   "cx": 550
+  }
+ ],
+ "trim": 21.58
+}

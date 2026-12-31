@@ -845,7 +845,9 @@
    "length_s": 123.32,
    "bpm_detected": 156.9,
    "beat_s": 0.382,
-   "used": [],
+   "used": [
+    "output/daily/baju_kurta-atiq-teal-blue_c10.mp4"
+   ],
    "tag": "L08",
    "kind": "instrumental: flute, violin, accordion (raya / kenduri sound)",
    "bpm": 78,
@@ -1013,7 +1015,8 @@
    "bpm_detected": 139.5,
    "beat_s": 0.43,
    "used": [
-    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4"
+    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4",
+    "output/daily/baju_bgm-men-roundneck-olive_c8.mp4"
    ],
    "tag": "L10",
    "kind": "vocal, English rap/hip-hop ('look both ways before you cross my mind')",
@@ -1134,7 +1137,8 @@
    "bpm_detected": 103.0,
    "beat_s": 0.582,
    "used": [
-    "output/daily/baju_zeke-windbreaker_c11.mp4"
+    "output/daily/baju_zeke-windbreaker_c11.mp4",
+    "output/daily/seluar_zeke-loose-sweat-pants-grey_c9.mp4"
    ],
    "tag": "L11",
    "kind": "vocal hook from 15.7 s ('I've got no fear ... bang bang')",
@@ -1219,7 +1223,9 @@
    "length_s": 15.46,
    "bpm_detected": 109.4,
    "beat_s": 0.548,
-   "used": [],
+   "used": [
+    "output/daily/jam_c3_4.mp4"
+   ],
    "tag": "L12",
    "kind": "instrumental R&B, short",
    "bpm": 55,
@@ -1594,7 +1600,9 @@
    "length_s": 27.9,
    "bpm_detected": 92.7,
    "beat_s": 0.647,
-   "used": [],
+   "used": [
+    "output/daily/seluar_jeans-light-blue_c9.mp4"
+   ],
    "tag": "L16",
    "kind": "instrumental R&B (no vocal found)",
    "bpm": 93,
@@ -1660,6 +1668,151 @@
     ],
     "raya_score": 0,
     "lyrics_first_60s": []
+   }
+  },
+  {
+   "file": "ssstik.io_1798644940229.mp3",
+   "drive_id": null,
+   "length_s": 44.98,
+   "bpm_detected": 101.3,
+   "beat_s": 0.592,
+   "used": [],
+   "tag": "L17",
+   "kind": "owner song (TikTok sound)",
+   "bpm": 101,
+   "mood": "warm R&B / afrobeat groove with a soul feel, a chanted 'alo alo alo' hook in the first 6 s, steady loud 0-31 s, then a quiet strings/theme outro from 32 s",
+   "fits": [
+    "casual tees",
+    "joggers",
+    "streetwear",
+    "jeans"
+   ],
+   "lines": [
+    [
+     0.0,
+     6.02
+    ],
+    [
+     30.0,
+     33.84
+    ]
+   ],
+   "clean": [],
+   "start_default": 0.0,
+   "caution": "Lyrics after 6 s not transcribed (the singing between 6 and 30 s may be in a language the transcriber does not read), so no clean gap between lines is known yet: listen before using it; until then do not cut it.",
+   "study": {
+    "tags": [
+     [
+      "Rhythm and blues",
+      0.1
+     ],
+     [
+      "Television",
+      0.081
+     ],
+     [
+      "Afrobeat",
+      0.075
+     ],
+     [
+      "Music of Africa",
+      0.043
+     ],
+     [
+      "Sad music",
+      0.039
+     ],
+     [
+      "Soul music",
+      0.039
+     ],
+     [
+      "Musical instrument",
+      0.033
+     ],
+     [
+      "Theme music",
+      0.029
+     ],
+     [
+      "Background music",
+      0.027
+     ],
+     [
+      "Violin, fiddle",
+      0.027
+     ],
+     [
+      "Tender music",
+      0.024
+     ],
+     [
+      "Pop music",
+      0.019
+     ],
+     [
+      "Soundtrack music",
+      0.019
+     ],
+     [
+      "Hip hop music",
+      0.019
+     ]
+    ],
+    "windows": [
+     [
+      "Afrobeat",
+      "Music of Africa",
+      "Rhythm and blues",
+      "Hip hop music",
+      "Singing"
+     ],
+     [
+      "Rhythm and blues",
+      "Soul music",
+      "Sad music",
+      "Afrobeat",
+      "Music of Africa"
+     ],
+     [
+      "Rhythm and blues",
+      "Afrobeat",
+      "Soul music",
+      "Music of Africa",
+      "Pop music"
+     ],
+     [
+      "Sad music",
+      "Musical instrument",
+      "Orchestra",
+      "Soul music",
+      "Rhythm and blues"
+     ],
+     [
+      "Television",
+      "Theme music",
+      "Violin, fiddle",
+      "Background music",
+      "Musical instrument"
+     ]
+    ],
+    "lang": "de",
+    "raya_score": 0.027,
+    "raya": false,
+    "lyrics_first_60s": [
+     [
+      0.0,
+      6.02,
+      "Alô, alô, alô, LB, LB jenis marah, marah, marah"
+     ],
+     [
+      30.0,
+      33.84,
+      "Ay, ay, ay, ay, ay"
+     ]
+    ],
+    "loudness": "about -15 LUFS-ish (RMS -14.5..-16.7 dB) 0-31 s, drops to -27..-30 dB from 32 s",
+    "studied": "2027-01-01"
    }
   }
  ],

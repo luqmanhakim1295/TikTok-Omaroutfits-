@@ -1,0 +1,98 @@
+{
+ "garment": "seluar",
+ "headline": "Loose Fit Pants|Grey",
+ "speed": 0.6,
+ "tops": {
+  "IMG_0729.MOV": 120,
+  "IMG_0730.MOV": 120
+ },
+ "ch": {
+  "IMG_0729.MOV": 1728,
+  "IMG_0730.MOV": 1728
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0730.MOV",
+   "start": 8.9,
+   "len": 3.541,
+   "view": "front",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0731.MOV",
+   "start": 29.8,
+   "len": 3.46,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0730.MOV",
+   "start": 18.6,
+   "len": 3.495,
+   "view": "side",
+   "cx": 545
+  },
+  {
+   "clip": "IMG_0729.MOV",
+   "start": 164.8,
+   "len": 3.495,
+   "view": "detail",
+   "top": 260,
+   "ch": 1660
+  },
+  {
+   "clip": "IMG_0730.MOV",
+   "start": 27.8,
+   "len": 3.529,
+   "view": "back",
+   "cx": 594
+  },
+  {
+   "clip": "IMG_0731.MOV",
+   "start": 43.0,
+   "len": 3.46,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0729.MOV",
+   "start": 83.8,
+   "len": 3.521,
+   "view": "side",
+   "speed": 0.5,
+   "cx": 552
+  }
+ ],
+ "trim": 24.5,
+ "spots": [
+  [
+   "v",
+   10,
+   560
+  ],
+  "none",
+  [
+   "h",
+   18,
+   530
+  ],
+  [
+   "v",
+   1039,
+   1750
+  ],
+  [
+   "v",
+   10,
+   740
+  ],
+  [
+   "v",
+   1039,
+   200
+  ],
+  [
+   "h",
+   18,
+   170
+  ]
+ ]
+}
