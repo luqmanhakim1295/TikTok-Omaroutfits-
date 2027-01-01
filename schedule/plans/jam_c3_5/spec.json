@@ -1,0 +1,46 @@
+{
+ "garment": "jam",
+ "headline": "Steel Watch|Black dial",
+ "headline_y": 0.85,
+ "speed": 0.6,
+ "cuts": [
+  {
+   "clip": "IMG_0711.MOV",
+   "start": 1.1,
+   "len": 1.904,
+   "view": "detail",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0710.MOV",
+   "start": 5.1,
+   "len": 1.962,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0713.MOV",
+   "start": 17.0,
+   "len": 1.962,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0711.MOV",
+   "start": 37.1,
+   "len": 1.951,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0712.MOV",
+   "start": 8.9,
+   "len": 1.962,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0702.MOV",
+   "start": 12.84,
+   "len": 1.859,
+   "view": "detail",
+   "speed": 0.5
+  }
+ ]
+}

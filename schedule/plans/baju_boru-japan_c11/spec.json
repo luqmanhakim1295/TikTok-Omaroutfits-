@@ -1,0 +1,90 @@
+{
+ "garment": "baju",
+ "headline": "Boru Japan|Navy",
+ "speed": 0.6,
+ "cuts": [
+  {
+   "clip": "IMG_0278.MOV",
+   "start": 26.0,
+   "len": 1.84,
+   "view": "detail",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 94.3,
+   "len": 1.678,
+   "view": "front",
+   "dx": 58
+  },
+  {
+   "clip": "IMG_0278.MOV",
+   "start": 63.0,
+   "len": 1.881,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 45.9,
+   "len": 1.857,
+   "view": "side"
+  },
+  {
+   "clip": "IMG_0277.MOV",
+   "start": 40.5,
+   "len": 1.974,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 118.6,
+   "len": 1.892,
+   "view": "back"
+  },
+  {
+   "clip": "IMG_0278.MOV",
+   "start": 44.0,
+   "len": 1.916,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 85.9,
+   "len": 1.904,
+   "view": "side",
+   "dx": -71
+  },
+  {
+   "clip": "IMG_0278.MOV",
+   "start": 95.0,
+   "len": 1.892,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 102.6,
+   "len": 1.881,
+   "view": "front"
+  },
+  {
+   "clip": "IMG_0277.MOV",
+   "start": 30.0,
+   "len": 1.672,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0275.MOV",
+   "start": 32.6,
+   "len": 1.813,
+   "view": "front",
+   "speed": 0.5
+  }
+ ],
+ "tops": {
+  "IMG_0275.MOV": 0
+ },
+ "ch": {
+  "IMG_0275.MOV": 3500
+ },
+ "headline_y": 0.75
+}

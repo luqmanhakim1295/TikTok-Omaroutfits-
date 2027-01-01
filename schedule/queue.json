@@ -3,12 +3,12 @@
  "rules": "Each daily batch: 4 clothing videos alternating Baju and Seluar (one product folder per video) + 1 Jam video (owner 2026-12-16: 'Masukkan 1 jam setiap batch'). When a category runs out, restart it from its first folder (next cycle) with different scenes.",
  "next_type": "Seluar",
  "pointer": {
-  "Baju": 0,
-  "Seluar": 12
+  "Baju": 2,
+  "Seluar": 0
  },
  "cycle": {
   "Baju": 10,
-  "Seluar": 11
+  "Seluar": 12
  },
  "folders": {
   "Baju": [
@@ -6133,6 +6133,152 @@
    "note": "Soul style, 5 slow cuts of the watch held and worn (0.5x intro and ending), headline at y 0.85 on the bracelet. New cycle-3 windows not used by jam_c3_1..3. Facts only from the footage.",
    "delivery": "pending (draft limit; first slot after 2027-01-02 05:38 MYT)",
    "send_first": true
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Seluar",
+   "folder": "Tali pinggang strap",
+   "cycle": 11,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L17",
+    "file": "ssstik.io_1798644940229.mp3",
+    "start": 0.0,
+    "why": "Warm R&B/afrobeat groove, unused, casual daily feel that suits a trouser accessory; from the intro. The AST vocal check and whisper find no singing between 6 and 30 s, so the fade at 19.4 s sits in the instrumental."
+   },
+   "length_s": 19.37,
+   "output": "output/daily/seluar_tali-pinggang-strap_c1.mp4",
+   "draft_file": "~/omar_drafts/seluar_tali-pinggang-strap_c1_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Seluar longgar? Strap ni settle terus",
+   "plan": "schedule/plans/seluar_tali-pinggang-strap_c1/spec.json",
+   "scenes": "IMG_1038 13.85-14.66 front (0.5x); IMG_1041 10.64-11.72 detail; IMG_1038 50.00-51.05 front; IMG_1040 20.65-21.72 detail; IMG_1038 69.90-70.97 front; IMG_1040 41.60-42.67 detail; IMG_1038 93.80-94.86 front; IMG_1040 44.60-45.67 detail; IMG_1038 115.40-116.47 side; IMG_1040 58.67-59.75 detail; IMG_1038 118.30-119.18 front (0.5x)",
+   "clips_used": [
+    "IMG_1038.MOV",
+    "IMG_1040.MOV",
+    "IMG_1041.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.5-2.0 s each (cutgrid)",
+   "note": "Soul style, problem-to-solution flow (owner 2027-01-01): loose waistband pulled out (0.5x, headline 'Belt Strap|Black' at y 0.2 on the shirt), strap in hand with the H logo (dip), stretching the strap, hooking it inside the waistband, threading it to the side (mid shot, ch 1400 top 130 so the beard stays out; the body leans, offset 78 on a mid shot), clipping it at the front, result hands on hips, buckle adjust close-up, side with a hand in the pocket, snug waist close-up, calm front ending (0.5x). Back angle missing: the only back view with the strap (IMG_1040 55.3) shakes (p90 8.2) and was dropped. 6 of 11 cuts from IMG_1038 because the folder has only 3 clips. Rejected: IMG_1040 21.6/52.2/55.3 (shaky after stabilising).",
+   "delivery": "pending (draft limit; slots reopen from 2027-01-02 05:38 MYT)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Baju",
+   "folder": "Advo polo green",
+   "cycle": 10,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L16",
+    "file": "ssstik.io_1798644393189.mp3",
+    "start": 0.0,
+    "why": "Bright smart groove that fits a polo; from the intro, ends on a bar at 15.0 s (no lyric lines to cross)."
+   },
+   "length_s": 14.98,
+   "output": "output/daily/baju_advo-polo-green_c11.mp4",
+   "draft_file": "~/omar_drafts/baju_advo-polo-green_c11_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Polo hijau, kemas tapi santai",
+   "plan": "schedule/plans/baju_advo-polo-green_c11/spec.json",
+   "scenes": "IMG_0236 120.30-121.17 detail (0.5x); IMG_0233 281.90-282.87 front; IMG_0235 82.50-83.66 detail; IMG_0233 252.30-253.46 side; IMG_0236 30.80-31.96 detail; IMG_0233 360.90-362.06 back; IMG_0235 38.00-39.16 detail; IMG_0233 345.40-346.37 side (0.5x)",
+   "clips_used": [
+    "IMG_0233.MOV",
+    "IMG_0235.MOV",
+    "IMG_0236.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.5-2.0 s each (cutgrid)",
+   "note": "Soul style, 8 cuts: polo on the hanger (0.5x, headline), crossed arms front (dip), hand on the chest close-up (top 500), side with a hand to the upper arm (ch 3000 to centre), hanger again, back, sleeve and shoulder seam close-up (top 700, no beard), other side with a hand on the forearm (0.5x ending). Tops at 150 (just above the nose). The tripod footage stops at the shins, so wide cuts end at the knees. Rejected: IMG_0235 78.3 (shaky), 94.3 (soft, a forearm fills the frame).",
+   "delivery": "pending (draft limit; slots reopen from 2027-01-02 05:38 MYT)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Seluar",
+   "folder": "Zeke trouser khaki",
+   "cycle": 11,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L01",
+    "file": "ssstik.io_1798633543708.mp3",
+    "start": 0.0,
+    "why": "Calm Malay ballad that suits smart trousers; only used once (a test); from the intro, ends at 10.2 s in the gap after line 1."
+   },
+   "length_s": 10.18,
+   "output": "output/daily/seluar_zeke-trouser-khaki_c9.mp4",
+   "draft_file": "~/omar_drafts/seluar_zeke-trouser-khaki_c9_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Seluar khaki, duduk bangun tetap kemas",
+   "plan": "schedule/plans/seluar_zeke-trouser-khaki_c9/spec.json",
+   "scenes": "IMG_0734 124.30-125.15 front (0.5x); IMG_0736 2.30-3.29 detail; IMG_0734 131.90-132.90 side; IMG_0736 9.60-10.60 detail; IMG_0734 110.20-111.19 back; IMG_0734 170.80-171.74 front (0.5x)",
+   "clips_used": [
+    "IMG_0734.MOV",
+    "IMG_0736.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.5-2.0 s each (cutgrid)",
+   "note": "Soul style, 6 cuts: front (0.5x, headline), watch hand into the side pocket close-up, side, hand in the pocket close-up, back turning to his other side (one cut shows both), sitting on the stool uncrossing the legs (0.5x ending). Only 2 steady close-ups in the folder, so 6 cuts on L01 instead of 7 on L03 (that would have put three wide cuts in a row). Rejected: IMG_0736 27.0 elastic waist close-up (soft at 100 %), 20.3/22.6 (shaky), IMG_0735 (top-down, half floor).",
+   "delivery": "pending (draft limit; slots reopen from 2027-01-02 05:38 MYT)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Baju",
+   "folder": "Boru Japan",
+   "cycle": 10,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L04",
+    "file": "ssstik.io_1798640827039.mp3",
+    "start": 0.0,
+    "why": "Tender calm song, unused; fits a graphic long sleeve with a Mount Fuji print; from the intro, ends at 22.2 s in the gap after line 2."
+   },
+   "length_s": 22.18,
+   "output": "output/daily/baju_boru-japan_c11.mp4",
+   "draft_file": "~/omar_drafts/baju_boru-japan_c11_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Long sleeve Mount Fuji, print belakang padu",
+   "plan": "schedule/plans/baju_boru-japan_c11/spec.json",
+   "scenes": "IMG_0278 26.00-26.92 detail (0.5x); IMG_0275 94.30-95.31 front; IMG_0278 63.00-64.13 detail; IMG_0275 45.90-47.01 side; IMG_0277 40.50-41.68 detail; IMG_0275 118.60-119.74 back; IMG_0278 44.00-45.15 detail; IMG_0275 85.90-87.04 side; IMG_0278 95.00-96.14 detail; IMG_0275 102.60-103.73 front; IMG_0277 30.00-31.00 detail; IMG_0275 32.60-33.51 front (0.5x)",
+   "clips_used": [
+    "IMG_0275.MOV",
+    "IMG_0277.MOV",
+    "IMG_0278.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.5-2.0 s each (cutgrid)",
+   "note": "Soul style, 12 cuts: chest logo close-up (0.5x, headline at y 0.75 off the logo), rolling the cuff front, hand on the chest logo close-up, side with a hand in the pocket, back print close-up, back, logo from the side close-up, turning from the back to his side, back print close-up, front hand into the pocket, back print mid shot, front hands in pockets (0.5x ending). Cuts 1 and 7 shifted (dx 58 / -71) to centre. Rejected: IMG_0275 58.6 (hand to the face), IMG_0278 66.5/80.5 (shaky).",
+   "delivery": "pending (draft limit; slots reopen from 2027-01-02 05:38 MYT)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Jam",
+   "folder": "Jam",
+   "cycle": 3,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L05",
+    "file": "ssstik.io_1798641010282.mp3",
+    "start": 0.0,
+    "why": "Dreamy night ballad that suits a black-dial watch; not the song of the last Jam video (L12); from the intro, ends at 11.6 s in the gap after line 1."
+   },
+   "length_s": 11.58,
+   "output": "output/daily/jam_c3_5.mp4",
+   "draft_file": "~/omar_drafts/jam_c3_5_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Jam steel dial hitam, nampak mahal",
+   "plan": "schedule/plans/jam_c3_5/spec.json",
+   "scenes": "IMG_0711 1.10-2.05 detail (0.5x); IMG_0710 5.10-6.28 detail; IMG_0713 17.00-18.18 detail; IMG_0711 37.10-38.27 detail; IMG_0712 8.90-10.08 detail; IMG_0702 12.84-13.77 detail (0.5x)",
+   "clips_used": [
+    "IMG_0702.MOV",
+    "IMG_0710.MOV",
+    "IMG_0711.MOV",
+    "IMG_0712.MOV",
+    "IMG_0713.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.5-2.0 s each (cutgrid)",
+   "note": "Soul style, 6 slow cuts of the watch held and worn (0.5x intro and ending), headline at y 0.85 on the bracelet. New cycle-3 windows not used by jam_c3_1..4. Facts only from the footage. Rejected: IMG_0711 31/36/41, IMG_0709 6.5 (shaky), IMG_0715 (watch too small in frame).",
+   "delivery": "pending (draft limit; slots reopen from 2027-01-02 05:38 MYT)"
   }
  ],
  "discontinued": [
@@ -6284,7 +6430,7 @@
  },
  "jam": {
   "cycle": 3,
-  "next_n": 5,
+  "next_n": 6,
   "since": "2026-12-16",
   "note": "One Jam video per batch, 5th video. Calm premium style, VO, no style from styles. Earlier: jam_c1_1..3 (2026-11-14/15). IMG_0720/0721 were too small/soft in jam 3. Cycle 2 from 2026-12-22 (cycle 1 ran jam_c1_1..8). Cycle 3 from 2026-12-29 (cycle 2 ran jam_c2_1..6; all good stretches used, new windows from 0702/0711/0712/0713/0715)."
  },

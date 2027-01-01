@@ -1,0 +1,52 @@
+{
+ "garment": "seluar",
+ "headline": "Zeke Trouser|Khaki",
+ "headline_y": 0.2,
+ "speed": 0.6,
+ "tops": {
+  "IMG_0734.MOV": 0
+ },
+ "ch": {
+  "IMG_0734.MOV": 1760
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0734.MOV",
+   "start": 124.3,
+   "len": 1.695,
+   "view": "front",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0736.MOV",
+   "start": 2.3,
+   "len": 1.649,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0734.MOV",
+   "start": 131.9,
+   "len": 1.672,
+   "view": "side"
+  },
+  {
+   "clip": "IMG_0736.MOV",
+   "start": 9.6,
+   "len": 1.666,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0734.MOV",
+   "start": 110.2,
+   "len": 1.642,
+   "view": "back"
+  },
+  {
+   "clip": "IMG_0734.MOV",
+   "start": 170.8,
+   "len": 1.876,
+   "view": "front",
+   "speed": 0.5
+  }
+ ]
+}

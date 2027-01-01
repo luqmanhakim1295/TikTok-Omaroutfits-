@@ -1,0 +1,69 @@
+{
+ "garment": "baju",
+ "headline": "Advo Polo|Green",
+ "speed": 0.6,
+ "cuts": [
+  {
+   "clip": "IMG_0236.MOV",
+   "start": 120.3,
+   "len": 1.747,
+   "view": "detail",
+   "speed": 0.5
+  },
+  {
+   "clip": "IMG_0233.MOV",
+   "start": 281.9,
+   "len": 1.62,
+   "view": "front",
+   "dip": true
+  },
+  {
+   "clip": "IMG_0235.MOV",
+   "start": 82.5,
+   "len": 1.939,
+   "view": "detail",
+   "top": 500,
+   "ch": 3340
+  },
+  {
+   "clip": "IMG_0233.MOV",
+   "start": 252.3,
+   "len": 1.939,
+   "view": "side",
+   "ch": 3000
+  },
+  {
+   "clip": "IMG_0236.MOV",
+   "start": 30.8,
+   "len": 1.939,
+   "view": "detail"
+  },
+  {
+   "clip": "IMG_0233.MOV",
+   "start": 360.9,
+   "len": 1.939,
+   "view": "back"
+  },
+  {
+   "clip": "IMG_0235.MOV",
+   "start": 38.0,
+   "len": 1.939,
+   "view": "detail",
+   "top": 700,
+   "ch": 3140
+  },
+  {
+   "clip": "IMG_0233.MOV",
+   "start": 345.4,
+   "len": 1.939,
+   "view": "side",
+   "speed": 0.5
+  }
+ ],
+ "tops": {
+  "IMG_0233.MOV": 150
+ },
+ "ch": {
+  "IMG_0233.MOV": 3250
+ }
+}

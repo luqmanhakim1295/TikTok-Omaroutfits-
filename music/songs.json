@@ -8,7 +8,8 @@
    "bpm_detected": 90.0,
    "beat_s": 0.667,
    "used": [
-    "output/test/kurta-ammar_slowmo_v4.mp4"
+    "output/test/kurta-ammar_slowmo_v4.mp4",
+    "output/daily/seluar_zeke-trouser-khaki_c9.mp4"
    ],
    "tag": "L01",
    "kind": "vocal, Malay ballad",
@@ -338,7 +339,9 @@
    "length_s": 160.26,
    "bpm_detected": 126.0,
    "beat_s": 0.476,
-   "used": [],
+   "used": [
+    "output/daily/baju_boru-japan_c11.mp4"
+   ],
    "tag": "L04",
    "kind": "vocal, Indonesian ballad ('dengan namamu')",
    "bpm": 63,
@@ -478,7 +481,8 @@
    "bpm_detected": 154.5,
    "beat_s": 0.388,
    "used": [
-    "output/daily/jam_c3_3.mp4"
+    "output/daily/jam_c3_3.mp4",
+    "output/daily/jam_c3_5.mp4"
    ],
    "tag": "L05",
    "kind": "vocal, English ('under the moonlight')",
@@ -1601,7 +1605,8 @@
    "bpm_detected": 92.7,
    "beat_s": 0.647,
    "used": [
-    "output/daily/seluar_jeans-light-blue_c9.mp4"
+    "output/daily/seluar_jeans-light-blue_c9.mp4",
+    "output/daily/baju_advo-polo-green_c11.mp4"
    ],
    "tag": "L16",
    "kind": "instrumental R&B (no vocal found)",
@@ -1676,7 +1681,9 @@
    "length_s": 44.98,
    "bpm_detected": 101.3,
    "beat_s": 0.592,
-   "used": [],
+   "used": [
+    "output/daily/seluar_tali-pinggang-strap_c1.mp4"
+   ],
    "tag": "L17",
    "kind": "owner song (TikTok sound)",
    "bpm": 101,
@@ -1697,9 +1704,15 @@
      33.84
     ]
    ],
-   "clean": [],
+   "clean": [
+    [
+     0.0,
+     30.0,
+     "chant 0-6.02 then instrumental groove; any bar end between 7 and 30 s (see caution)"
+    ]
+   ],
    "start_default": 0.0,
-   "caution": "Lyrics after 6 s not transcribed (the singing between 6 and 30 s may be in a language the transcriber does not read), so no clean gap between lines is known yet: listen before using it; until then do not cut it.",
+   "caution": "Whisper transcribed nothing between 6 and 30 s and the AST classifier (1 s windows, 2027-01-02) finds no singing there, so it is treated as instrumental 6-30 s; the owner should still confirm by ear.",
    "study": {
     "tags": [
      [
@@ -1813,6 +1826,114 @@
     ],
     "loudness": "about -15 LUFS-ish (RMS -14.5..-16.7 dB) 0-31 s, drops to -27..-30 dB from 32 s",
     "studied": "2027-01-01"
+   }
+  },
+  {
+   "file": "ssstik.io_1798759357485.mp3",
+   "drive_id": null,
+   "length_s": 60.0,
+   "used": [],
+   "tag": "L18",
+   "kind": "owner song (TikTok sound), instrumental",
+   "mood": "bright saxophone swing / jazz with harmonica and accordion, festive wedding feel",
+   "fits": [
+    "raya content only: kurta, baju melayu, samping"
+   ],
+   "lines": [],
+   "clean": [],
+   "start_default": 0.0,
+   "raya": true,
+   "caution": "Instrumental (the whisper lines are hallucinations: a name, 'calm music', subtitle credits). Accordion, wedding, folk tags (raya_score 0.18): treated as raya until the owner says otherwise.",
+   "study": {
+    "tags": [
+     [
+      "Saxophone",
+      0.171
+     ],
+     [
+      "Musical instrument",
+      0.125
+     ],
+     [
+      "Wedding music",
+      0.094
+     ],
+     [
+      "Swing music",
+      0.07
+     ],
+     [
+      "Jazz",
+      0.057
+     ],
+     [
+      "Accordion",
+      0.043
+     ],
+     [
+      "Brass instrument",
+      0.042
+     ],
+     [
+      "Wind instrument, woodwind instrument",
+      0.035
+     ],
+     [
+      "Harmonica",
+      0.031
+     ],
+     [
+      "Orchestra",
+      0.031
+     ]
+    ],
+    "windows": [
+     [
+      "Harmonica",
+      "Accordion",
+      "Wind instrument, woodwind instrument",
+      "Jingle (music)",
+      "Musical instrument"
+     ],
+     [
+      "Saxophone",
+      "Swing music",
+      "Musical instrument",
+      "Jazz",
+      "Wedding music"
+     ],
+     [
+      "Saxophone",
+      "Musical instrument",
+      "Jazz",
+      "Brass instrument",
+      "Clarinet"
+     ],
+     [
+      "Wedding music",
+      "Musical instrument",
+      "Traditional music",
+      "Folk music",
+      "Saxophone"
+     ],
+     [
+      "Saxophone",
+      "Musical instrument",
+      "Swing music",
+      "Wedding music",
+      "Accordion"
+     ],
+     [
+      "Swing music",
+      "Musical instrument",
+      "Wedding music",
+      "Happy music",
+      "Soul music"
+     ]
+    ],
+    "raya_score": 0.183,
+    "lyrics_first_60s": [],
+    "studied": "2027-01-02"
    }
   }
  ],
