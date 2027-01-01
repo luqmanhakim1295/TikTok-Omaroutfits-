@@ -238,6 +238,13 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
     fabric, a look down at the cuff, a small step; skip plain standing.
   Check the finished cut list against this before rendering, and say in the
   report which clips each video used.
+- **Problem-to-solution flow for accessories** (owner, 2027-01-01, belt strap:
+  "kena betul flow videonya, bermula dgn scene seluar longgar"): a product that
+  fixes something tells it in order: the problem first (loose trousers pulled
+  out at the waist), then the product alone, how it is used (the whole move,
+  done right), the result (snug, tidy), then the angles and a calm ending.
+  Never open on the product already in use. Per-folder story notes live in
+  `queue.json` (`folders...story`).
 - **Cuts follow the song**: on beats (`tools/beatsync.py beats`) near the
   lyric line starts (`tools/lyric_times.py`, local, no credits). The video
   ends in a gap between lyric lines with a fade (never inside a word).

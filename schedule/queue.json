@@ -752,7 +752,20 @@
      }
     ],
     "added": "2027-01-01",
-    "note": "Belt (accessory), in the Seluar Drive folder. Owner 2027-01-01: 'Jgn lupa masukkan video tali pinggang strap tu'. Make it the next Seluar video (batch of 2027-01-02). The belt is the product: buckle and strap close-ups (threading it through the loops, fastening the buckle all the way, pulling the strap end through), waist mid shots with the belt sharp and centred, plus wide angles showing it with the outfit; headline 'Strap belt|<colour>' from the footage. Rule 6a still holds: shirt fully down, no belly, skin or boxer band while he fastens it."
+    "note": "Belt (accessory), in the Seluar Drive folder. Owner 2027-01-01: 'Jgn lupa masukkan video tali pinggang strap tu'. Make it the next Seluar video (batch of 2027-01-02). The belt is the product: buckle and strap close-ups (threading it through the loops, fastening the buckle all the way, pulling the strap end through), waist mid shots with the belt sharp and centred, plus wide angles showing it with the outfit; headline 'Strap belt|<colour>' from the footage. Rule 6a still holds: shirt fully down, no belly, skin or boxer band while he fastens it.",
+    "story": {
+     "owner": "2027-01-01: 'Tali pinggang tu kena betul flow videonya, bermula dgn scene seluar longgar'",
+     "what": "Elastic belt strap with an 'H' logo and two metal clip hooks, clipped onto the trouser waistband to take in loose trousers (from the footage; no listing yet). Clips are 1080x1920 portrait (rotation -90), waist-to-shoes framing, no head.",
+     "order": [
+      "1 PROBLEM, loose trousers (intro, 0.5x, headline on it): IMG_1038 ~28.4-29.6 s, he pulls the waistband out on his left and the gap shows; shirt stays down, no skin (checked 2027-01-01). Alt: IMG_1038 ~14.0-14.8.",
+      "2 THE STRAP alone in the hand, H logo: IMG_1041 ~3.0-4.5 or ~10.0-11.5 (hand-held: shake.py --scan).",
+      "3 STRETCH, it is elastic: IMG_1038 ~45-52 (both hands stretch the strap in front of the waist).",
+      "4 CLIP IT ON, hooks onto the waistband, whole move, hooked at the end: IMG_1040 ~19.5-24 / ~27-33, IMG_1038 ~65-72.",
+      "5 RESULT, waist snug, strap sharp on the front: IMG_1040 ~44.5-46.5 (H strap), ~39-43; IMG_1038 ~97-100.",
+      "6 ANGLES with the strap on (front / sides / back, calm): IMG_1038 ~105-125 (hands into pockets, fitted), IMG_1040 side ~9-12 and back ~55.5-57.5 (check the strap is on); end on a calm fitted pose, 0.5x."
+     ],
+     "rules": "Keep this order (problem -> product -> how -> result); never open on the strap already on. Show each action succeed (hook fully clipped). No frame of belly, skin or boxer band (IMG_1038 ~10-11 and ~23-24 lift the shirt: never use). Headline e.g. 'Belt strap|Black'."
+    }
    },
    {
     "name": "Zeke trouser khaki",
