@@ -258,9 +258,13 @@ Every video (4 clothing + 1 Jam) is made in the soul style of CLAUDE.md:
 3. Pick the windows (hanger/flat-lay intro if the folder has one, the four
    angles, 2-3 close-ups with an action), then `tools/soul_edit.py`. Close-ups:
    the steadiest, sharp window from `tools/shake.py --scan` (no SHAKY/SOFT);
+   every cut, wide ones too, must read ok in `tools/shake.py --plan` before
+   the render (SOFT = under 0.7 of the clip's sharp end; find sharp seconds
+   with `tools/sharpprof.py`);
    collar/placket shots straight, not tilted (CLAUDE.md rule 3).
 4. QC: the printed centre lines (|offset| <= 30), top strip (nose, no eyes),
-   no belly/boxer, sharpness, a 100 % crop of a moving hand, watermark zooms,
+   no belly/boxer, a 100 % crop of the middle of EVERY cut (none soft), a
+   100 % crop of a moving hand, watermark zooms,
    `tools/shake.py` on every `work/slow/c<k>.mp4` (all ok), collar level.
 5. `tools/music_mix.py out.mp4 song.mp3 final.mp4 --start <stretch start>
    --delay 0.04 --fade-out 0.9`. For the owner's songs commit only the silent

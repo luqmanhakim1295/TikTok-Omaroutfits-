@@ -11,10 +11,14 @@
  "cuts": [
   {
    "clip": "IMG_1038.MOV",
-   "start": 13.85,
+   "start": 24.35,
    "len": 1.625,
-   "view": "front",
-   "speed": 0.5
+   "view": "detail",
+   "speed": 0.5,
+   "top": 330,
+   "ch": 1450,
+   "cx": 670,
+   "stab": false
   },
   {
    "clip": "IMG_1041.MOV",
@@ -31,7 +35,7 @@
   },
   {
    "clip": "IMG_1040.MOV",
-   "start": 20.65,
+   "start": 41.6,
    "len": 1.776,
    "view": "detail"
   },
@@ -45,41 +49,29 @@
   },
   {
    "clip": "IMG_1040.MOV",
-   "start": 41.6,
+   "start": 44.6,
    "len": 1.788,
    "view": "detail"
   },
   {
    "clip": "IMG_1038.MOV",
-   "start": 93.8,
+   "start": 85.0,
    "len": 1.764,
    "view": "front"
   },
   {
    "clip": "IMG_1040.MOV",
-   "start": 44.6,
+   "start": 34.0,
    "len": 1.777,
    "view": "detail"
   },
   {
    "clip": "IMG_1038.MOV",
-   "start": 115.4,
-   "len": 1.776,
-   "view": "side"
-  },
-  {
-   "clip": "IMG_1040.MOV",
-   "start": 58.67,
-   "len": 1.8,
-   "view": "detail"
-  },
-  {
-   "clip": "IMG_1038.MOV",
-   "start": 118.3,
-   "len": 1.753,
-   "view": "front",
+   "start": 102.6,
+   "len": 1.84,
+   "view": "side",
    "speed": 0.5
   }
  ],
- "headline_y": 0.2
+ "headline_y": 0.8
 }

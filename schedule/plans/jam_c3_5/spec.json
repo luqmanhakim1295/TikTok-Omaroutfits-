@@ -24,21 +24,15 @@
    "view": "detail"
   },
   {
-   "clip": "IMG_0711.MOV",
-   "start": 37.1,
-   "len": 1.951,
-   "view": "detail"
-  },
-  {
    "clip": "IMG_0712.MOV",
    "start": 8.9,
-   "len": 1.962,
+   "len": 1.951,
    "view": "detail"
   },
   {
    "clip": "IMG_0702.MOV",
    "start": 12.84,
-   "len": 1.859,
+   "len": 1.721,
    "view": "detail",
    "speed": 0.5
   }

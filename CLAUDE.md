@@ -131,8 +131,8 @@ biasa" / "cam biasa" means: follow all of these.
    tripod; the slow motion makes a wobble worse). For every close-up:
    - pick the window with `python3 tools/shake.py --scan clip t0 t1 --win
      <len x speed>`: the steadiest windows first, flagged SHAKY (p90 > 2.5 px)
-     or SOFT (Laplacian under 0.35 x the clip's median); never a SHAKY or SOFT
-     window when the clip has an ok one with the same action;
+     or SOFT; never a SHAKY or SOFT window when the clip has an ok one with
+     the same action;
    - soul_edit stabilises detail cuts by default (`tools/stabilise.py`, follows
      the whole picture, ~6 % zoom; "stab": false to turn it off). It fixes
      camera wobble, not a hand or arm jerking across the frame: such a window
@@ -140,6 +140,20 @@ biasa" / "cam biasa" means: follow all of these.
    - after the render run `python3 tools/shake.py --plan "<scenes>" --dir raw`
      and `shake.py` on the slow clips (`work/slow/c<k>.mp4`, must read ok), and
      look at the cut at 5 fps for a jerky move.
+   **Blur is judged against the clip's SHARP end, for every cut, wide cuts
+   too** (owner, 2027-01-02, belt strap: "banyak scene blur ko pilih, kenapa
+   asyik berulang je kesilapan?"). The old SOFT test compared a window with
+   the clip's median, so a soft window passed whenever half the clip was out
+   of focus (the belt video had 7 soft cuts of 11 that all read "ok").
+   `shake.py` now prints `sharp` = the window's Laplacian / the 90th
+   percentile of the clip's keyframes, and SOFT below 0.7. Every cut of the
+   plan must read ok in `shake.py --plan` (wide cuts included) BEFORE the
+   render, and find sharp stretches first with `tools/sharpprof.py clip t0
+   t1` (per-second; pick seconds near the clip's best). After the render,
+   look at a 100 % crop (540x720 of the 1080x1920 frame) of the middle of
+   every cut; any that looks soft is replaced, whatever the numbers say.
+   A hand-held close-up can read SOFT only because the picture changed
+   (plain fabric against a print); then the 100 % crop decides.
    **Collar and placket shots must be straight** (same message: "Kalau ada
    part collar tu ambil yang tak senget"): the placket runs vertical and the
    collar sits level (symmetric about the centre line), not tilted by a
@@ -245,6 +259,11 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
   done right), the result (snug, tidy), then the angles and a calm ending.
   Never open on the product already in use. Per-folder story notes live in
   `queue.json` (`folders...story`).
+  The problem shot must SHOW the problem at a glance (owner, 2027-01-02:
+  "tak nampak part pinggang longgar tu"): a side or three-quarter view where
+  his hand pulls the waistband away from the body and the gap is visible,
+  framed as a mid shot (waist in the upper third); never a front view where
+  the shirt hides the waist.
 - **Cuts follow the song**: on beats (`tools/beatsync.py beats`) near the
   lyric line starts (`tools/lyric_times.py`, local, no credits). The video
   ends in a gap between lyric lines with a fade (never inside a word).

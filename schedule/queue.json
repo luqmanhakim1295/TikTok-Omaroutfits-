@@ -6145,14 +6145,14 @@
     "tag": "L17",
     "file": "ssstik.io_1798644940229.mp3",
     "start": 0.0,
-    "why": "Warm R&B/afrobeat groove, unused, casual daily feel that suits a trouser accessory; from the intro. The AST vocal check and whisper find no singing between 6 and 30 s, so the fade at 19.4 s sits in the instrumental."
+    "why": "Warm R&B/afrobeat groove, unused, casual daily feel that suits a trouser accessory; from the intro. The AST vocal check and whisper find no singing between 6 and 30 s, so the fade at 15.9 s sits in the instrumental."
    },
-   "length_s": 19.37,
+   "length_s": 15.88,
    "output": "output/daily/seluar_tali-pinggang-strap_c1.mp4",
    "draft_file": "~/omar_drafts/seluar_tali-pinggang-strap_c1_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Seluar longgar? Strap ni settle terus",
    "plan": "schedule/plans/seluar_tali-pinggang-strap_c1/spec.json",
-   "scenes": "IMG_1038 13.85-14.66 front (0.5x); IMG_1041 10.64-11.72 detail; IMG_1038 50.00-51.05 front; IMG_1040 20.65-21.72 detail; IMG_1038 69.90-70.97 front; IMG_1040 41.60-42.67 detail; IMG_1038 93.80-94.86 front; IMG_1040 44.60-45.67 detail; IMG_1038 115.40-116.47 side; IMG_1040 58.67-59.75 detail; IMG_1038 118.30-119.18 front (0.5x)",
+   "scenes": "IMG_1038 24.35-25.16 detail (0.5x); IMG_1041 10.64-11.72 detail; IMG_1038 50.00-51.05 front; IMG_1040 41.60-42.67 detail; IMG_1038 69.90-70.97 front; IMG_1040 44.60-45.67 detail; IMG_1038 85.00-86.06 front; IMG_1040 34.00-35.07 detail; IMG_1038 102.60-103.52 side (0.5x)",
    "clips_used": [
     "IMG_1038.MOV",
     "IMG_1040.MOV",
@@ -6161,8 +6161,10 @@
    "camera": "static crop per cut, zoom only",
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, problem-to-solution flow (owner 2027-01-01): loose waistband pulled out (0.5x, headline 'Belt Strap|Black' at y 0.2 on the shirt), strap in hand with the H logo (dip), stretching the strap, hooking it inside the waistband, threading it to the side (mid shot, ch 1400 top 130 so the beard stays out; the body leans, offset 78 on a mid shot), clipping it at the front, result hands on hips, buckle adjust close-up, side with a hand in the pocket, snug waist close-up, calm front ending (0.5x). Back angle missing: the only back view with the strap (IMG_1040 55.3) shakes (p90 8.2) and was dropped. 6 of 11 cuts from IMG_1038 because the folder has only 3 clips. Rejected: IMG_1040 21.6/52.2/55.3 (shaky after stabilising).",
-   "delivery": "tiktok-draft (sent 2027-01-02 05:46-05:50 MYT)",
-   "zernio_post": "6b381ebead4da759d430ef9e"
+   "delivery": "v2 pending (resend; draft limit)",
+   "redo": "2027-01-02 v2 after the owner: 'tak nampak part pinggang longgar tu ... banyak scene blur'. Opener is now a side mid shot where he pulls the loose waistband away from the body (gap visible, no skin). v1 had 7 soft cuts of 11 (IMG_1038 13.85/93.8/115.4/118.3, IMG_1040 20.65/58.67 read sharp 0.43-0.63 of the clip's sharp end); every v2 cut reads 0.80-1.35 in shake.py --plan and was checked at 100 %. 9 cuts, 15.9 s. Old draft 6b381ebead4da759d430ef9e must be deleted by the owner.",
+   "send_first": true,
+   "old_zernio_post": "6b381ebead4da759d430ef9e"
   },
   {
    "date": "2027-01-02",
@@ -6264,14 +6266,14 @@
     "tag": "L05",
     "file": "ssstik.io_1798641010282.mp3",
     "start": 0.0,
-    "why": "Dreamy night ballad that suits a black-dial watch; not the song of the last Jam video (L12); from the intro, ends at 11.6 s in the gap after line 1."
+    "why": "Dreamy night ballad that suits a black-dial watch; not the song of the last Jam video (L12); from the intro, ends at 9.5 s in the gap after line 1."
    },
-   "length_s": 11.58,
+   "length_s": 9.48,
    "output": "output/daily/jam_c3_5.mp4",
    "draft_file": "~/omar_drafts/jam_c3_5_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Jam steel dial hitam, nampak mahal",
    "plan": "schedule/plans/jam_c3_5/spec.json",
-   "scenes": "IMG_0711 1.10-2.05 detail (0.5x); IMG_0710 5.10-6.28 detail; IMG_0713 17.00-18.18 detail; IMG_0711 37.10-38.27 detail; IMG_0712 8.90-10.08 detail; IMG_0702 12.84-13.77 detail (0.5x)",
+   "scenes": "IMG_0711 1.10-2.05 detail (0.5x); IMG_0710 5.10-6.28 detail; IMG_0713 17.00-18.18 detail; IMG_0712 8.90-10.08 detail; IMG_0702 12.84-13.70 detail (0.5x)",
    "clips_used": [
     "IMG_0702.MOV",
     "IMG_0710.MOV",
@@ -6283,7 +6285,8 @@
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, 6 slow cuts of the watch held and worn (0.5x intro and ending), headline at y 0.85 on the bracelet. New cycle-3 windows not used by jam_c3_1..4. Facts only from the footage. Rejected: IMG_0711 31/36/41, IMG_0709 6.5 (shaky), IMG_0715 (watch too small in frame).",
    "delivery": "pending (draft limit; first slot after 2027-01-03 05:46 MYT)",
-   "send_first": true
+   "send_first": true,
+   "redo": "2027-01-02 before sending: IMG_0711 37.1 was shaky (p90 3.1) and soft (0.31); dropped, 5 cuts, 9.5 s."
   }
  ],
  "discontinued": [
