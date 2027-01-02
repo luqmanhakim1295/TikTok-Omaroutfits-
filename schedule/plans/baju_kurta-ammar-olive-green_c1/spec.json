@@ -17,46 +17,24 @@
    "len": 1.707
   },
   {
-   "clip": "IMG_1080e.MOV",
-   "start": 0.3,
-   "view": "detail",
-   "stab": false,
-   "len": 1.764
-  },
-  {
-   "clip": "IMG_1080c.MOV",
-   "start": 0.3,
-   "view": "detail",
-   "stab": false,
-   "len": 1.73
-  },
-  {
-   "clip": "IMG_1080g.MOV",
+   "clip": "IMG_1081a.MOV",
    "start": 0.0,
    "view": "detail",
-   "speed": 0.5,
-   "stab": false,
-   "len": 1.869
-  },
-  {
-   "clip": "IMG_1080b.MOV",
-   "start": 0.3,
-   "view": "detail",
-   "stab": false,
-   "len": 1.916
+   "len": 1.764
   },
   {
    "clip": "IMG_1058a.MOV",
    "start": 3.6,
    "view": "front",
    "dip": true,
-   "len": 1.893
+   "len": 1.73
   },
   {
-   "clip": "IMG_1081a.MOV",
-   "start": 0.0,
+   "clip": "IMG_1063.MOV",
+   "start": 1.0,
    "view": "detail",
-   "len": 1.904
+   "speed": 0.55,
+   "len": 1.869
   },
   {
    "clip": "IMG_1058a.MOV",
@@ -64,19 +42,42 @@
    "view": "side",
    "ch": 1560,
    "dx": -40,
+   "len": 1.916
+  },
+  {
+   "clip": "IMG_1080c.MOV",
+   "start": 0.3,
+   "view": "detail",
+   "stab": false,
+   "len": 1.893
+  },
+  {
+   "clip": "IMG_1080e.MOV",
+   "start": 0.3,
+   "view": "detail",
+   "stab": false,
+   "len": 1.904
+  },
+  {
+   "clip": "IMG_1080b.MOV",
+   "start": 0.3,
+   "view": "detail",
+   "stab": false,
    "len": 1.95
   },
   {
-   "clip": "IMG_1063.MOV",
-   "start": 1.0,
+   "clip": "IMG_1080g.MOV",
+   "start": 0.0,
    "view": "detail",
-   "speed": 0.55,
+   "speed": 0.5,
+   "stab": false,
    "len": 1.881
   },
   {
-   "clip": "IMG_1083.MOV",
-   "start": 1.0,
+   "clip": "IMG_1080h.MOV",
+   "start": 0.0,
    "view": "detail",
+   "stab": false,
    "len": 1.904
   },
   {
@@ -84,13 +85,13 @@
    "start": 2.2,
    "view": "back",
    "ch": 1700,
+   "dip": true,
    "len": 1.939
   },
   {
-   "clip": "IMG_1061b.MOV",
-   "start": 0.0,
+   "clip": "IMG_1083.MOV",
+   "start": 1.0,
    "view": "detail",
-   "speed": 0.5,
    "len": 1.73
   },
   {
@@ -105,17 +106,17 @@
  ],
  "spots": [
   null,
-  null,
-  null,
-  null,
-  null,
-  null,
   "none",
   null,
   "none",
   null,
   null,
-  "none",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
   null
  ]
 }

@@ -280,13 +280,16 @@ colour filter). All 5 videos, Jam included; `queue.json` `styles` is paused.
 - **Product-to-worn reveal**: where the folder has hanger or flat-lay
   footage, open on it and dip through black (about 0.05 s) into the worn
   shot; use one or two such dips per video (`"dip": true`), hard cuts elsewhere.
-- **Other colours: one run of hanger shots, back to back** (owner, 2027-01-02,
-  Kurta Ammar olive: "part pegang hanger tukar tukar color baju tu kena
-  berturut2"). Where the folder has the product in other colours held up on a
-  hanger, put all the held-hanger shots in a row, the video's own colour
-  first (with the headline), alternating light and dark colours, then dip
-  into the worn shots. Never spread them between worn cuts. The rest of the
-  video uses different worn scenes (no repeats).
+- **Other colours: one run of hanger shots, back to back, in the MIDDLE**
+  (owner, 2027-01-02, Kurta Ammar olive: "part pegang hanger tukar tukar color
+  baju tu kena berturut2", then "jangan la letak pada intro ... yg berturut2
+  tu tengah video je", "masukkan sekali warna hitam"). Where the folder has
+  the product in other colours held up on a hanger, put every colour (black
+  too) in one row of held-hanger cuts in the middle of the video, alternating
+  light and dark. Never at the intro and never spread between worn cuts. The
+  intro stays the video's own colour on the hanger with the headline, then the
+  worn shots; after the colour run, dip back into the worn angles. The worn
+  part uses different scenes (no repeats).
 - **Frame up to the NOSE** on wide cuts (owner: "bagi nampak sampai hidung"):
   the top edge just above the nose tip, never the eyes, down to the shoes.
   This replaces the mouth line of rule 2 for wide cuts (rule 6c still keeps
