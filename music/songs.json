@@ -713,7 +713,9 @@
    "length_s": 67.34,
    "bpm_detected": 73.9,
    "beat_s": 0.812,
-   "used": [],
+   "used": [
+    "output/daily/baju_kurta-ammar-olive-green_c1.mp4"
+   ],
    "tag": "L07",
    "kind": "vocal, Malay with an akad nikah lafaz from 21 s",
    "bpm": 74,
