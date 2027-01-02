@@ -713,9 +713,7 @@
    "length_s": 67.34,
    "bpm_detected": 73.9,
    "beat_s": 0.812,
-   "used": [
-    "output/daily/baju_kurta-ammar-olive-green_c1.mp4"
-   ],
+   "used": [],
    "tag": "L07",
    "kind": "vocal, Malay with an akad nikah lafaz from 21 s",
    "bpm": 74,
@@ -852,7 +850,8 @@
    "bpm_detected": 156.9,
    "beat_s": 0.382,
    "used": [
-    "output/daily/baju_kurta-atiq-teal-blue_c10.mp4"
+    "output/daily/baju_kurta-atiq-teal-blue_c10.mp4",
+    "output/daily/baju_kurta-ammar-olive-green_c1.mp4"
    ],
    "tag": "L08",
    "kind": "instrumental: flute, violin, accordion (raya / kenduri sound)",

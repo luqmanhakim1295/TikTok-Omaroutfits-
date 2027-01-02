@@ -6299,32 +6299,33 @@
    "style": "soul",
    "voiceover": false,
    "song": {
-    "tag": "L07",
-    "file": "ssstik.io_1798641565456.mp3",
+    "tag": "L08",
+    "file": "ssstik.io_1798641639183.mp3",
     "start": 0.0,
-    "why": "Sweet wedding/raya-feel ballad, unused so far; fits a kurta for raya. From the intro, ends at 19.8 s before the lafaz part (never used)."
+    "why": "Owner 2027-01-02: 'Guna lagu raya'. Flute, violin and accordion raya / kenduri instrumental, calm enough for the slow motion; not used on Kurta Ammar before. From the intro, 13 cuts on the beat grid, ends on the bar at 24 s."
    },
-   "length_s": 19.78,
+   "length_s": 23.98,
    "output": "output/daily/baju_kurta-ammar-olive-green_c1.mp4",
    "draft_file": "~/omar_drafts/baju_kurta-ammar-olive-green_c1_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Kurta Ammar olive, banyak warna untuk raya",
    "plan": "schedule/plans/baju_kurta-ammar-olive-green_c1/spec.json",
-   "scenes": "IMG_1080f 0.30-1.13 detail (0.5x); IMG_1082 1.00-1.94 detail; IMG_1058a 3.60-4.61 front; IMG_1061b 0.00-0.97 detail; IMG_1058a 11.00-11.93 side; IMG_1080c 0.30-1.28 detail; IMG_1080e 0.30-1.30 detail; IMG_1080g 0.00-0.98 detail; IMG_1080b 0.30-1.28 detail; IMG_1058b 0.20-1.13 back; IMG_1083 1.00-2.01 detail; IMG_1058a 16.50-17.45 side (0.5x)",
+   "scenes": "IMG_1080f 0.30-1.15 detail (0.5x); IMG_1081a 0.00-1.06 detail; IMG_1058a 3.60-4.64 front; IMG_1083 1.00-2.12 detail; IMG_1080c 0.30-1.45 detail; IMG_1058a 11.00-12.14 side; IMG_1082 1.00-2.14 detail; IMG_1063 1.00-2.07 detail (0.55x); IMG_1064 0.00-1.13 detail; IMG_1058b 2.20-3.34 back; IMG_1080e 0.30-1.46 detail; IMG_1061b 0.00-0.86 detail (0.5x); IMG_1058a 16.50-17.41 side (0.5x)",
    "clips_used": [
     "IMG_1058a.MOV",
     "IMG_1058b.MOV",
     "IMG_1061b.MOV",
-    "IMG_1080b.MOV",
+    "IMG_1063.MOV",
+    "IMG_1064.MOV",
     "IMG_1080c.MOV",
     "IMG_1080e.MOV",
     "IMG_1080f.MOV",
-    "IMG_1080g.MOV",
+    "IMG_1081a.MOV",
     "IMG_1082.MOV",
     "IMG_1083.MOV"
    ],
    "camera": "static crop per cut, zoom only",
    "cuts_s": "1.5-2.0 s each (cutgrid)",
-   "note": "Owner 2027-01-02: 'Untuk olive green tu cuba masukkan scene kurta berbeza warna tu dlm video'. 12 cuts: olive on the hanger (0.5x, headline), hanger collar and wooden button close-up, front crossing arms (dip), side slit with a hand, side with a hand into the pocket, then the other colours on hangers (purple, light blue, beige, navy), back turning, elastic sleeve cuff in the hand, other side (0.5x ending). Black (IMG_1080h) exists but was left out for length. Tripod set off-centre: side cuts use ch 1560 with dx so the body sits on the centre line (QC -15/-22/1/-22). The tripod footage stops at the thighs (no shoes). Rejected: IMG_1064 rack pull (shaky p90 5.5), IMG_1063 sitting (shaky), IMG_1062a collar (shaky), IMG_1060a plain fabric (no action). Sharpness: the new shake.py flags hanger clips SOFT because of the swing; 100 % crops of every cut checked sharp. Watermark off on cut 3 (all garment).",
+   "note": "v2 (owner 2027-01-02: 'Jgn ulang scene yg sama, kan banyak lagi scene tu / Scene duduk pun ada / Guna lagu raya'). v1 had 6 of 12 cuts on hangers (olive, collar, then purple, light blue, beige, navy back to back) and two side cuts that looked alike. v2: 13 different scenes, hanger shots spread out: olive on the hanger (headline), fingers on the wooden button, front crossed arms (dip), elastic cuff in the hand, purple, left side with a hand into the pocket, hanger collar push-in, sitting (new), pulling the olive from the rack of all colours (new), back (he steps back), light blue, side slit pinched, right side (0.5x ending). Colours shown: purple and light blue held, plus the rack (beige, grey, navy, light blue, olive, maroon). Centre QC -16/7/-10/-24. Rejected as shaky or soft: 1062a hand over the chest, 1061a slit, 1060a hand on chest (6.0 and 14.4), 1060b, 1062b (also beard), 1081b. Watermark off on cuts 1, 7, 8, 11 (all garment or hand, or touching the shoulder in the zoom). The tripod footage stops at the thighs (no shoes).",
    "delivery": "pending (draft limit; after the belt v2)",
    "send_first": true
   }
