@@ -577,6 +577,14 @@ invented specs or brands. Watermark off the watch. Name outputs
 
 ## Daily production
 
+**RAYA ONLY from 2027-01-02** (owner: "Start harini buat yg berkaitan raya
+shaja mcm kurta seluar kasut dan tali pinggang dan sampin"): every video is a
+raya item (kurta, slacks that go with a kurta, kasut, tali pinggang, sampin),
+in turn from `queue.json` `raya.list`; Jam and all non-raya items are paused.
+Details in `schedule/DAILY.md` "RAYA ONLY". This wins over the Baju/Seluar/Jam
+rotation below until the owner says otherwise.
+
+
 The owner's standing order is 5 videos a day from the raw-material library:
 **4 clothing videos alternating Baju and Seluar plus 1 Jam video in every
 batch** (owner, 2026-12-16: "Masukkan 1 jam setiap batch"; the Jam video is

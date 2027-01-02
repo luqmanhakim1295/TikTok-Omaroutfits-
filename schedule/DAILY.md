@@ -1,5 +1,33 @@
 # Daily production run (5 videos a day)
 
+## RAYA ONLY (owner, 2027-01-02: "Start harini buat yg berkaitan raya shaja mcm kurta seluar kasut dan tali pinggang dan sampin")
+
+This wins over the Baju/Seluar/Jam rotation below until the owner says
+otherwise. Every video in a batch is a raya item, taken in turn from
+`queue.json` `raya.list` (pointer `raya.next`):
+- **Kurta**: each colour of Kurta Ammar is its own product (`Kurta ammar/Light
+  blue`, `Kurta ammar/Olive green`, and any new colour folder the owner adds),
+  plus Kurta atiq teal blue.
+- **Seluar** that go with a kurta or baju melayu: the slacks (Zeke black
+  slack, Zeke white slack, Ironless premium slack black). Style them for raya
+  where the footage allows (with a kurta or a smart top); never jeans, cargo,
+  joggers, corduroy or sweat pants.
+- **Tali pinggang strap** (problem-to-solution flow).
+- **Kasut** and **sampin**: as soon as the owner uploads their folders, add
+  them to `raya.list` (check the library for new folders at every run).
+- Jam and every non-raya item (tees, polos, shirts, jackets, jeans, cargo,
+  joggers) are **paused**: make none, and send no pending draft of one
+  (jam_c3_5 is held).
+- 5 videos a batch; with fewer raya products than 5, a product may appear
+  twice in a batch only with a different story and no shared windows, never
+  back to back. Every product's new video uses windows no earlier video of it
+  used (see `history` scenes); if a folder has no fresh sharp windows left,
+  skip it and tell the owner.
+- Songs: raya songs (`raya: true`) now fit every video; still never the same
+  song twice in a batch or the song of that product's last video.
+- Captions may carry raya (e.g. "Kurta olive untuk raya, selesa seharian").
+
+
 The owner's standing order: make TikTok videos from the raw-material library
 one product at a time, alternating **Baju** and **Seluar**, each video from a
 different product folder, **5 videos per day: 4 clothing + 1 Jam** (owner,

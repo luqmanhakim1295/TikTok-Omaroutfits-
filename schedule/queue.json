@@ -6184,7 +6184,7 @@
    "draft_file": "~/omar_drafts/baju_advo-polo-green_c11_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Polo hijau, kemas tapi santai",
    "plan": "schedule/plans/baju_advo-polo-green_c11/spec.json",
-   "scenes": "IMG_0236 120.30-121.17 detail (0.5x); IMG_0233 281.90-282.87 front; IMG_0235 82.50-83.66 detail; IMG_0233 252.30-253.46 side; IMG_0236 30.80-31.96 detail; IMG_0233 360.90-362.06 back; IMG_0235 38.00-39.16 detail; IMG_0233 345.40-346.37 side (0.5x)",
+   "scenes": "IMG_0236 120.30-121.17 detail (0.5x); IMG_0233 281.90-282.87 front; IMG_0235 82.50-83.66 detail; IMG_0233 252.30-253.46 side; IMG_0236 141.00-142.16 detail; IMG_0233 360.90-362.06 back; IMG_0235 38.00-39.16 detail; IMG_0233 345.40-346.37 side (0.5x)",
    "clips_used": [
     "IMG_0233.MOV",
     "IMG_0235.MOV",
@@ -6194,7 +6194,8 @@
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, 8 cuts: polo on the hanger (0.5x, headline), crossed arms front (dip), hand on the chest close-up (top 500), side with a hand to the upper arm (ch 3000 to centre), hanger again, back, sleeve and shoulder seam close-up (top 700, no beard), other side with a hand on the forearm (0.5x ending). Tops at 150 (just above the nose). The tripod footage stops at the shins, so wide cuts end at the knees. Rejected: IMG_0235 78.3 (shaky), 94.3 (soft, a forearm fills the frame).",
    "delivery": "tiktok-draft (sent 2027-01-02 05:46-05:50 MYT)",
-   "zernio_post": "6b381ef8edfddf4f50cf9c30"
+   "zernio_post": "6b381ef8edfddf4f50cf9c30",
+   "redo": "2027-01-02 v2: soft cuts replaced after the owner's blur complaint (cut 4 30.8 -> 141.0), measured with the new shake.py (sharp end) and checked at 100 %. Not resent: non-raya items are paused from 2027-01-02; the old draft stays in the owner's inbox."
   },
   {
    "date": "2027-01-02",
@@ -6214,7 +6215,7 @@
    "draft_file": "~/omar_drafts/seluar_zeke-trouser-khaki_c9_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Seluar khaki, duduk bangun tetap kemas",
    "plan": "schedule/plans/seluar_zeke-trouser-khaki_c9/spec.json",
-   "scenes": "IMG_0734 124.30-125.15 front (0.5x); IMG_0736 2.30-3.29 detail; IMG_0734 131.90-132.90 side; IMG_0736 9.60-10.60 detail; IMG_0734 110.20-111.19 back; IMG_0734 170.80-171.74 front (0.5x)",
+   "scenes": "IMG_0734 124.30-125.15 front (0.5x); IMG_0736 2.30-3.29 detail; IMG_0734 131.90-132.90 side; IMG_0736 9.60-10.60 detail; IMG_0734 97.10-98.09 back; IMG_0734 170.80-171.74 front (0.5x)",
    "clips_used": [
     "IMG_0734.MOV",
     "IMG_0736.MOV"
@@ -6223,7 +6224,8 @@
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, 6 cuts: front (0.5x, headline), watch hand into the side pocket close-up, side, hand in the pocket close-up, back turning to his other side (one cut shows both), sitting on the stool uncrossing the legs (0.5x ending). Only 2 steady close-ups in the folder, so 6 cuts on L01 instead of 7 on L03 (that would have put three wide cuts in a row). Rejected: IMG_0736 27.0 elastic waist close-up (soft at 100 %), 20.3/22.6 (shaky), IMG_0735 (top-down, half floor).",
    "delivery": "tiktok-draft (sent 2027-01-02 05:46-05:50 MYT)",
-   "zernio_post": "6b381f28ad4da759d430f0ad"
+   "zernio_post": "6b381f28ad4da759d430f0ad",
+   "redo": "2027-01-02 v2: soft cuts replaced after the owner's blur complaint (cut 4 110.2 -> 97.1), measured with the new shake.py (sharp end) and checked at 100 %. Not resent: non-raya items are paused from 2027-01-02; the old draft stays in the owner's inbox."
   },
   {
    "date": "2027-01-02",
@@ -6243,7 +6245,7 @@
    "draft_file": "~/omar_drafts/baju_boru-japan_c11_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Long sleeve Mount Fuji, print belakang padu",
    "plan": "schedule/plans/baju_boru-japan_c11/spec.json",
-   "scenes": "IMG_0278 26.00-26.92 detail (0.5x); IMG_0275 94.30-95.31 front; IMG_0278 63.00-64.13 detail; IMG_0275 45.90-47.01 side; IMG_0277 40.50-41.68 detail; IMG_0275 118.60-119.74 back; IMG_0278 44.00-45.15 detail; IMG_0275 85.90-87.04 side; IMG_0278 95.00-96.14 detail; IMG_0275 102.60-103.73 front; IMG_0277 30.00-31.00 detail; IMG_0275 32.60-33.51 front (0.5x)",
+   "scenes": "IMG_0278 26.00-26.92 detail (0.5x); IMG_0275 94.30-95.31 front; IMG_0278 48.60-49.73 detail; IMG_0275 45.90-47.01 side; IMG_0277 40.50-41.68 detail; IMG_0275 118.60-119.74 back; IMG_0278 82.60-83.75 detail; IMG_0275 85.90-87.04 side; IMG_0278 18.10-19.24 detail; IMG_0275 102.60-103.73 front; IMG_0277 30.00-31.00 detail; IMG_0275 32.60-33.51 front (0.5x)",
    "clips_used": [
     "IMG_0275.MOV",
     "IMG_0277.MOV",
@@ -6253,7 +6255,8 @@
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, 12 cuts: chest logo close-up (0.5x, headline at y 0.75 off the logo), rolling the cuff front, hand on the chest logo close-up, side with a hand in the pocket, back print close-up, back, logo from the side close-up, turning from the back to his side, back print close-up, front hand into the pocket, back print mid shot, front hands in pockets (0.5x ending). Cuts 1 and 7 shifted (dx 58 / -71) to centre. Rejected: IMG_0275 58.6 (hand to the face), IMG_0278 66.5/80.5 (shaky).",
    "delivery": "tiktok-draft (sent 2027-01-02 05:46-05:50 MYT)",
-   "zernio_post": "6b381f57f2b533c3c80a391b"
+   "zernio_post": "6b381f57f2b533c3c80a391b",
+   "redo": "2027-01-02 v2: soft cuts replaced after the owner's blur complaint (cut 2 63.0 -> 48.6, cut 6 44.0 -> 82.6, cut 8 95.0 -> 18.1), measured with the new shake.py (sharp end) and checked at 100 %. Not resent: non-raya items are paused from 2027-01-02; the old draft stays in the owner's inbox."
   },
   {
    "date": "2027-01-02",
@@ -6284,8 +6287,8 @@
    "camera": "static crop per cut, zoom only",
    "cuts_s": "1.5-2.0 s each (cutgrid)",
    "note": "Soul style, 6 slow cuts of the watch held and worn (0.5x intro and ending), headline at y 0.85 on the bracelet. New cycle-3 windows not used by jam_c3_1..4. Facts only from the footage. Rejected: IMG_0711 31/36/41, IMG_0709 6.5 (shaky), IMG_0715 (watch too small in frame).",
-   "delivery": "pending (draft limit; first slot after 2027-01-03 05:46 MYT)",
-   "send_first": true,
+   "delivery": "held (raya-only from 2027-01-02; Jam paused)",
+   "send_first": false,
    "redo": "2027-01-02 before sending: IMG_0711 37.1 was shaky (p90 3.1) and soft (0.31); dropped, 5 cuts, 9.5 s."
   }
  ],
@@ -6498,5 +6501,57 @@
   "tool": "tools/soul_edit.py",
   "songs": "music/songs.json, files in the Drive library folder 'Lagu'",
   "fallback": "ElevenLabs song recipe (song.genres) when the owner's list has too few suitable songs"
+ },
+ "raya": {
+  "since": "2027-01-02",
+  "owner": "Start harini buat yg berkaitan raya shaja mcm kurta seluar kasut dan tali pinggang dan sampin",
+  "next": 0,
+  "list": [
+   {
+    "type": "Baju",
+    "name": "Kurta ammar olive green",
+    "drive_folder": "18_CdRgJaql7yL7lr1jIVivtXms-m9gbm",
+    "path": "Baju/Kurta ammar/Olive green",
+    "new": true
+   },
+   {
+    "type": "Seluar",
+    "name": "Zeke black slack",
+    "in": "folders.Seluar"
+   },
+   {
+    "type": "Baju",
+    "name": "Kurta ammar light blue",
+    "drive_folder": "15TWUy2n3_yqrUyOcDUvDnmuivrh6fpdH",
+    "path": "Baju/Kurta ammar/Light blue",
+    "new": true
+   },
+   {
+    "type": "Seluar",
+    "name": "Tali pinggang strap",
+    "in": "folders.Seluar",
+    "note": "problem-to-solution flow; c1 v2 made 2027-01-02, next video needs fresh windows"
+   },
+   {
+    "type": "Baju",
+    "name": "Kurta atiq teal blue",
+    "in": "folders.Baju"
+   },
+   {
+    "type": "Seluar",
+    "name": "Zeke white slack",
+    "in": "folders.Seluar"
+   },
+   {
+    "type": "Seluar",
+    "name": "Ironless premium slack black",
+    "in": "folders.Seluar"
+   }
+  ],
+  "waiting_for": [
+   "Kasut folder",
+   "Sampin folder"
+  ],
+  "paused": "Jam and every non-raya Baju/Seluar folder; jam_c3_5 is held, not sent"
  }
 }
