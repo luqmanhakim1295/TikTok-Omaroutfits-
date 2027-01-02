@@ -1,0 +1,88 @@
+{
+ "garment": "baju",
+ "headline": "Kurta Ammar|Light Blue",
+ "speed": 0.6,
+ "tops": {
+  "IMG_1050.MOV": 0
+ },
+ "cuts": [
+  {
+   "clip": "IMG_1080.MOV",
+   "start": 0.0,
+   "view": "detail",
+   "speed": 0.5,
+   "stab": false,
+   "len": 1.892
+  },
+  {
+   "clip": "IMG_1045L.MOV",
+   "start": 44.1,
+   "view": "detail",
+   "dip": true,
+   "len": 1.835
+  },
+  {
+   "clip": "IMG_1050.MOV",
+   "start": 20.5,
+   "view": "side",
+   "ch": 1820,
+   "len": 1.846
+  },
+  {
+   "clip": "IMG_1042L.MOV",
+   "start": 29.0,
+   "view": "front",
+   "len": 1.846
+  },
+  {
+   "clip": "IMG_1044L.MOV",
+   "start": 2.9,
+   "view": "detail",
+   "top": 420,
+   "ch": 1500,
+   "stab": false,
+   "len": 1.846
+  },
+  {
+   "clip": "IMG_1050.MOV",
+   "start": 22.7,
+   "view": "side",
+   "ch": 1820,
+   "len": 1.846
+  },
+  {
+   "clip": "IMG_1054.MOV",
+   "start": 0.4,
+   "view": "detail",
+   "stab": false,
+   "len": 1.846
+  },
+  {
+   "clip": "IMG_1050.MOV",
+   "start": 18.0,
+   "view": "side",
+   "ch": 1700,
+   "dx": -40,
+   "dip": true,
+   "len": 1.834
+  },
+  {
+   "clip": "IMG_1042L.MOV",
+   "start": 24.3,
+   "view": "front",
+   "speed": 0.5,
+   "len": 1.909
+  }
+ ],
+ "spots": [
+  null,
+  "none",
+  null,
+  null,
+  "none",
+  null,
+  null,
+  null,
+  null
+ ]
+}

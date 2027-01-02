@@ -713,7 +713,9 @@
    "length_s": 67.34,
    "bpm_detected": 73.9,
    "beat_s": 0.812,
-   "used": [],
+   "used": [
+    "output/daily/seluar_zeke-white-slack_c13.mp4"
+   ],
    "tag": "L07",
    "kind": "vocal, Malay with an akad nikah lafaz from 21 s",
    "bpm": 74,
@@ -1436,7 +1438,8 @@
    "bpm_detected": 97.5,
    "beat_s": 0.615,
    "used": [
-    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4 (replaced)"
+    "output/daily/baju_advo-microfibre-tshirt-wine_c8.mp4 (replaced)",
+    "output/daily/baju_kurta-ammar-light-blue_c1.mp4"
    ],
    "tag": "L14",
    "kind": "instrumental: accordion folk tune (irama raya / joget)",
@@ -1833,7 +1836,9 @@
    "file": "ssstik.io_1798759357485.mp3",
    "drive_id": null,
    "length_s": 60.0,
-   "used": [],
+   "used": [
+    "output/daily/seluar_zeke-black-slack_c13.mp4"
+   ],
    "tag": "L18",
    "kind": "owner song (TikTok sound), instrumental",
    "mood": "bright saxophone swing / jazz with harmonica and accordion, festive wedding feel",

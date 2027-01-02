@@ -1,0 +1,97 @@
+{
+ "garment": "seluar",
+ "headline": "Zeke Slack|White",
+ "headline_y": 0.15,
+ "speed": 0.6,
+ "tops": {
+  "IMG_0262.MOV": 300,
+  "IMG_0265.MOV": 300
+ },
+ "ch": {
+  "IMG_0262.MOV": 3540,
+  "IMG_0265.MOV": 3540
+ },
+ "cuts": [
+  {
+   "clip": "IMG_0263.MOV",
+   "start": 40.15,
+   "view": "detail",
+   "speed": 0.5,
+   "len": 1.66
+  },
+  {
+   "clip": "IMG_0262.MOV",
+   "start": 85.1,
+   "view": "front",
+   "len": 1.968
+  },
+  {
+   "clip": "IMG_0264.MOV",
+   "start": 70.3,
+   "view": "detail",
+   "len": 1.689
+  },
+  {
+   "clip": "IMG_0262.MOV",
+   "start": 147.7,
+   "view": "back",
+   "len": 1.951
+  },
+  {
+   "clip": "IMG_0265.MOV",
+   "start": 101.53,
+   "view": "side",
+   "len": 1.672
+  },
+  {
+   "clip": "IMG_0264.MOV",
+   "start": 77.3,
+   "view": "detail",
+   "len": 1.579
+  },
+  {
+   "clip": "IMG_0262.MOV",
+   "start": 248.0,
+   "view": "front",
+   "speed": 0.5,
+   "len": 1.881
+  }
+ ],
+ "spots": [
+  [
+   "v",
+   1039,
+   620
+  ],
+  [
+   "v",
+   10,
+   800
+  ],
+  [
+   "h",
+   18,
+   1190
+  ],
+  [
+   "v",
+   10,
+   1460
+  ],
+  [
+   "h",
+   18,
+   230
+  ],
+  [
+   "h",
+   410,
+   1250
+  ],
+  [
+   "h",
+   907,
+   710
+  ]
+ ]
+}

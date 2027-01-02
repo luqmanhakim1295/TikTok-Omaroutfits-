@@ -6328,6 +6328,107 @@
    "note": "v4 (owner 2027-01-02: 'Jangan la letak pada intro ... Yg berturut2 tu tengah video je / Masukkan sekali warna hitam'). Intro: olive on the hanger with the headline, fingers on the wooden button, dip into the front crossed arms, sitting, left side hand into the pocket; MIDDLE (9.0-18.5 s): the held-hanger colour run purple, light blue, navy, beige, black (light/dark alternating); then dip into the back (he steps back), elastic cuff in the hand, right side (0.5x ending). Earlier versions: v1 colours spread with two look-alike sides, v2 colours spread again, v3 colour run at the intro (all rejected). Song L08 from 0 ('Guna lagu raya'). Centre QC -15/13/-8/-22. Rejected as shaky or soft: 1062a hand over the chest, 1061a slit, 1060a hand on chest, 1060b, 1062b (also beard), 1081b. Watermark off on cuts 1 and 3. The tripod footage stops at the thighs (no shoes).",
    "delivery": "pending (draft limit; after the belt v2)",
    "send_first": true
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Baju",
+   "folder": "Kurta ammar/Light blue",
+   "cycle": 1,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L14",
+    "file": "ssstik.io_1798643669157.mp3",
+    "start": 0.0,
+    "why": "Raya accordion joget (folk, festive, 97 bpm) for a kurta; not used on Kurta Ammar before and not in this batch. From the intro, 9 cuts on the beat grid, ends at 16.7 s between lines."
+   },
+   "length_s": 16.68,
+   "output": "output/daily/baju_kurta-ammar-light-blue_c1.mp4",
+   "draft_file": "~/omar_drafts/baju_kurta-ammar-light-blue_c1_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Kurta Ammar biru lembut, tenang untuk pagi raya",
+   "plan": "schedule/plans/baju_kurta-ammar-light-blue_c1/spec.json",
+   "scenes": "IMG_1080 0.00-0.95 detail (0.5x); IMG_1045L 44.10-45.20 detail; IMG_1050 20.50-21.61 side; IMG_1042L 29.00-30.11 front; IMG_1044L 2.90-4.01 detail; IMG_1050 22.70-23.81 side; IMG_1054 0.40-1.51 detail; IMG_1050 18.00-19.10 side; IMG_1042L 24.30-25.25 front (0.5x)",
+   "clips_used": [
+    "IMG_1042L.MOV",
+    "IMG_1044L.MOV",
+    "IMG_1045L.MOV",
+    "IMG_1050.MOV",
+    "IMG_1054.MOV",
+    "IMG_1080.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.8-1.9 s each (cutgrid)",
+   "note": "Hanger rack pull with the headline, finger on the neck button (dip), side profile turning to the front, mid front hand to the slit, keyhole collar close-up (top 420 so no beard), other profile, hanger held up, third side (dip), calm 3/4 ending (0.5x). IMG_1042L/1044L/1045L/1054L are the longer, higher-bitrate light blue clips from the Kurta Ammar test folder (same footage as the Drive folder). No back cut: every back window in IMG_1050 reads SOFT (best 0.51 of the clip's sharp end); the full-body front windows are soft or show a hand at the head, so the front is the turn in cut 2 and the 3/4 mid shots. Centre QC 4/-14/2/18/8.",
+   "delivery": "pending (draft limit; slots reopen 2027-01-03 05:46-05:50 MYT)",
+   "send_first": true,
+   "missing_angles": [
+    "back (soft in the footage)",
+    "full-body front (soft)"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Seluar",
+   "folder": "Zeke black slack",
+   "cycle": 13,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L18",
+    "file": "ssstik.io_1798759357485.mp3",
+    "start": 0.0,
+    "why": "Bright saxophone swing with accordion, festive wedding / raya feel: suits a smart black slack for raya visits; unused so far. From the intro, 9 cuts on the 120 bpm grid, ends at 16.4 s."
+   },
+   "length_s": 16.38,
+   "output": "output/daily/seluar_zeke-black-slack_c13.mp4",
+   "draft_file": "~/omar_drafts/seluar_zeke-black-slack_c13_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Slack Zeke hitam, kemas dipadankan dengan baju raya",
+   "plan": "schedule/plans/seluar_zeke-black-slack_c13/spec.json",
+   "scenes": "IMG_0319 11.40-12.34 detail (0.5x); IMG_0317 174.00-175.04 side; IMG_0319 81.00-82.06 detail; IMG_0318 13.00-14.05 detail; IMG_0317 160.00-161.20 back; IMG_0319 57.30-58.35 detail; IMG_0317 217.40-218.46 side; IMG_0319 83.00-84.18 detail; IMG_0317 139.70-140.60 front (0.5x)",
+   "clips_used": [
+    "IMG_0317.MOV",
+    "IMG_0318.MOV",
+    "IMG_0319.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.7-2.0 s each (cutgrid)",
+   "note": "Mid front hands in pockets (0.5x, headline), left profile step with hand in pocket, phone into the side pocket (whole move), seated crossed legs, back hands to the back pockets (shirt stays down), back elastic waist close-up, right profile (217.4; 88.4 was replaced because the body sits far left there, offset -285), hand over the front pocket, front hands into pockets (0.5x ending). All four angles. Centre QC -4/-6/-29/1.",
+   "delivery": "pending (draft limit; slots reopen 2027-01-03 05:46-05:50 MYT)",
+   "send_first": true
+  },
+  {
+   "date": "2027-01-02",
+   "type": "Seluar",
+   "folder": "Zeke white slack",
+   "cycle": 13,
+   "style": "soul",
+   "voiceover": false,
+   "song": {
+    "tag": "L07",
+    "file": "ssstik.io_1798641565456.mp3",
+    "start": 0.0,
+    "why": "Sweet wedding / raya vocal ballad (74 bpm) for a white slack worn to raya; unused so far. From the intro, 7 cuts, ends at 12.4 s in the gap after the third line (the lafaz part from 20.96 s is never used)."
+   },
+   "length_s": 12.38,
+   "output": "output/daily/seluar_zeke-white-slack_c13.mp4",
+   "draft_file": "~/omar_drafts/seluar_zeke-white-slack_c13_song.mp4 (song mixed in; not in the public repo)",
+   "caption": "Slack Zeke putih, bersih dan segak untuk raya",
+   "plan": "schedule/plans/seluar_zeke-white-slack_c13/spec.json",
+   "scenes": "IMG_0263 40.15-40.98 detail (0.5x); IMG_0262 85.10-86.28 front; IMG_0264 70.30-71.31 detail; IMG_0262 147.70-148.87 back; IMG_0265 101.53-102.53 side; IMG_0264 77.30-78.25 detail; IMG_0262 248.00-248.94 front (0.5x)",
+   "clips_used": [
+    "IMG_0262.MOV",
+    "IMG_0263.MOV",
+    "IMG_0264.MOV",
+    "IMG_0265.MOV"
+   ],
+   "camera": "static crop per cut, zoom only",
+   "cuts_s": "1.6-2.0 s each (cutgrid)",
+   "note": "Pocket seam close-up (0.5x, headline), front step forward, seated uncrossing the legs, back with a step, right profile hand into the pocket (IMG_0265), seated hand smoothing the knee, front arms and legs crossed (0.5x ending). Short (7 cuts) because the fresh close-ups are used up: the rest of IMG_0263 reads SHAKY/SOFT or shows the boxer band when the shirt lifts (70.4, 127, 168). No left profile: the fresh left-side windows are soft, off centre or back three-quarter. Watermark on cut 5 pinned between the legs. Centre QC 15/7/-19/-8.",
+   "delivery": "pending (draft limit; slots reopen 2027-01-03 05:46-05:50 MYT)",
+   "send_first": true,
+   "missing_angles": [
+    "left profile (no fresh sharp, centred window)"
+   ]
   }
  ],
  "discontinued": [
@@ -6543,7 +6644,7 @@
  "raya": {
   "since": "2027-01-02",
   "owner": "Start harini buat yg berkaitan raya shaja mcm kurta seluar kasut dan tali pinggang dan sampin",
-  "next": 1,
+  "next": 0,
   "list": [
    {
     "type": "Baju",
@@ -6558,35 +6659,46 @@
    {
     "type": "Seluar",
     "name": "Zeke black slack",
-    "in": "folders.Seluar"
+    "in": "folders.Seluar",
+    "made": [
+     "output/daily/seluar_zeke-black-slack_c13.mp4"
+    ]
    },
    {
     "type": "Baju",
     "name": "Kurta ammar light blue",
     "drive_folder": "15TWUy2n3_yqrUyOcDUvDnmuivrh6fpdH",
     "path": "Baju/Kurta ammar/Light blue",
-    "new": true
+    "new": true,
+    "made": [
+     "output/daily/baju_kurta-ammar-light-blue_c1.mp4"
+    ]
    },
    {
     "type": "Seluar",
     "name": "Tali pinggang strap",
     "in": "folders.Seluar",
-    "note": "problem-to-solution flow; c1 v2 made 2027-01-02, next video needs fresh windows"
+    "note": "problem-to-solution flow; c1 v2 made 2027-01-02. Skipped 2027-01-02 batch: the fresh close-ups in IMG_1040/1041 are shaky or soft and the story would repeat v2; needs new close-up footage"
    },
    {
     "type": "Baju",
     "name": "Kurta atiq teal blue",
-    "in": "folders.Baju"
+    "in": "folders.Baju",
+    "note": "Skipped 2027-01-02 batch: every fresh IMG_0701 close-up reads SHAKY or SOFT; only tripod windows left. Needs new close-up footage"
    },
    {
     "type": "Seluar",
     "name": "Zeke white slack",
-    "in": "folders.Seluar"
+    "in": "folders.Seluar",
+    "made": [
+     "output/daily/seluar_zeke-white-slack_c13.mp4"
+    ]
    },
    {
     "type": "Seluar",
     "name": "Ironless premium slack black",
-    "in": "folders.Seluar"
+    "in": "folders.Seluar",
+    "note": "Skipped 2027-01-02 batch after 10 videos: fresh IMG_0704/0721 close-ups read SHAKY or SOFT, fresh tripod sides are off centre or show the light stand; needs new footage"
    }
   ],
   "waiting_for": [
