@@ -17,26 +17,29 @@
    "len": 1.707
   },
   {
-   "clip": "IMG_1081a.MOV",
-   "start": 0.0,
+   "clip": "IMG_1080e.MOV",
+   "start": 0.3,
    "view": "detail",
+   "stab": false,
    "len": 1.764
   },
   {
-   "clip": "IMG_1058a.MOV",
-   "start": 3.6,
-   "view": "front",
-   "dip": true,
+   "clip": "IMG_1080c.MOV",
+   "start": 0.3,
+   "view": "detail",
+   "stab": false,
    "len": 1.73
   },
   {
-   "clip": "IMG_1083.MOV",
-   "start": 1.0,
+   "clip": "IMG_1080g.MOV",
+   "start": 0.0,
    "view": "detail",
+   "speed": 0.5,
+   "stab": false,
    "len": 1.869
   },
   {
-   "clip": "IMG_1080c.MOV",
+   "clip": "IMG_1080b.MOV",
    "start": 0.3,
    "view": "detail",
    "stab": false,
@@ -44,43 +47,43 @@
   },
   {
    "clip": "IMG_1058a.MOV",
+   "start": 3.6,
+   "view": "front",
+   "dip": true,
+   "len": 1.893
+  },
+  {
+   "clip": "IMG_1081a.MOV",
+   "start": 0.0,
+   "view": "detail",
+   "len": 1.904
+  },
+  {
+   "clip": "IMG_1058a.MOV",
    "start": 11.0,
    "view": "side",
    "ch": 1560,
    "dx": -40,
-   "len": 1.893
-  },
-  {
-   "clip": "IMG_1082.MOV",
-   "start": 1.0,
-   "view": "detail",
-   "len": 1.904
+   "len": 1.95
   },
   {
    "clip": "IMG_1063.MOV",
    "start": 1.0,
    "view": "detail",
    "speed": 0.55,
-   "len": 1.95
+   "len": 1.881
   },
   {
-   "clip": "IMG_1064.MOV",
-   "start": 0.0,
+   "clip": "IMG_1083.MOV",
+   "start": 1.0,
    "view": "detail",
-   "len": 1.881
+   "len": 1.904
   },
   {
    "clip": "IMG_1058b.MOV",
    "start": 2.2,
    "view": "back",
-   "len": 1.904,
-   "ch": 1700
-  },
-  {
-   "clip": "IMG_1080e.MOV",
-   "start": 0.3,
-   "view": "detail",
-   "stab": false,
+   "ch": 1700,
    "len": 1.939
   },
   {
@@ -102,13 +105,13 @@
  ],
  "spots": [
   null,
-  "none",
   null,
   null,
   null,
   null,
   null,
   "none",
+  null,
   "none",
   null,
   null,

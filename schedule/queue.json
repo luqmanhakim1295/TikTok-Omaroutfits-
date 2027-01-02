@@ -6309,23 +6309,23 @@
    "draft_file": "~/omar_drafts/baju_kurta-ammar-olive-green_c1_song.mp4 (song mixed in; not in the public repo)",
    "caption": "Kurta Ammar olive, banyak warna untuk raya",
    "plan": "schedule/plans/baju_kurta-ammar-olive-green_c1/spec.json",
-   "scenes": "IMG_1080f 0.30-1.15 detail (0.5x); IMG_1081a 0.00-1.06 detail; IMG_1058a 3.60-4.64 front; IMG_1083 1.00-2.12 detail; IMG_1080c 0.30-1.45 detail; IMG_1058a 11.00-12.14 side; IMG_1082 1.00-2.14 detail; IMG_1063 1.00-2.07 detail (0.55x); IMG_1064 0.00-1.13 detail; IMG_1058b 2.20-3.34 back; IMG_1080e 0.30-1.46 detail; IMG_1061b 0.00-0.86 detail (0.5x); IMG_1058a 16.50-17.41 side (0.5x)",
+   "scenes": "IMG_1080f 0.30-1.15 detail (0.5x); IMG_1080e 0.30-1.36 detail; IMG_1080c 0.30-1.34 detail; IMG_1080g 0.00-0.93 detail (0.5x); IMG_1080b 0.30-1.45 detail; IMG_1058a 3.60-4.74 front; IMG_1081a 0.00-1.14 detail; IMG_1058a 11.00-12.17 side; IMG_1063 1.00-2.03 detail (0.55x); IMG_1083 1.00-2.14 detail; IMG_1058b 2.20-3.36 back; IMG_1061b 0.00-0.86 detail (0.5x); IMG_1058a 16.50-17.41 side (0.5x)",
    "clips_used": [
     "IMG_1058a.MOV",
     "IMG_1058b.MOV",
     "IMG_1061b.MOV",
     "IMG_1063.MOV",
-    "IMG_1064.MOV",
+    "IMG_1080b.MOV",
     "IMG_1080c.MOV",
     "IMG_1080e.MOV",
     "IMG_1080f.MOV",
+    "IMG_1080g.MOV",
     "IMG_1081a.MOV",
-    "IMG_1082.MOV",
     "IMG_1083.MOV"
    ],
    "camera": "static crop per cut, zoom only",
    "cuts_s": "1.5-2.0 s each (cutgrid)",
-   "note": "v2 (owner 2027-01-02: 'Jgn ulang scene yg sama, kan banyak lagi scene tu / Scene duduk pun ada / Guna lagu raya'). v1 had 6 of 12 cuts on hangers (olive, collar, then purple, light blue, beige, navy back to back) and two side cuts that looked alike. v2: 13 different scenes, hanger shots spread out: olive on the hanger (headline), fingers on the wooden button, front crossed arms (dip), elastic cuff in the hand, purple, left side with a hand into the pocket, hanger collar push-in, sitting (new), pulling the olive from the rack of all colours (new), back (he steps back), light blue, side slit pinched, right side (0.5x ending). Colours shown: purple and light blue held, plus the rack (beige, grey, navy, light blue, olive, maroon). Centre QC -16/7/-10/-24. Rejected as shaky or soft: 1062a hand over the chest, 1061a slit, 1060a hand on chest (6.0 and 14.4), 1060b, 1062b (also beard), 1081b. Watermark off on cuts 1, 7, 8, 11 (all garment or hand, or touching the shoulder in the zoom). The tripod footage stops at the thighs (no shoes).",
+   "note": "v3 (owner 2027-01-02: 'Adoi susunan tak kena, part pegang hanger tukar tukar color baju tu kena berturut2'): the held-hanger colour shots run back to back at the start, olive (headline), light blue, purple, beige, navy (light/dark alternating), then a dip into the worn olive: front crossed arms, fingers on the wooden button, left side with a hand into the pocket, sitting, elastic cuff in the hand, back (he steps back), side slit pinched, right side (0.5x ending). Earlier 'jgn ulang scene yg sama' was about the worn part: v3 keeps 13 different scenes and adds the sitting shot the owner asked for. v2 (colours spread out, rack pull, hanger collar) was rejected for the order. Song L08 from 0 (owner: 'Guna lagu raya'). Centre QC -13/7/-9/-24. Rejected as shaky or soft: 1062a hand over the chest, 1061a slit, 1060a hand on chest, 1060b, 1062b (also beard), 1081b. Watermark off on cuts 6, 8, 11 (hand or garment fill the frame). The tripod footage stops at the thighs (no shoes).",
    "delivery": "pending (draft limit; after the belt v2)",
    "send_first": true
   }
